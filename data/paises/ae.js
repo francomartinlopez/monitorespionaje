@@ -1,7 +1,7 @@
-// Ficha de Emiratos Árabes Unidos · contenido real · revisada el 2026-11-20
+// Ficha de Emiratos Árabes Unidos · contenido real · revisada el 2026-11-23
 (window.FICHAS = window.FICHAS || {})["ae"] = {
   "id": "ae",
-  "updated": "2026-11-20",
+  "updated": "2026-11-23",
   "summary": [
     "Los Emiratos Árabes Unidos tienen servicios chicos pero muy financiados, conducidos desde la familia gobernante de Abu Dabi. El jeque Tahnoun bin Zayed, hermano del presidente Mohammed bin Zayed, es asesor de seguridad nacional y controla la Seguridad del Estado y la Agencia de Inteligencia de Señales. También preside grandes fondos de inversión, lo que mezcla seguridad, finanzas y tecnología.",
     "Su rasgo distintivo es la contratación de personal extranjero. Entre 2016 y 2019 ex agentes de la Agencia de Seguridad Nacional de EE.UU. trabajaron en el Proyecto Raven, que hackeó teléfonos de activistas, periodistas y gobernantes extranjeros. En Yemen, según una demanda presentada en EE.UU. en 2026, Abu Dabi pagó a ex militares estadounidenses para matar a dirigentes políticos.",
@@ -72,7 +72,9 @@
     {"d":"2016-08","lat":24.2,"lon":54.8,"c":"United Arab Emirates","t":"ciber","ev":1,"h":"Pegasus contra Ahmed Mansoor","x":"Citizen Lab detecta un intento de infectar el teléfono del activista emiratí con Pegasus; Mansoor fue condenado en 2018 a diez años.","u":"https://en.wikipedia.org/wiki/Ahmed_Mansoor","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2017-05-24","lat":25.25,"lon":51.45,"c":"Qatar","t":"ciber","ev":2,"h":"El hackeo de la agencia de noticias de Catar","x":"Hackean la agencia estatal catarí y publican declaraciones falsas del emir; inteligencia de EE.UU. atribuyó la operación a los Emiratos, según The Washington Post.","u":"https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2023-04","lat":12.05,"lon":24.88,"c":"Sudan","t":"encubierta","ev":2,"h":"Armas para las Fuerzas de Apoyo Rápido","x":"Vuelos de carga ligados a empresas emiratíes abastecen a la milicia sudanesa, según la ONU, inteligencia de EE.UU. y medios.","u":"https://www.rusi.org/news-and-comment/in-the-news/how-uae-involved-sudans-civil-war","st":"RUSI"},
-    {"d":"2023-07","lat":46.2,"lon":6.15,"c":"Switzerland","t":"humana","ev":2,"h":"Abu Dhabi Secrets","x":"Documentos filtrados muestran que una firma de Ginebra pasó a la inteligencia emiratí nombres de más de mil personas en Europa.","u":"https://eic.network/projects/abu-dhabi-secrets.html","st":"European Investigative Collaborations"}
+    {"d":"2023-07","lat":46.2,"lon":6.15,"c":"Switzerland","t":"humana","ev":2,"h":"Abu Dhabi Secrets","x":"Documentos filtrados muestran que una firma de Ginebra pasó a la inteligencia emiratí nombres de más de mil personas en Europa.","u":"https://eic.network/projects/abu-dhabi-secrets.html","st":"European Investigative Collaborations"},
+    {"d":"2025-11-25","lat":40.9,"lon":29.4,"c":"Turkey","t":"humana","ev":2,"h":"Turquía detiene a tres operativos emiratíes","x":"La fiscalía de Estambul y la Organización Nacional de Inteligencia (MIT) dicen que buscaban datos de personal de defensa y de la cancillería turca con perfiles falsos y una línea telefónica local.","u":"https://www.hurriyetdailynews.com/turkiye-detains-3-uae-intel-operatives-216138","st":"Hürriyet Daily News"},
+    {"d":"2026-11-06","lat":13.63,"lon":25.35,"c":"Sudan","t":"encubierta","ev":2,"h":"Mercenarios colombianos para las RSF","x":"Un informe confidencial del panel de expertos de la ONU, visto por Middle East Eye, concluye que los Emiratos contrataron mercenarios colombianos para las Fuerzas de Apoyo Rápido a través de la empresa GSSG. Los Emiratos lo niegan.","u":"https://www.middleeasteye.net/news/leaked-un-report-establishes-conclusively-uae-hired-colombian-mercenaries-sudans-rsf","st":"Middle East Eye"}
   ],
   "interest": {
     "Qatar": 3,

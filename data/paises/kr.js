@@ -1,14 +1,14 @@
 // Ficha de Corea del Sur · contenido real · revisada el 2026-11-15
 (window.FICHAS = window.FICHAS || {})["kr"] = {
   "id": "kr",
-  "updated": "2026-11-15",
+  "updated": "2026-11-23",
   "summary": [
     "El Servicio Nacional de Inteligencia (NIS) es el principal servicio de Corea del Sur. Heredero de la Agencia Central de Inteligencia de Corea (KCIA) de la dictadura, se ocupa sobre todo de Corea del Norte. Desde junio de 2025 lo dirige Lee Jong-seok, ex ministro de Unificación, al que la oposición acusa de ser blando con Pyongyang.",
     "La historia del servicio está marcada por el uso político: según el propio director, la mitad de sus 16 ex jefes fue a prisión por escuchas ilegales, manipulación de la opinión en internet o el plan de ley marcial. En 2012 agentes del NIS publicaron comentarios en internet a favor de la candidata oficialista, y su jefe fue condenado.",
     "La ley marcial de diciembre de 2024 provocó la mayor reforma en décadas. En junio de 2026 un tribunal condenó en primera instancia al ex presidente Yoon Suk Yeol a 30 años y al jefe de la contrainteligencia militar a 15 por enviar drones sobre Pyongyang para justificar la ley marcial. En agosto de 2026 el gobierno disolvió el Comando de Contrainteligencia de Defensa y repartió sus funciones en tres organismos."
   ],
   "keyFacts": [
-    {"l":"Director del NIS","v":"Lee Jong-seok","n":"desde junio de 2025"},
+    {"l":"Director del NIS","v":"Lee Jong-seok","n":"desde junio de 2025; en noviembre de 2026 el presidente propuso a Kang Keum-sil"},
     {"l":"Ex jefes presos","v":"8 de 16","n":"según el director del NIS"},
     {"l":"Comando de contrainteligencia","v":"Disuelto","n":"3 ago 2026, tras 49 años"},
     {"l":"Agentes expuestos","v":"Lista de agentes encubiertos","n":"filtrada a un ciudadano chino; condena de 20 años"}
@@ -45,7 +45,7 @@
   ],
   "bodies": {
     "NSO": {"since":2013,"how":"Oficina de Seguridad Nacional de la Presidencia, que coordina defensa, diplomacia e inteligencia. Su ex jefe fue investigado por el caso de la ley marcial.","staff":"No se publica.","budget":"Dentro de la Presidencia.","tech":[],"where":["Seúl"]},
-    "NIS": {"since":1961,"how":"Servicio Nacional de Inteligencia: inteligencia exterior, asuntos de Corea del Norte, contraterrorismo y ciberseguridad. Desde 2024 ya no investiga casos de espionaje, que pasaron a la policía.","staff":"No se publica.","budget":"Parcialmente secreto; los gastos de actividades especiales no se detallan.","tech":["Interceptación","Ciberinteligencia"],"where":["Seúl","Embajadas"]},
+    "NIS": {"since":1961,"how":"Servicio Nacional de Inteligencia: inteligencia exterior, asuntos de Corea del Norte, contraterrorismo y ciberseguridad. Desde 2024 ya no investiga casos de espionaje, que pasaron a la policía. El 23 de noviembre de 2026 el presidente Lee Jae-myung propuso como directora a la ex ministra de Justicia Kang Keum-sil, que sería la primera mujer en el cargo.","staff":"No se publica.","budget":"Parcialmente secreto; los gastos de actividades especiales no se detallan.","tech":["Interceptación","Ciberinteligencia"],"where":["Seúl","Embajadas"]},
     "DCA": {"since":2026,"how":"Agencia de Contrainteligencia de Defensa, creada en agosto de 2026 al disolverse el Comando de Contrainteligencia de Defensa. Contraespionaje militar, protección de tecnología de defensa y antiterrorismo; tiene prohibido vigilar la actividad de los militares.","staff":"Un tercio menos que el comando anterior, según el gobierno.","budget":"Dentro de Defensa.","tech":[],"where":["Gwacheon"]},
     "KDIC": {"since":1990,"how":"Comando de Inteligencia de Defensa: inteligencia humana militar, con agentes encubiertos en China y otros países dedicados a Corea del Norte.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":["Agentes encubiertos"],"where":["Seúl","China","Rusia"]},
     "KDIA": {"since":1981,"how":"Agencia de Inteligencia de Defensa: inteligencia de señales e imágenes militares, con satélites propios.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":["Satélites","Interceptación militar"],"where":["Seúl"]},
@@ -192,6 +192,7 @@
     {"h":"El Norte primero","x":"Todo se ordena a la amenaza norcoreana; una reforma de 2020 le quitó al NIS las investigaciones internas."}
   ],
   "sources": [
+    {"t":"Seoul Economic Daily: Kang Keum-sil, propuesta para el NIS (noviembre 2026)","u":"https://en.sedaily.com/politics/2026/11/23/lee-names-kang-keum-sil-spy-chief-in-foreign-policy-shake-up"},
     {"t":"The Korea Herald: el NIS y la alianza con EE.UU. (2026)","u":"https://mbiz.heraldcorp.com/article/10900786"},
     {"t":"The Korea Times: condena por los drones","u":"https://www.koreatimes.co.kr/southkorea/law-crime/20260612/ex-president-yoon-sentenced-to-30-yrs-in-prison-in-drone-infiltration-case"},
     {"t":"UPI: disolución del comando de contrainteligencia","u":"https://www.upi.com/Top_News/World-News/2026/08/03/defense-counterintelligence-command-dissolved-divided-three-orgs/9741785805173/"},

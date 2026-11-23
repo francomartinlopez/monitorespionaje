@@ -1,7 +1,7 @@
 // Ficha de Chipre · contenido real · revisada el 2026-11-16
 (window.FICHAS = window.FICHAS || {})["cy"] = {
   "id": "cy",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "summary": [
     "El Servicio de Información de Chipre (KYP) depende del presidente y tiene como prioridad a Turquía, que ocupa el norte de la isla desde 1974. Chipre está a menos de 300 kilómetros de Líbano, Siria e Israel, lo que la convierte en un punto de paso para servicios de todo el Mediterráneo oriental, y su sector financiero atrajo durante años dinero ruso.",
     "La isla fue base de empresas de vigilancia privadas. En 2019 la policía detuvo cerca de Lárnaca a empleados de una empresa del israelí Tal Dilian, fundador de Intellexa, por una camioneta capaz de interceptar teléfonos; la causa se cerró en 2021. Investigaciones de periodistas de 2023, conocidas como Cyprus Confidential, mostraron a Chipre como centro de la red de Intellexa y de servicios financieros para oligarcas rusos.",
@@ -66,7 +66,8 @@
   "events": [
     {"d":"2015-05","lat":34.92,"lon":33.55,"c":"Cyprus","t":"contra","ev":1,"h":"Explosivos de Hezbollah en Lárnaca","x":"La policía halla casi nueve toneladas de nitrato de amonio en un depósito de un miembro de Hezbollah, que fue condenado.","u":"https://en.wikipedia.org/wiki/Hezbollah","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2019-11","lat":34.93,"lon":33.6,"c":"Cyprus","t":"senales","ev":1,"h":"La camioneta espía","x":"Detienen a empleados de una empresa de Tal Dilian por una camioneta capaz de interceptar teléfonos; la causa se cerró en 2021.","u":"https://eualive.net/eus-spyware-scandal-deepens-black-cube-and-intellexa-thrived-in-greece-cyprus-slovenia-amid-brussels-inaction/","st":"Bosphorus News, vía EU Alive"},
-    {"d":"2026-01-08","lat":34.95,"lon":33.15,"c":"Cyprus","t":"humana","ev":1,"h":"El video contra el presidente","x":"Circula un video grabado en secreto sobre el financiamiento de la campaña presidencial; Black Cube admitió haberlo producido.","u":"https://cyprus-mail.com/2026/04/10/israeli-private-intelligence-agency-allegedly-behind-christodoulides-corruption-video","st":"Cyprus Mail"}
+    {"d":"2026-01-08","lat":34.95,"lon":33.15,"c":"Cyprus","t":"humana","ev":1,"h":"El video contra el presidente","x":"Circula un video grabado en secreto sobre el financiamiento de la campaña presidencial; Black Cube admitió haberlo producido.","u":"https://cyprus-mail.com/2026/04/10/israeli-private-intelligence-agency-allegedly-behind-christodoulides-corruption-video","st":"Cyprus Mail"},
+    {"d":"2026-11","lat":35.05,"lon":33.3,"c":"Cyprus","t":"contra","ev":2,"h":"Chipre expulsa a dos diplomáticos rusos","x":"Funcionarios chipriotas dijeron a Politico que dos diplomáticos rusos sospechados de espiar dejaron la isla. Según esas fuentes, buscaban información secreta sobre la seguridad de Chipre y la UE y tecnología sancionada.","u":"https://www.ukrinform.net/rubric-polytics/4187487-cyprus-expels-two-russian-diplomats-over-suspected-espionage-politico.html","st":"Ukrinform (con Politico)"}
   ],
   "interest": {
     "Turkey": 3,

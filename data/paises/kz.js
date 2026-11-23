@@ -1,7 +1,7 @@
-// Ficha de Kazajistán · contenido real · revisada el 2026-11-16
+// Ficha de Kazajistán · contenido real · revisada el 2026-11-23
 (window.FICHAS = window.FICHAS || {})["kz"] = {
   "id": "kz",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "summary": [
     "El Comité de Seguridad Nacional (KNB) es el servicio más poderoso de Kazajistán: contraespionaje, fronteras, antiterrorismo y vigilancia política. La inteligencia exterior está en manos del servicio Syrbar. Ambos responden al presidente Kasym-Yomart Tokáyev.",
     "En enero de 2022 protestas por el precio del gas derivaron en disturbios con más de 200 muertos. Tokáyev pidió tropas a la alianza militar liderada por Rusia y acusó a un intento de golpe. El ex jefe del KNB Karim Masimov, aliado del ex presidente Nursultán Nazarbáyev, fue condenado en 2023 a 18 años por traición y abuso de poder.",
@@ -10,6 +10,7 @@
   "keyFacts": [
     {"l":"Presidente","v":"Kasym-Yomart Tokáyev","n":"desde 2019"},
     {"l":"Disturbios de enero de 2022","v":"Más de 200 muertos","n":"según cifras oficiales"},
+    {"l":"Jefe del KNB","v":"Marat Irmenov","n":"desde noviembre de 2026"},
     {"l":"Ex jefe del KNB","v":"Karim Masimov","n":"condenado a 18 años en 2023"},
     {"l":"Certificado de interceptación","v":"2019","n":"abandonado tras la reacción de los navegadores"}
   ],
@@ -47,7 +48,7 @@
     "CS": {"since":1991,"how":"Consejo de Seguridad presidido por el presidente; Nazarbáyev lo encabezó de por vida hasta 2022.","staff":"No aplica.","budget":"No aplica.","tech":[],"where":["Astaná"]},
     "Syrbar": {"since":1992,"how":"Servicio de Inteligencia Exterior, dependiente del presidente.","staff":"No se publica.","budget":"Secreto.","tech":[],"where":["Astaná","Embajadas"]},
     "Defensa": {"since":1992,"how":"Inteligencia militar del Ministerio de Defensa.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Astaná"]},
-    "KNB": {"since":1992,"how":"Comité de Seguridad Nacional: contraespionaje, fronteras, antiterrorismo e interceptación. Heredero del KGB soviético.","staff":"No se publica.","budget":"Secreto.","tech":["Interceptación"],"where":["Astaná","Todo el país"]}
+    "KNB": {"since":1992,"how":"Comité de Seguridad Nacional: contraespionaje, fronteras, antiterrorismo e interceptación. Heredero del KGB soviético. Desde el 16 de noviembre de 2026 lo dirige Marat Irmenov, que reemplazó a Ermek Sagimbáyev.","staff":"No se publica.","budget":"Secreto.","tech":["Interceptación"],"where":["Astaná","Todo el país"]}
   },
   "civil": [
     "Los servicios responden al presidente; el Parlamento no los controla.",
@@ -67,7 +68,9 @@
     {"d":"2011-12-16","lat":43.34,"lon":52.86,"c":"Kazakhstan","t":"contra","ev":1,"h":"Masacre de Zhanaozén","x":"La policía dispara contra petroleros en huelga; mueren al menos 14 personas.","u":"https://en.wikipedia.org/wiki/Zhanaozen_massacre","st":"Wikipedia: masacre de Zhanaozén"},
     {"d":"2015-02-24","lat":48.21,"lon":16.37,"c":"Austria","t":"encubierta","ev":3,"h":"Muerte de Rakhat Aliyev","x":"El ex yerno de Nazarbáyev y ex subjefe del KNB aparece ahorcado en una cárcel de Viena antes de su juicio. La justicia austríaca concluyó que fue un suicidio; su familia lo niega.","u":"https://en.wikipedia.org/wiki/Rakhat_Aliyev","st":"Wikipedia: Rakhat Aliyev","op":"asesinato"},
     {"d":"2022-01-05","lat":43.25,"lon":76.92,"c":"Kazakhstan","t":"contra","ev":1,"h":"Disturbios de Almatý","x":"Las protestas se vuelven violentas; el KNB pierde el control y Tokáyev pide tropas a la alianza liderada por Rusia.","u":"https://en.wikipedia.org/wiki/2022_Kazakh_unrest","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2024-06-18","lat":50.45,"lon":30.52,"c":"Ukraine","t":"encubierta","ev":2,"h":"Atentado contra Aidos Sadykov","x":"El periodista opositor kazajo es baleado en Kiev y muere días después; Ucrania acusó a dos kazajos.","u":"https://en.wikipedia.org/wiki/Aidos_Sadykov","st":"Wikipedia (síntesis de fuentes)","op":"asesinato"}
+    {"d":"2024-06-18","lat":50.45,"lon":30.52,"c":"Ukraine","t":"encubierta","ev":2,"h":"Atentado contra Aidos Sadykov","x":"El periodista opositor kazajo es baleado en Kiev y muere días después; Ucrania acusó a dos kazajos.","u":"https://en.wikipedia.org/wiki/Aidos_Sadykov","st":"Wikipedia (síntesis de fuentes)","op":"asesinato"},
+    {"d":"2026-01-28","lat":43.25,"lon":76.92,"c":"Kazakhstan","t":"contra","ev":2,"h":"Deportan a Rusia a un informático ucraniano","x":"Kazajistán expulsó a Alexander Kachkurkin, ucraniano que vivía en Almatý; al llegar a Moscú lo detuvieron por traición, según el grupo de derechos Perviy Otdel.","u":"https://www.themoscowtimes.com/2026/02/02/kazakhstan-deports-it-specialist-to-russia-where-he-is-arrested-on-treason-charges-a91835/pdf","st":"The Moscow Times"},
+    {"d":"2026-11-16","lat":51.17,"lon":71.43,"c":"Kazakhstan","t":"contra","ev":1,"h":"Cambia el jefe del KNB","x":"Kasim-Yomart Tokáyev reemplazó a Ermek Sagimbáyev por su adjunto Marat Irmenov, cinco días después de que el KNB detuviera a los jefes del fondo soberano Samruk-Kazyna y de los ferrocarriles. No se dio un motivo.","u":"https://timesca.com/kazakhstan-knb-chief-replaced-corruption-arrests/","st":"The Times of Central Asia"}
   ],
   "interest": {
     "Russia": 3,
@@ -171,6 +174,7 @@
     {"h":"Equilibrio","x":"El KNB protege al gobierno y evita chocar con Rusia y con China."}
   ],
   "sources": [
+    {"t":"The Times of Central Asia: cambio de jefe del KNB (noviembre 2026)","u":"https://timesca.com/kazakhstan-knb-chief-replaced-corruption-arrests/"},
     {"t":"Wikipedia: 2022 Kazakh unrest","u":"https://en.wikipedia.org/wiki/2022_Kazakh_unrest"},
     {"t":"Wikipedia: Karim Massimov","u":"https://en.wikipedia.org/wiki/Karim_Massimov"},
     {"t":"Wikipedia: Aidos Sadykov","u":"https://en.wikipedia.org/wiki/Aidos_Sadykov"}

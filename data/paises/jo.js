@@ -1,7 +1,7 @@
-// Ficha de Jordania · contenido real · revisada el 2026-11-16
+// Ficha de Jordania · contenido real · revisada el 2026-11-23
 (window.FICHAS = window.FICHAS || {})["jo"] = {
   "id": "jo",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "summary": [
     "La Dirección General de Inteligencia (GID), la Mujabarat jordana, es uno de los servicios más eficaces del mundo árabe y uno de los socios más cercanos de la CIA en Medio Oriente. Depende directamente del rey Abdalá II y tiene un peso enorme en la política interna.",
     "La GID penetró redes yihadistas durante décadas, pero sufrió un golpe en 2009. Un médico jordano que trabajaba como doble agente detonó una bomba en una base de la CIA en Afganistán y mató a siete estadounidenses y a un oficial jordano. Organizaciones de derechos humanos denunciaron torturas en sus centros de detención.",
@@ -69,7 +69,8 @@
     {"d":"2006-06-07","lat":33.78,"lon":44.5,"c":"Iraq","t":"humana","ev":2,"h":"La pista de Zarqawi","x":"La inteligencia jordana ayuda a EE.UU. a ubicar al jefe de Al Qaeda en Irak, muerto en un bombardeo.","u":"https://en.wikipedia.org/wiki/Abu_Musab_al-Zarqawi","st":"Wikipedia: Abu Musab al-Zarqawi"},
     {"d":"2009-12-30","lat":33.34,"lon":69.95,"c":"Afghanistan","t":"contra","ev":1,"h":"Ataque en Khost","x":"Un doble agente presentado por la GID detona una bomba en una base de la CIA y mata a siete estadounidenses y a un oficial jordano.","u":"https://en.wikipedia.org/wiki/Camp_Chapman_attack","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2021-04-03","lat":31.97,"lon":35.86,"c":"Jordan","t":"contra","ev":1,"h":"Caso de sedición","x":"Detienen a Bassem Awadallah y ponen bajo arresto domiciliario al príncipe Hamzah.","u":"https://en.wikipedia.org/wiki/Hamzah_bin_Hussein","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2024-04-13","lat":31.96,"lon":35.93,"c":"Jordan","t":"contra","ev":1,"h":"Derribo de drones iraníes","x":"Jordania derriba drones y misiles iraníes que cruzaban su espacio aéreo hacia Israel.","u":"https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_against_Israel","st":"Wikipedia: ataques iraníes contra Israel de abril de 2024"}
+    {"d":"2024-04-13","lat":31.96,"lon":35.93,"c":"Jordan","t":"contra","ev":1,"h":"Derribo de drones iraníes","x":"Jordania derriba drones y misiles iraníes que cruzaban su espacio aéreo hacia Israel.","u":"https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_against_Israel","st":"Wikipedia: ataques iraníes contra Israel de abril de 2024"},
+    {"d":"2025-04-15","lat":31.95,"lon":35.93,"c":"Jordan","t":"contra","ev":2,"h":"Desarticulan un plan con cohetes y drones","x":"La Dirección General de Inteligencia (GID) detuvo a 16 personas vinculadas con los Hermanos Musulmanes que, según el gobierno, fabricaban cohetes y drones para atacar el país. El caso pasó al Tribunal de Seguridad del Estado.","u":"https://www.timesofisrael.com/jordan-says-it-foiled-muslim-brotherhood-plot-to-attack-kingdom-with-rockets-drones/","st":"The Times of Israel"}
   ],
   "interest": {
     "Syria": 3,

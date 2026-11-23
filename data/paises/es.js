@@ -1,7 +1,7 @@
 // Ficha de España · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["es"] = {
   "id": "es",
-  "updated": "2026-11-17",
+  "updated": "2026-11-23",
   "summary": [
     "El Centro Nacional de Inteligencia (CNI) es el único servicio de inteligencia civil de España y depende del Ministerio de Defensa. Lo dirige desde 2022 Esperanza Casteleiro, que reemplazó a Paz Esteban tras el escándalo de espionaje a dirigentes independentistas catalanes. Lo acompañan el Centro de Inteligencia de las Fuerzas Armadas (CIFAS) y el Centro de Inteligencia contra el Terrorismo y el Crimen Organizado (CITCO), del Ministerio del Interior.",
     "Sus prioridades son el norte de África, el Sahel, el terrorismo yihadista y la injerencia rusa. Marruecos es un vecino clave y difícil: en 2021 el teléfono del presidente Pedro Sánchez fue infectado con Pegasus, en plena crisis migratoria en Ceuta. La Audiencia Nacional archivó la causa en enero de 2026 por falta de cooperación de Israel.",
@@ -74,7 +74,8 @@
     {"d":"2023-12","lat":40.42,"lon":-3.7,"c":"Spain","t":"contra","ev":2,"h":"Dos agentes del CNI, detenidos por pasar información a EE.UU.","x":"Un jefe de área y su ayudante son detenidos; según la prensa, España forzó la salida de dos agentes de la embajada de EE.UU.","u":"https://www.vozpopuli.com/espana/espana-forzo-expulsion-dos-espias-eeuu-por-sobornar-agentes-cni.html","st":"Vozpópuli"},
     {"d":"2024-02-13","lat":38.52,"lon":-0.3,"c":"Spain","t":"encubierta","ev":3,"h":"Asesinato de Maksim Kuzmínov","x":"Matan a tiros en Villajoyosa al piloto ruso que desertó a Ucrania con su helicóptero; la prensa citó fuentes de inteligencia que apuntan a Rusia.","u":"https://en.wikipedia.org/wiki/Maxim_Kuzminov","st":"Wikipedia (síntesis de fuentes)","op":"asesinato","por":"ru"},
     {"d":"2026-02-09","lat":41.39,"lon":2.17,"c":"Spain","t":"senales","ev":2,"h":"Imputados dos guardias civiles por Pegasus","x":"Una jueza de Barcelona imputa a dos guardias civiles en la causa por espionaje a independentistas y cita como investigada a la ex directora del CNI.","u":"https://en.ara.cat/politics/two-civil-guard-officers-charged-for-the-first-time-in-the-pegasus-case_1_5642805.html","st":"Ara"},
-    {"d":"2026-07-13","lat":40.43,"lon":-3.71,"c":"Spain","t":"senales","ev":1,"h":"El Gobierno admite espionaje a dos ex diputados","x":"El Consejo de Ministros desclasifica que el CNI vigiló los teléfonos de Carles Riera y David Fernàndez por supuestas actividades contra la seguridad nacional.","u":"https://en.ara.cat/politics/the-cni-admits-that-it-spied-carles-riera-and-david-fernandez-with-pegasus_1_5797167.html","st":"Ara"}
+    {"d":"2026-07-13","lat":40.43,"lon":-3.71,"c":"Spain","t":"senales","ev":1,"h":"El Gobierno admite espionaje a dos ex diputados","x":"El Consejo de Ministros desclasifica que el CNI vigiló los teléfonos de Carles Riera y David Fernàndez por supuestas actividades contra la seguridad nacional.","u":"https://en.ara.cat/politics/the-cni-admits-that-it-spied-carles-riera-and-david-fernandez-with-pegasus_1_5797167.html","st":"Ara"},
+    {"d":"2026-11-17","lat":42.34,"lon":-3.7,"c":"Spain","t":"contra","ev":2,"h":"Detienen en Burgos a un miembro de NoName057(16)","x":"La Policía Nacional detuvo al primer integrante en España del grupo prorruso NoName057(16), al que se atribuyen al menos 447 ciberataques desde 2024. La UE había sancionado al grupo el 16 de noviembre.","u":"https://es.euronews.com/2026/11/20/detienen-en-espana-al-primer-integrante-en-el-pais-del-grupo-ciberterrorista-ruso-noname05","st":"Euronews"}
   ],
   "interest": {
     "Morocco": 3,

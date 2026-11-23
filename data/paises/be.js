@@ -1,7 +1,7 @@
-// Ficha de Bélgica · contenido real · revisada el 2026-11-16
+// Ficha de Bélgica · contenido real · revisada el 2026-11-23
 (window.FICHAS = window.FICHAS || {})["be"] = {
   "id": "be",
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "summary": [
     "Bruselas aloja las instituciones de la Unión Europea y el cuartel general de la OTAN, lo que la convierte en una de las capitales con más espías del mundo. Bélgica tiene dos servicios chicos: la Seguridad del Estado (VSSE), civil y uno de los servicios más antiguos del mundo, y el Servicio General de Inteligencia y Seguridad (SGRS) militar. El Órgano de Coordinación para el Análisis de la Amenaza (OCAM) evalúa el terrorismo.",
     "Bélgica fue blanco de aliados y rivales. Documentos de Snowden mostraron que la agencia británica GCHQ hackeó a la operadora estatal Belgacom en la operación Socialist. En 2023 la prensa reveló que un ex senador del partido Vlaams Belang trabajó para la inteligencia china, y en 2024 se descubrió la red rusa Voice of Europe, que pagaba a eurodiputados.",
@@ -67,7 +67,11 @@
   "events": [
     {"d":"2013-09","lat":50.85,"lon":4.36,"c":"Belgium","t":"ciber","ev":1,"h":"El hackeo a Belgacom","x":"Se revela que la GCHQ británica infectó durante años la red de la operadora estatal belga.","u":"https://en.wikipedia.org/wiki/Operation_Socialist","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2016-03-22","lat":50.9,"lon":4.48,"c":"Belgium","t":"contra","ev":1,"h":"Atentados de Bruselas","x":"Ataques suicidas en el aeropuerto y el metro matan a 32 personas.","u":"https://en.wikipedia.org/wiki/2016_Brussels_bombings","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2022-12-09","lat":50.84,"lon":4.38,"c":"Belgium","t":"contra","ev":2,"h":"Qatargate","x":"La policía detiene a una vicepresidenta del Parlamento Europeo y encuentra bolsas con dinero, en una causa iniciada con datos de la VSSE.","u":"https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament","st":"Wikipedia (síntesis de fuentes)"}
+    {"d":"2022-12-09","lat":50.84,"lon":4.38,"c":"Belgium","t":"contra","ev":2,"h":"Qatargate","x":"La policía detiene a una vicepresidenta del Parlamento Europeo y encuentra bolsas con dinero, en una causa iniciada con datos de la VSSE.","u":"https://en.wikipedia.org/wiki/Qatar_corruption_scandal_at_the_European_Parliament","st":"Wikipedia (síntesis de fuentes)"},
+    {"d":"2026-05","lat":50.85,"lon":4.35,"c":"Belgium","t":"contra","ev":2,"h":"Detienen a un investigador de chips por espiar para China","x":"Un investigador chino-belga de la quebrada fabricante de chips BelGaN fue detenido antes de viajar a Pekín. La fiscalía federal lo acusa de espionaje y de pasar secretos sobre chips de nitruro de galio a una empresa china.","u":"https://www.euronews.com/my-europe/2026/09/07/belgian-prosecutors-detain-former-reasearcher-and-probe-alleged-chinese-espionage-at-bankr","st":"Euronews"},
+    {"d":"2026-05-29","lat":50.84,"lon":4.37,"c":"Belgium","t":"contra","ev":2,"h":"Detenido por pasar secretos a Rusia","x":"La fiscalía federal detuvo a un hombre de 46 años sospechado de pasar secretos de Estado a personas vinculadas con Rusia. La investigación la lleva el Servicio General de Inteligencia y Seguridad (SGRS).","u":"https://www.aa.com.tr/en/europe/belgian-authorities-detain-disposable-agent-suspected-of-sharing-state-secrets/3981558","st":"Anadolu"},
+    {"d":"2026-06","lat":50.86,"lon":4.36,"c":"Belgium","t":"ciber","ev":1,"h":"Roban datos del personal de la VSSE","x":"Atacantes aprovecharon fallas de Ivanti entre 2025 y 2026 y obtuvieron nombres, teléfonos y correos de empleados de la Seguridad del Estado. No hay atribución oficial.","u":"https://www.techzine.eu/news/security/142341/belgian-state-security-hit-by-ivanti-data-breach/","st":"Techzine"},
+    {"d":"2026-07","lat":50.45,"lon":3.95,"c":"Belgium","t":"contra","ev":2,"h":"Una pasante canadiense en la OTAN, detenida","x":"Bélgica detuvo en el cuartel de la OTAN en Mons a Biwei Zhang, pasante canadiense, por sospecha de espionaje. Fuentes citadas por Reuters dicen que se sospecha que trabajaba para China.","u":"https://www.cp24.com/news/canada/2026/07/30/arrested-canadian-nato-intern-suspected-of-spying-for-china-sources-tell-reuters/","st":"CTV News"}
   ],
   "interest": {
     "Russia": 3,
