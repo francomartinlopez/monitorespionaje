@@ -39,6 +39,7 @@ Las fichas de prueba llevan `"sample": true`. Al cargar contenido real de un pa�
 - `sources` [{t, u}].
 - `locales` (opcional) [{d, k, rol, h, x, ev, who, u, st}]: hechos de inteligencia dentro del país (espionaje interno, causas judiciales, cambios en el sistema). `k` ∈ `LOCAL_AREAS` (politico, social, judicial, periodistas, sistema) y `rol` ∈ `LOCAL_ROLES` (abuso, control), en `data/meta.js`. Se muestra como sección "Hechos en el país".
 - `infra` (opcional) [{d, k, rol, quien, h, x, ev, who, u, st}]: casos con empresas o infraestructura del país. `k` ∈ `INFRA_SECTORES` (energia, telecom, puertos, espacio, datos); `rol` ∈ `INFRA_ROLES` (presion, plataforma, blanco, vigilancia); `quien` = id del país que actúa, "local" (servicios propios) o "sin atribuir". Se muestra como sección "Empresas e infraestructura". Hoy sólo la ficha de Argentina las usa.
+- `empresas` (opcional, en cualquier elemento de `events`, `cases`, `leaks`, `fondos` o `locales`) {rubros[], subrubros?[], exposicion?[], tipo?, provincia?, resumen?}: marca un hecho con impacto en empresas (ciberseguridad, datos, contratos públicos, infraestructura) para `datos-informe.json`. `rubros` y `exposicion` usan las listas cerradas del formato de Plexum (Industria · Agro · Minería · Energía · Construcción · Comercio y servicios; Exporta · Importa insumos · Deuda en dólares · Energía intensiva · Mano de obra intensiva · Vende al Estado · Vende a minería y energía). `resumen` (hasta 60 palabras, registro neutro) reemplaza a `x` en el archivo: usarlo para no nombrar a particulares. Los casos de `infra` entran siempre, sin marca.
 - El mapa de operaciones tiene un filtro "Dónde" (en el país / en el exterior) que sale solo de `c` y las coordenadas de cada evento.
 
 ## Alertas y relaciones
@@ -63,6 +64,7 @@ Las fichas de prueba llevan `"sample": true`. Al cargar contenido real de un pa�
 ## Validador
 `node scripts/validate.js` controla el formato de todas las fichas y de los datos de Explorar; `--browser` además abre todas las rutas en Chromium. Nunca subir con el validador en rojo.
 `node scripts/paginas.js` regenera `p/<id>.html`, `sitemap.xml` y `robots.txt` a partir de las fichas; correrlo después de cambiar una ficha (el validador da error si quedaron viejas). Las fuentes tipográficas están en `fonts/`: no volver a enlazar Google Fonts.
+`datos-informe.json` (raíz) es el archivo de datos para la web de informes de Plexum (formato «Datos que cada web publica» v1.2). Lo genera `scripts/paginas.js`: novedades de los últimos 90 días (contados desde `MONITOR_META.updated`) marcadas con `empresas` o cargadas en `infra`, con `eje` «Política nacional»; sin indicadores, agenda ni faltantes. No se edita a mano. No lleva datos personales de particulares.
 Licencia: textos y datos CC BY 4.0, código MIT (`LICENSE`).
 
 ## Guía de estilo

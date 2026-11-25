@@ -1,0 +1,120 @@
+{
+  "web": "Monitor Espionaje",
+  "version": "1.0",
+  "generado": "2026-11-25T10:53:06-03:00",
+  "indicadores": [],
+  "novedades": [
+    {
+      "id": "2026-11-18-ru-acusan-a-un-ruso-de-vigilar-a-empleados-de-palantir",
+      "fecha_dato": "2026-11-18",
+      "titulo": "Acusan a un ruso de vigilar a empleados de Palantir",
+      "resumen": "El Departamento de Justicia de EE.UU. acusó a un ciudadano ruso de vigilar y acosar a empleados de una empresa de defensa que ayuda a Ucrania, que Reuters identifica como Palantir.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Reuters vía WTVB",
+      "url_fuente": "https://wtvbam.com/2026/11/18/us-department-of-justice-charges-russian-for-targeting-palantir-as-foreign-agent/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-ru/mapa"
+    },
+    {
+      "id": "2026-11-17-es-detienen-en-burgos-a-un-miembro-de-noname057-16",
+      "fecha_dato": "2026-11-17",
+      "titulo": "Detienen en Burgos a un miembro de NoName057(16)",
+      "resumen": "La Policía Nacional de España detuvo a un integrante del grupo prorruso NoName057(16), al que se atribuyen al menos 447 ciberataques de denegación de servicio desde 2024 contra sitios públicos y privados.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "España"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Euronews",
+      "url_fuente": "https://es.euronews.com/2026/11/20/detienen-en-espana-al-primer-integrante-en-el-pais-del-grupo-ciberterrorista-ruso-noname05",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-es/mapa"
+    },
+    {
+      "id": "2026-11-12-us-renuncia-el-ceo-de-nvidia",
+      "fecha_dato": "2026-11-12",
+      "titulo": "Renuncia el CEO de Nvidia",
+      "resumen": "Jensen Huang dejó la conducción de Nvidia tras la versión de que una ejecutiva cercana trabajaba para la inteligencia china. Tres comités de la Cámara de Representantes lo citaron a declarar en diciembre.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Nvidia (SEC, formulario 8-K)",
+      "url_fuente": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-us/mapa"
+    },
+    {
+      "id": "2026-11-08-cn-el-ex-ceo-de-nvidia-blanco-de-una-operacion",
+      "fecha_dato": "2026-11-08",
+      "titulo": "El ex CEO de Nvidia, blanco de una operación",
+      "resumen": "Según The New York Times, la inteligencia de EE.UU. cree que el servicio de inteligencia chino reclutó a una ejecutiva cercana al CEO de Nvidia. China lo niega. El caso muestra el riesgo de espionaje en la cadena de chips.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Perfil",
+      "url_fuente": "https://noticias.perfil.com/noticias/internacionales/sexo-chips-y-espionaje-el-talon-de-aquiles-de-nvidia.phtml",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-cn/mapa"
+    },
+    {
+      "id": "2026-10-13-kp-caen-granjas-de-laptops",
+      "fecha_dato": "2026-10-13",
+      "titulo": "Caen granjas de laptops",
+      "resumen": "EE.UU. acusó a 14 personas y secuestró 187 computadoras usadas por informáticos norcoreanos que trabajaban a distancia para empresas con identidades falsas. Es un riesgo para quien contrata programadores remotos.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "The Hacker News",
+      "url_fuente": "https://thehackernews.com/2026/10/us-shuts-down-over-40-laptop-farms.html",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-kp/mapa"
+    }
+  ],
+  "agenda": [],
+  "faltantes": []
+}

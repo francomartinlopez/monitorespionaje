@@ -1,4 +1,4 @@
-// Ficha de España · contenido real · revisada el 2026-11-17
+// Ficha de España · contenido real · revisada el 2026-11-23
 (window.FICHAS = window.FICHAS || {})["es"] = {
   "id": "es",
   "updated": "2026-11-23",
@@ -75,7 +75,7 @@
     {"d":"2024-02-13","lat":38.52,"lon":-0.3,"c":"Spain","t":"encubierta","ev":3,"h":"Asesinato de Maksim Kuzmínov","x":"Matan a tiros en Villajoyosa al piloto ruso que desertó a Ucrania con su helicóptero; la prensa citó fuentes de inteligencia que apuntan a Rusia.","u":"https://en.wikipedia.org/wiki/Maxim_Kuzminov","st":"Wikipedia (síntesis de fuentes)","op":"asesinato","por":"ru"},
     {"d":"2026-02-09","lat":41.39,"lon":2.17,"c":"Spain","t":"senales","ev":2,"h":"Imputados dos guardias civiles por Pegasus","x":"Una jueza de Barcelona imputa a dos guardias civiles en la causa por espionaje a independentistas y cita como investigada a la ex directora del CNI.","u":"https://en.ara.cat/politics/two-civil-guard-officers-charged-for-the-first-time-in-the-pegasus-case_1_5642805.html","st":"Ara"},
     {"d":"2026-07-13","lat":40.43,"lon":-3.71,"c":"Spain","t":"senales","ev":1,"h":"El Gobierno admite espionaje a dos ex diputados","x":"El Consejo de Ministros desclasifica que el CNI vigiló los teléfonos de Carles Riera y David Fernàndez por supuestas actividades contra la seguridad nacional.","u":"https://en.ara.cat/politics/the-cni-admits-that-it-spied-carles-riera-and-david-fernandez-with-pegasus_1_5797167.html","st":"Ara"},
-    {"d":"2026-11-17","lat":42.34,"lon":-3.7,"c":"Spain","t":"contra","ev":2,"h":"Detienen en Burgos a un miembro de NoName057(16)","x":"La Policía Nacional detuvo al primer integrante en España del grupo prorruso NoName057(16), al que se atribuyen al menos 447 ciberataques desde 2024. La UE había sancionado al grupo el 16 de noviembre.","u":"https://es.euronews.com/2026/11/20/detienen-en-espana-al-primer-integrante-en-el-pais-del-grupo-ciberterrorista-ruso-noname05","st":"Euronews"}
+    {"d":"2026-11-17","lat":42.34,"lon":-3.7,"c":"Spain","t":"contra","ev":2,"h":"Detienen en Burgos a un miembro de NoName057(16)","x":"La Policía Nacional detuvo al primer integrante en España del grupo prorruso NoName057(16), al que se atribuyen al menos 447 ciberataques desde 2024. La UE había sancionado al grupo el 16 de noviembre.","u":"https://es.euronews.com/2026/11/20/detienen-en-espana-al-primer-integrante-en-el-pais-del-grupo-ciberterrorista-ruso-noname05","st":"Euronews","empresas":{"rubros":["Comercio y servicios"],"resumen":"La Policía Nacional de España detuvo a un integrante del grupo prorruso NoName057(16), al que se atribuyen al menos 447 ciberataques de denegación de servicio desde 2024 contra sitios públicos y privados."}}
   ],
   "interest": {
     "Morocco": 3,
