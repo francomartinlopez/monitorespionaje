@@ -1,5 +1,7 @@
 # Cambios
 
+- 2026-11-25 · Técnica: datos-informe.json pasa al formato 1.3 de Plexum (misma dirección; sin indicadores, por lo que no lleva series ni grupos).
+
 - 2026-11-25 · Técnica: nuevo datos-informe.json en la raíz, con las novedades de los últimos 90 días con impacto en empresas (campo 'empresas' en los hechos y casos de 'infra'), según el formato de Plexum v1.2. Lo regenera scripts/paginas.js en cada actualización; no cambia nada visible del sitio.
 
 - 2026-11-25 · Argentina: nuevas secciones 'Hechos en el país' (Ciro James, Proyecto X, D'Alessio, presiones por los fondos de la SIDE, concurso de ingreso a la SIDE) y 'Empresas e infraestructura' (ransomware contra Telecom y Migraciones, Atucha III, estación espacial china de Neuquén, hidrovía, alerta de la SIDE por el petróleo de Malvinas, advertencia de EE.UU. a CALF por Huawei); tres empresas más. El mapa de operaciones de todas las fichas suma un filtro 'Dónde' (en el país / en el exterior). Argentina sale de la rotación: se revisa todas las semanas.

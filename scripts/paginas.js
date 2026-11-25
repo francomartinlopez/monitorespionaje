@@ -63,7 +63,7 @@ out["robots.txt"] = `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`;
 
 
 // ---------- datos-informe.json: archivo de datos para la web de informes de Plexum ----------
-// Formato acordado en "Datos que cada web publica" v1.2. Novedades de los últimos 90 días con impacto en empresas:
+// Formato acordado en "Datos que cada web publica" v1.3. Novedades de los últimos 90 días con impacto en empresas:
 // hechos marcados con el campo `empresas` en cualquier ficha y todos los casos de `infra` de las fichas.
 {
   const SITE = BASE, corte = String(ctx.MONITOR_META.updated).slice(0, 10);
@@ -92,7 +92,7 @@ out["robots.txt"] = `User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`;
         fuente_original: x.st || "", url_fuente: x.u || "", url: `${SITE}#p-${p.id}/infra/${i}` }); });
   });
   nov.sort((a, b) => b.fecha_dato.localeCompare(a.fecha_dato));
-  const cuerpo = { web: "Monitor Espionaje", version: "1.0", generado: "", indicadores: [], novedades: nov, agenda: [], faltantes: [] };
+  const cuerpo = { web: "Monitor Espionaje", version: "1.3", generado: "", indicadores: [], novedades: nov, agenda: [], faltantes: [] };
   const fp = path.join(root, "datos-informe.json");
   const viejo = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, "utf8")) : null;
   const igual = viejo && JSON.stringify({ ...viejo, generado: "" }) === JSON.stringify(cuerpo);

@@ -64,7 +64,7 @@ Las fichas de prueba llevan `"sample": true`. Al cargar contenido real de un pa�
 ## Validador
 `node scripts/validate.js` controla el formato de todas las fichas y de los datos de Explorar; `--browser` además abre todas las rutas en Chromium. Nunca subir con el validador en rojo.
 `node scripts/paginas.js` regenera `p/<id>.html`, `sitemap.xml` y `robots.txt` a partir de las fichas; correrlo después de cambiar una ficha (el validador da error si quedaron viejas). Las fuentes tipográficas están en `fonts/`: no volver a enlazar Google Fonts.
-`datos-informe.json` (raíz) es el archivo de datos para la web de informes de Plexum (formato «Datos que cada web publica» v1.2). Lo genera `scripts/paginas.js`: novedades de los últimos 90 días (contados desde `MONITOR_META.updated`) marcadas con `empresas` o cargadas en `infra`, con `eje` «Política nacional»; sin indicadores, agenda ni faltantes. No se edita a mano. No lleva datos personales de particulares.
+`datos-informe.json` (raíz) es el archivo de datos para la web de informes de Plexum (formato «Datos que cada web publica» v1.3; sin indicadores, así que no lleva series ni grupos). Lo genera `scripts/paginas.js`: novedades de los últimos 90 días (contados desde `MONITOR_META.updated`) marcadas con `empresas` o cargadas en `infra`, con `eje` «Política nacional»; sin indicadores, agenda ni faltantes. No se edita a mano. No lleva datos personales de particulares.
 Licencia: textos y datos CC BY 4.0, código MIT (`LICENSE`).
 
 ## Guía de estilo
