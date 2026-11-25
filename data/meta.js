@@ -148,3 +148,21 @@ window.PROXY_ROLES = {
 
 // Rendición de cuentas (campo cuentas de cada ficha)
 window.CUENTAS = { 1: { n: "Sin consecuencias", c: "#ff5a5f" }, 2: { n: "Parcial", c: "#f5b83d" }, 3: { n: "Con condenas o reformas", c: "#6af59a" } };
+
+// Secciones opcionales de la ficha: "Hechos en el país" (locales) y "Empresas e infraestructura" (infra)
+window.LOCAL_AREAS = {
+  politico: { n: "Espionaje político", c: "var(--red)" },
+  social: { n: "Protesta y sindicatos", c: "var(--amber)" },
+  judicial: { n: "Justicia y operaciones judiciales", c: "var(--violet)" },
+  periodistas: { n: "Periodistas", c: "var(--magenta)" },
+  sistema: { n: "Sistema de inteligencia", c: "var(--cyan)" }
+};
+window.LOCAL_ROLES = { abuso: "Abuso o espionaje ilegal", control: "Reforma o control" };
+window.INFRA_SECTORES = {
+  energia: { n: "Energía", c: "var(--amber)" },
+  telecom: { n: "Telecomunicaciones", c: "var(--cyan)" },
+  puertos: { n: "Puertos y vías navegables", c: "var(--blue)" },
+  espacio: { n: "Espacio", c: "var(--violet)" },
+  datos: { n: "Datos del Estado", c: "var(--magenta)" }
+};
+window.INFRA_ROLES = { presion: "Presión de otro país", plataforma: "Uso extranjero en el país", blanco: "Ataque", vigilancia: "Vigilancia propia" };

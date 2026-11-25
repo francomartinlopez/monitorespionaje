@@ -248,7 +248,7 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
   }
 
   // ================= FICHA DE PAÍS =================
-  const SECS = [["resumen", "Resumen"], ["doctrina", "Doctrina y poder"], ["organigrama", "Organigrama"], ["legal", "Marco legal"], ["mapa", "Mapa"], ["cronologia", "Cronología"], ["casos", "Casos"], ["fallas", "Aciertos y fallas"], ["practicas", "Qué hacen y a quién espían"], ["gente", "Denunciantes, topos y desertores"], ["filtraciones", "Filtraciones, ocultamientos y desinformación"], ["dinero", "Dinero y coberturas"], ["proxies", "Organizaciones proxy"], ["relaciones", "Relaciones"], ["poder", "Luchas de poder"], ["fuentes", "Fuentes"]];
+  const SECS = [["resumen", "Resumen"], ["doctrina", "Doctrina y poder"], ["organigrama", "Organigrama"], ["legal", "Marco legal"], ["mapa", "Mapa"], ["cronologia", "Cronología"], ["casos", "Casos"], ["locales", "Hechos en el país"], ["infra", "Empresas e infraestructura"], ["fallas", "Aciertos y fallas"], ["practicas", "Qué hacen y a quién espían"], ["gente", "Denunciantes, topos y desertores"], ["filtraciones", "Filtraciones, ocultamientos y desinformación"], ["dinero", "Dinero y coberturas"], ["proxies", "Organizaciones proxy"], ["relaciones", "Relaciones"], ["poder", "Luchas de poder"], ["fuentes", "Fuentes"]];
 
   function renderCountry(p) {
     const f = FICHAS[p.id];
@@ -263,7 +263,7 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
       </div>
       <div class="p-badges"><span class="codes">${esc(codes)}</span><span>Poder total ${powerSum(f)}/30 · ficha al ${fmt(f.updated)}</span>${p.skill ? `<span style="color:var(--amber)">Especialidad: ${esc(p.skill)}</span>` : ""}</div></div>
 
-      <nav class="subnav" aria-label="Secciones de la ficha"><span class="lbl">IR A</span>${SECS.map(([k, n]) => `<a href="#p-${p.id}" data-sec="${k}">${n}</a>`).join("")}</nav>
+      <nav class="subnav" aria-label="Secciones de la ficha"><span class="lbl">IR A</span>${SECS.filter(([k]) => (k !== "locales" || (f.locales || []).length) && (k !== "infra" || (f.infra || []).length)).map(([k, n]) => `<a href="#p-${p.id}" data-sec="${k}">${n}</a>`).join("")}</nav>
 
       <section class="block" id="sec-resumen">
         <h2>Resumen <small>Situación al ${fmt(f.updated)}</small></h2>
@@ -321,6 +321,18 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
         <div class="chips" id="caseChips"></div>
         <div class="cases" id="caseList"></div>
       </section>
+
+      ${f.locales && f.locales.length ? `<section class="block" id="sec-locales">
+        <h2>Hechos en ${esc(p.name)} <small>Espionaje interno, causas judiciales y cambios en el sistema de inteligencia dentro del país</small></h2>
+        <div class="chips" id="loChips"></div>
+        <div class="fl-list" id="loList"></div>
+      </section>` : ""}
+
+      ${f.infra && f.infra.length ? `<section class="block" id="sec-infra">
+        <h2>Empresas e infraestructura <small>Energía, telecomunicaciones, puertos, espacio y datos: casos en que servicios propios o extranjeros las usan, las presionan o las atacan</small></h2>
+        <div class="chips" id="inChips"></div>
+        <div class="fl-list" id="inList"></div>
+      </section>` : ""}
 
       <section class="block" id="sec-fallas">
         <h2>Aciertos, fallas, omisiones y falsas banderas <small>Aciertos documentados; fallas de inteligencia; omisiones, cuando el servicio tenía avisos o debía saber y no actuó, o encubrió; y operaciones de falsa bandera. Confirmadas o en duda, con cuánta evidencia hay</small></h2>
@@ -399,6 +411,8 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
     }));
     // casos
     drawCases(f, p.id);
+    if (f.locales && f.locales.length) drawKinds(f.locales, "lo", p.id, "locales", window.LOCAL_AREAS, window.LOCAL_ROLES, () => "");
+    if (f.infra && f.infra.length) drawKinds(f.infra, "in", p.id, "infra", window.INFRA_SECTORES, window.INFRA_ROLES, x => x.quien ? `<dt>Quién</dt><dd>${x.quien === "local" ? `Servicios de ${esc(p.name)}` : byId[x.quien] ? `<a href="#p-${x.quien}">${esc(byId[x.quien].name)}</a>` : x.quien === "sin atribuir" ? "Sin atribuir" : esc(x.quien)}</dd>` : "");
     drawFailures(f, p.id);
     drawKinds(f.insiders, "px", p.id, "gente", PX_KIND, PX_DIR, x => `${x.cargo ? `<dt>Dónde estaba</dt><dd>${esc(x.cargo)}</dd>` : ""}${x.hacia ? `<dt>A quién</dt><dd>${esc(x.hacia)}</dd>` : ""}${x.fin ? `<dt>Qué pasó</dt><dd>${esc(x.fin)}</dd>` : ""}`);
     drawKinds(f.leaks, "lk", p.id, "filtraciones", LK_KIND, LK_ROL, x => `${x.aquien ? `<dt>A quién se ocultó</dt><dd>${esc(x.aquien)}</dd>` : ""}${x.como ? `<dt>Cómo salió a la luz</dt><dd>${esc(x.como)}</dd>` : ""}${x.obj ? `<dt>Objetivo o efecto</dt><dd>${esc(x.obj)}</dd>` : ""}`);
@@ -569,7 +583,7 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
     evs.forEach(e => { if (e.c && FEATURES.some(F => F.properties.name === e.c)) { e.cn = e.c; return; } const hit = FEATURES.find(F => d3.geoContains(F, [e.lon, e.lat])); e.cn = hit ? hit.properties.name : null; });
     const LVC = { 1: "#ffd23f", 2: "#ff9433", 3: "#ff4d3d" };
     const LAYERS = { none: "Ninguna", interes: "Interés estratégico", intensidad: "Intensidad de operaciones" };
-    let layer = "intensidad";
+    let layer = "intensidad", where = "all";
     const start = Math.min(...evs.map(e => e.t0)) - 365 * 864e5, end = parseD(META.updated).getTime();
     const on = new Set(Object.keys(EV));
     let cur = end, timer = null;
@@ -579,6 +593,7 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
     const pos = t => ((t - start) / (end - start) * 100).toFixed(2);
 
     box.innerHTML = `<div class="layer-bar" role="group" aria-label="Colorear países"><span class="lbl">Colorear países</span>${Object.entries(LAYERS).map(([k, n]) => `<button type="button" class="chip${k === layer ? " on" : ""}" data-layer="${k}" aria-pressed="${k === layer}">${n}</button>`).join("")}<span class="layer-note" id="opLayerNote"></span></div>
+      <div class="layer-bar" role="group" aria-label="Dónde ocurrió"><span class="lbl">Dónde</span>${[["all", "Todo"], ["in", "En " + p.name], ["out", "En el exterior"]].map(([k, n]) => `<button type="button" class="chip${k === "all" ? " on" : ""}" data-where="${k}" aria-pressed="${k === "all"}">${esc(n)} · ${k === "all" ? evs.length : evs.filter(e => (e.cn === p.map) === (k === "in")).length}</button>`).join("")}</div>
       <div class="map-split"><div>
         <div class="map-stage"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Operaciones de ${esc(p.name)} en el mundo">${BASE}<g id="opFill"></g>${feat ? `<path class="m-hl" d="${path(feat)}"/>` : ""}
           <g id="opArcs"></g><g id="opDots"></g>
@@ -617,7 +632,7 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
       $("#opLayerNote").innerHTML = layer === "interes" ? `Hacia dónde mira este servicio, según su doctrina y prioridades${f.sample ? ` <span class="sample-tag">de prueba</span>` : ""}` : layer === "intensidad" ? "Cantidad de hechos por país hasta la fecha del mapa, relativa al país con más hechos" : "";
     }
     function draw() {
-      const shown = evs.filter(e => e.t0 <= cur && on.has(e.t));
+      const shown = evs.filter(e => e.t0 <= cur && on.has(e.t) && (where === "all" || (e.cn === p.map) === (where === "in")));
       drawLayer(shown);
       const last = shown[shown.length - 1];
       const ageOf = e => (cur - e.t0) / (365 * 864e5);
@@ -643,6 +658,9 @@ window.ME = window.ME || { ROUTES: {}, EXPLORE: [] };
     $("#opPrev").addEventListener("click", () => { stop(); const e = [...evs].reverse().find(e => e.t0 < cur - 864e5); set(e ? e.t0 : start); });
     $("#opNext").addEventListener("click", () => { stop(); const e = evs.find(e => e.t0 > cur); set(e ? e.t0 : end); });
     $("#opNow").addEventListener("click", () => { stop(); set(end); });
+    box.querySelectorAll("[data-where]").forEach(b => b.addEventListener("click", () => {
+      where = b.dataset.where; box.querySelectorAll("[data-where]").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); }); draw();
+    }));
     box.querySelectorAll("[data-layer]").forEach(b => b.addEventListener("click", () => {
       layer = b.dataset.layer; box.querySelectorAll("[data-layer]").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); }); draw();
     }));

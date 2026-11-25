@@ -148,6 +148,25 @@ if (![4, 8, 12].includes(ctx.ALERTS.length)) err("alertas", `tiene que haber 4, 
 const upd = Date.parse(ctx.MONITOR_META.updated); ctx.ALERTS.forEach((a, i) => { const age = (upd - Date.parse(a.date)) / 864e5; if (a.level > 0 && age > 14) warn("alertas", `[${i}] "${a.title}" tiene ${Math.round(age)} días: pasala a nivel 0 o reemplazala`); });
 ctx.ALERTS.forEach((a, i) => { if (!ids.has(a.target)) err("alertas", `[${i}] target desconocido`); if (!isDate(a.date)) err("alertas", `[${i}] fecha inválida`); if (![0, 1, 2, 3, 4, 5].includes(a.level)) err("alertas", `[${i}] nivel inválido`); });
 
+const corteMax = (() => { const t = new Date(String(ctx.MONITOR_META.updated).slice(0, 10)); t.setDate(t.getDate() + 7); return t.toISOString().slice(0, 10); })();
+// secciones opcionales: hechos en el país (locales) y empresas e infraestructura (infra)
+Object.entries(FICHAS).forEach(([id, f]) => {
+  [["locales", ctx.LOCAL_AREAS, ctx.LOCAL_ROLES], ["infra", ctx.INFRA_SECTORES, ctx.INFRA_ROLES]].forEach(([k, K, R]) => {
+    if (f[k] === undefined) return;
+    if (!Array.isArray(f[k])) return err("ficha " + id, `${k} debe ser una lista`);
+    f[k].forEach((x, i) => {
+      const w = `${k}[${i}]`;
+      ["d", "h", "x", "who", "u", "st"].forEach(c => { if (!x[c]) err("ficha " + id, `${w} sin ${c}`); });
+      if (!K[x.k]) err("ficha " + id, `${w} k desconocido "${x.k}"`);
+      if (!R[x.rol]) err("ficha " + id, `${w} rol desconocido "${x.rol}"`);
+      if (![1, 2, 3, 4].includes(x.ev)) err("ficha " + id, `${w} ev fuera de 1-4`);
+      if (x.u && !isUrl(x.u)) err("ficha " + id, `${w} URL mal formada`);
+      if (k === "infra" && !(x.quien === "local" || x.quien === "sin atribuir" || ctx.PAISES.some(p => p.id === x.quien))) err("ficha " + id, `${w} quien debe ser un id de país, "local" o "sin atribuir"`);
+      if (x.d && /^\d{4}-\d{2}-\d{2}$/.test(x.d) && x.d > corteMax) err("ficha " + id, `${w} fecha futura ${x.d}`);
+    });
+  });
+});
+
 // controles generales (revisión del 2026-11-20)
 {
   const corte = String(ctx.MONITOR_META.updated).slice(0, 10), LISTS = ["events", "cases", "failures", "insiders", "leaks", "fondos", "rights", "timeline"];

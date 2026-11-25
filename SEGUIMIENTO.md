@@ -17,8 +17,12 @@ La actualización semanal revisa cada una de estas causas. Si hubo novedades, la
 | Militar de EE.UU. detenido en Gloucester por espiar para Rusia | uk, us, ru | Cargos en la justicia militar de EE.UU. (entregado el 17 nov) | 2026-11 |
 | Igor D'iu, acusado de vigilar a empleados de Palantir para Moscú | us, ru | Juicio en San Francisco | 2026-11 |
 
+## Argentina, en todas las actualizaciones
+
+Cada semana se revisa la ficha de Argentina aunque no le toque el turno: SIDE y demás organismos, causas judiciales de espionaje, leyes, fondos y casos con empresas o infraestructura argentina (energía, telecomunicaciones, puertos, espacio y datos). Temas abiertos: licitación de la hidrovía, estación espacial china de Neuquén, presión de EE.UU. sobre Huawei, juicio de las escuchas de Ciro James, concurso de ingreso a la SIDE.
+
 ## Revisión a fondo por turnos
 
 Además de los hechos de la semana, cada actualización revisa a fondo las **cuatro fichas siguientes** de esta lista (las que llevan más tiempo sin hechos nuevos van primero): busca hechos de los últimos 12 meses que falten, cambios de jefes y de leyes, casos que cambiaron de nivel de evidencia y enlaces caídos. Después mueve el marcador `→` a la primera ficha que sigue sin revisar y anota en CHANGELOG.md qué se revisó. Cuando la lista termina, vuelve a empezar.
 
-Orden (2026-11-23): be, ae, jo, kz · → ro, eg, se, vn · az, rs, rw, ge · dz, br, qa, by · af, dk, md, nl · sg, sy, za, ve · cy, sa, gr, il · uk, in, pk, at · hu, fr, bd, ca · cu, lb, it, va · es, ma, kr, tw · mx, ru, au, ch · co, ua, tr, jp · kp, de, iq, pl · ar, us, cn, ir
+Orden (2026-11-23): be, ae, jo, kz · → ro, eg, se, vn · az, rs, rw, ge · dz, br, qa, by · af, dk, md, nl · sg, sy, za, ve · cy, sa, gr, il · uk, in, pk, at · hu, fr, bd, ca · cu, lb, it, va · es, ma, kr, tw · mx, ru, au, ch · co, ua, tr, jp · kp, de, iq, pl · us, cn, ir

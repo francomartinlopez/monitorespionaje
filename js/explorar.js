@@ -48,7 +48,7 @@
   const norm = s => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function buildIndex() {
     const L = [], add = (o) => { o.t = norm([o.h, o.x, o.extra].join(" ")); L.push(o); };
-    const SEC = { events: ["mapa", "Hecho"], cases: ["casos", "Caso"], failures: ["fallas", "Acierto o falla"], insiders: ["gente", "Persona"], leaks: ["filtraciones", "Filtración"], fondos: ["dinero", "Dinero"] };
+    const SEC = { events: ["mapa", "Hecho"], cases: ["casos", "Caso"], failures: ["fallas", "Acierto o falla"], insiders: ["gente", "Persona"], leaks: ["filtraciones", "Filtración"], fondos: ["dinero", "Dinero"], locales: ["locales", "Hecho en el país"], infra: ["infra", "Empresas e infraestructura"] };
     PAISES.forEach(p => { const f = FICHAS[p.id]; if (!f) return;
       add({ k: "País", href: `#p-${p.id}`, h: p.name, x: f.summary[0], d: "", extra: p.agencies.map(a => a.code + " " + a.name).join(" "), pid: p.id });
       p.agencies.forEach(a => add({ k: "Organismo", href: `#p-${p.id}/organigrama`, h: `${a.code} · ${a.name}`, x: (f.bodies[a.code] || {}).how || "", d: "", pid: p.id }));

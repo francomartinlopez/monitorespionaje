@@ -37,6 +37,9 @@ Las fichas de prueba llevan `"sample": true`. Al cargar contenido real de un pa�
 - `companies` [{n, c: "nacional"|"extranjera", rubro, rel, x}].
 - `struggles` [{a, b, k, stake, state, x}]: luchas de poder (internas, entre agencias, con otros poderes, con la política y la economía).
 - `sources` [{t, u}].
+- `locales` (opcional) [{d, k, rol, h, x, ev, who, u, st}]: hechos de inteligencia dentro del país (espionaje interno, causas judiciales, cambios en el sistema). `k` ∈ `LOCAL_AREAS` (politico, social, judicial, periodistas, sistema) y `rol` ∈ `LOCAL_ROLES` (abuso, control), en `data/meta.js`. Se muestra como sección "Hechos en el país".
+- `infra` (opcional) [{d, k, rol, quien, h, x, ev, who, u, st}]: casos con empresas o infraestructura del país. `k` ∈ `INFRA_SECTORES` (energia, telecom, puertos, espacio, datos); `rol` ∈ `INFRA_ROLES` (presion, plataforma, blanco, vigilancia); `quien` = id del país que actúa, "local" (servicios propios) o "sin atribuir". Se muestra como sección "Empresas e infraestructura". Hoy sólo la ficha de Argentina las usa.
+- El mapa de operaciones tiene un filtro "Dónde" (en el país / en el exterior) que sale solo de `c` y las coordenadas de cada evento.
 
 ## Alertas y relaciones
 - `ALERTS` en `data/meta.js`: {level, tag, date, countries, target, title, text, u, st}. Hechos de los últimos días con fuente. Siempre 4, 8 o 12 (filas completas de cuatro); para completar se suman hechos de menor nivel o ya resueltos, con `level: 0`.
@@ -78,5 +81,6 @@ Licencia: textos y datos CC BY 4.0, código MIT (`LICENSE`).
 - Cifras (presupuesto, personal) siempre con fuente y fecha; si son estimaciones, decirlo.
 
 ## Actualización semanal
+La ficha de Argentina se revisa en todas las actualizaciones, no sólo por turno: SIDE y demás organismos, causas de espionaje, leyes y fondos (`locales`, `rights`, `cases`), y casos de empresas e infraestructura argentina en energía, telecomunicaciones, puertos, espacio y datos (`infra`).
 La lista de causas en curso está en SEGUIMIENTO.md: la tarea semanal busca novedades de cada una, la mantiene al día y carga cada hecho en las fichas de todos los países involucrados.
 Tarea programada desde el 2026-11-16: los lunes a las 05:46 (hora de Argentina) una sesión nueva busca los hechos de la semana, renueva las alertas (4, 8 o 12), suma eventos a las fichas, revisa a fondo cuatro fichas por turno (lista en SEGUIMIENTO.md), retira las alertas de más de 14 días, regenera las páginas por país, valida, sube la versión de caché, anota en CHANGELOG.md, publica en main y manda un resumen por mail a Franco.
