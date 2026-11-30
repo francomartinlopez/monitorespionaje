@@ -1,7 +1,7 @@
-// Ficha de Rumania · contenido real · revisada el 2026-11-16
+// Ficha de Rumania · contenido real · revisada el 2026-11-30
 (window.FICHAS = window.FICHAS || {})["ro"] = {
   "id": "ro",
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "summary": [
     "El Servicio Rumano de Información (SRI) es uno de los servicios internos más grandes de Europa en proporción a la población, heredero en parte de la Securitate de Nicolae Ceaușescu. Lo acompañan el Servicio de Información Exterior (SIE) y la Dirección General de Información de la Defensa (DGIA). El Consejo Supremo de Defensa del País (CSAT), presidido por el jefe del Estado, los coordina.",
     "En diciembre de 2024 la Corte Constitucional anuló la primera vuelta de la elección presidencial. Antes, el presidente había desclasificado informes del SRI y otros servicios sobre una campaña coordinada en TikTok a favor del candidato ultranacionalista Călin Georgescu. Los informes señalaban indicios de un actor estatal. La elección se repitió en mayo de 2025 y ganó Nicușor Dan.",
@@ -67,7 +67,8 @@
   ],
   "events": [
     {"d":"2003-09","lat":44.45,"lon":26.08,"c":"Romania","t":"encubierta","ev":1,"h":"Centro secreto de la CIA","x":"La CIA retiene e interroga a sospechosos de Al Qaeda en un edificio de Bucarest, según el Tribunal Europeo.","u":"https://en.wikipedia.org/wiki/Black_site","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2024-11-24","lat":44.43,"lon":26.1,"c":"Romania","t":"ciber","ev":2,"h":"La campaña de TikTok","x":"Un candidato casi desconocido gana la primera vuelta tras una campaña coordinada en TikTok; los servicios hablaron de un actor estatal.","u":"https://en.wikipedia.org/wiki/2024_Romanian_presidential_election","st":"Wikipedia (síntesis de fuentes)"}
+    {"d":"2024-11-24","lat":44.43,"lon":26.1,"c":"Romania","t":"ciber","ev":2,"h":"La campaña de TikTok","x":"Un candidato casi desconocido gana la primera vuelta tras una campaña coordinada en TikTok; los servicios hablaron de un actor estatal.","u":"https://en.wikipedia.org/wiki/2024_Romanian_presidential_election","st":"Wikipedia (síntesis de fuentes)"},
+    {"d":"2026-09-08","lat":44.43,"lon":26.1,"c":"Romania","t":"contra","ev":2,"h":"El SRI detiene a un ruso que preparaba sabotajes","x":"El SRI detuvo a un ciudadano ruso de 40 años que, según el servicio, filmó bases usadas por la OTAN, centros de comunicaciones e infraestructura crítica para contactos en Rusia. Lo vigilaba desde febrero.","u":"https://unn.ua/en/news/a-russian-national-detained-in-romania-for-preparing-sabotage","st":"UNN (con el SRI)","empresas":{"rubros":["Energía","Comercio y servicios"],"resumen":"El servicio de inteligencia de Rumania detuvo a un ciudadano ruso acusado de filmar bases de la OTAN, centros de comunicaciones e infraestructura crítica para preparar sabotajes. Muestra el riesgo para operadores de infraestructura en Europa del Este."}}
   ],
   "interest": {
     "Russia": 3,

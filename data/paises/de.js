@@ -1,7 +1,7 @@
 // Ficha de Alemania · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["de"] = {
   "id": "de",
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "summary": [
     "Alemania reparte la inteligencia entre tres servicios federales. El Servicio Federal de Inteligencia (BND) espía en el exterior y depende de la Cancillería. La Oficina Federal de Protección de la Constitución (BfV) hace contrainteligencia y vigila el extremismo dentro del país. El Servicio de Contrainteligencia Militar (MAD) cuida a las fuerzas armadas.",
     "Martin Jäger preside el BND desde septiembre de 2025 y quiere convertirlo en la \"primera línea de defensa\" del país. Sinan Selen dirige el BfV desde octubre de 2025 y Martina Rosenberg encabeza el MAD. En octubre de 2026 los tres dijeron ante el Bundestag que Rusia es el adversario más peligroso y que libra una guerra en las sombras contra Alemania.",
@@ -89,7 +89,8 @@
     {"d":"2026-08-18","lat":48.78,"lon":9.18,"c":"Germany","t":"contra","ev":1,"h":"Condena por paquetes con rastreadores","x":"Un tribunal de Stuttgart condena a un ucraniano por explorar blancos de sabotaje para una entidad estatal rusa y absuelve a otros dos.","u":"https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-stuttgart-6St3BJs15825-sabotage-pakete-brand-deutschland-russland-ukraine-urteil-2026-08-18","st":"beck-aktuell (dpa)"},
     {"d":"2026-10-06","lat":52.15,"lon":7.34,"c":"Germany","t":"contra","ev":2,"h":"Detienen a un ex jefe del BND","x":"August Hanning, presidente del BND entre 1998 y 2005, es detenido por recibir unos 2.000 documentos internos del servicio.","u":"https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/ex-bnd-praesidenten-august-hanning-festgenommen-2026-10-06","st":"beck-aktuell"},
     {"d":"2026-10-14","lat":53.56,"lon":9.98,"c":"Germany","t":"contra","ev":1,"h":"Empieza el juicio por el Nord Stream","x":"Un tribunal de Hamburgo juzga a Serhii Kuznietsov, ex oficial ucraniano acusado de dirigir el grupo que voló los gasoductos. La fiscalía sostiene que actuó por orden de autoridades ucranianas.","u":"https://www.euronews.com/2026/10/14/former-ukrainian-military-officer-to-stand-trial-in-germany-over-nord-stream-sabotage","st":"Euronews"},
-    {"d":"2026-10-22","lat":52.25,"lon":14.1,"c":"Germany","t":"contra","ev":2,"h":"Espía en Oder-Spree","x":"Detienen en Brandeburgo a un ucraniano acusado de reunir datos sobre tanques, municiones y bases del flanco este de la OTAN para Rusia.","u":"https://de.euronews.com/2026/10/22/spionage-brandenburg-ukrainer-russland-spion","st":"Euronews"}
+    {"d":"2026-10-22","lat":52.25,"lon":14.1,"c":"Germany","t":"contra","ev":2,"h":"Espía en Oder-Spree","x":"Detienen en Brandeburgo a un ucraniano acusado de reunir datos sobre tanques, municiones y bases del flanco este de la OTAN para Rusia.","u":"https://de.euronews.com/2026/10/22/spionage-brandenburg-ukrainer-russland-spion","st":"Euronews"},
+    {"d":"2026-11-26","lat":51.23,"lon":6.78,"c":"Germany","t":"contra","ev":2,"h":"Admite en Düsseldorf que espió para el FSB","x":"Un hombre con ciudadanía rusa y ucraniana admitió ante el Tribunal Superior Regional de Düsseldorf que vigiló para el FSB a una persona de Attendorn vinculada a las Fuerzas Armadas de Ucrania. Dijo que lo obligaron; el juicio sigue hasta enero de 2027.","u":"https://en.lb.ua/news/2026/11/26/51618_man_germany_admits_spying_russia.html","st":"LB.ua (con dpa)"}
   ],
   "interest": {
     "Russia": 3,

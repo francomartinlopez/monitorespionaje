@@ -1,7 +1,7 @@
-// Ficha de Suecia · contenido real · revisada el 2026-11-15
+// Ficha de Suecia · contenido real · revisada el 2026-11-30
 (window.FICHAS = window.FICHAS || {})["se"] = {
   "id": "se",
-  "updated": "2026-11-15",
+  "updated": "2026-11-30",
   "summary": [
     "Suecia, miembro de la OTAN desde 2024, tiene tres servicios principales. El Instituto Nacional de Radio de Defensa (FRA) intercepta señales con gran capacidad técnica. Los otros dos son el Servicio Militar de Inteligencia y Seguridad (MUST) y el Servicio de Seguridad (Säpo), dirigido por Charlotte von Essen. Su ubicación sobre el Báltico le da acceso a las comunicaciones rusas.",
     "Según la Säpo, Rusia, China e Irán son las principales amenazas. Irán usa a redes criminales suecas, incluidos menores, como intermediarios para atacar blancos israelíes y judíos. En 2023 un ex oficial de la Säpo y del MUST fue condenado a prisión perpetua por espiar para la inteligencia militar rusa durante una década.",
@@ -68,7 +68,9 @@
   "events": [
     {"d":"1987-10","lat":59.6,"lon":17,"c":"Sweden","t":"contra","ev":1,"h":"Fuga de Stig Bergling","x":"El ex policía de seguridad condenado por espiar para la URSS escapa durante un permiso y huye a Moscú.","u":"https://en.wikipedia.org/wiki/Stig_Bergling","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2021-09","lat":59.5,"lon":17.6,"c":"Sweden","t":"contra","ev":1,"h":"Detienen a los hermanos Kia","x":"La Säpo detiene a un ex oficial propio y a su hermano por espiar para la inteligencia militar rusa durante una década.","u":"https://en.wikipedia.org/wiki/Swedish_Security_Service","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2024-05","lat":59.45,"lon":17.4,"c":"Sweden","t":"encubierta","ev":2,"h":"Disparos cerca de la embajada israelí","x":"Una ola de ataques contra blancos israelíes en Estocolmo; la Säpo atribuyó el uso de bandas criminales a Irán.","u":"https://www.iranintl.com/en/202503117330","st":"Iran International"}
+    {"d":"2024-05","lat":59.45,"lon":17.4,"c":"Sweden","t":"encubierta","ev":2,"h":"Disparos cerca de la embajada israelí","x":"Una ola de ataques contra blancos israelíes en Estocolmo; la Säpo atribuyó el uso de bandas criminales a Irán.","u":"https://www.iranintl.com/en/202503117330","st":"Iran International"},
+    {"d":"2026-07-29","lat":59.33,"lon":18.07,"c":"Sweden","t":"contra","ev":1,"h":"Condena por intentar espiar para Rusia","x":"El tribunal de Estocolmo condenó a un ex consultor informático de las Fuerzas Armadas por intentar pasar secretos al FSB y al GRU en un viaje a Moscú en 2025. Recibió atención psiquiátrica obligatoria en lugar de prisión.","u":"https://novayagazeta.eu/articles/2026/07/30/byvshego-it-konsultanta-shvedskoi-armii-osudili-za-popytku-peredat-sekretnye-dannye-fsb-news","st":"Novaya Gazeta Europa"},
+    {"d":"2026-08-10","lat":59.4,"lon":17.9,"c":"Sweden","t":"contra","ev":2,"h":"La Säpo frena una operación del SVR","x":"La Säpo informó que dos oficiales del SVR reclutaron a un empleado de una embajada extranjera para reunir datos sobre las decisiones del gobierno sueco. Los tres dejaron Suecia; la inmunidad diplomática impidió juzgarlos.","u":"https://euromaidanpress.com/2026/08/10/sweden-says-it-stopped-russian-operation-to-discredit-country-and-eu-but-no-one-will-be-prosecuted/","st":"Euromaidan Press (con la Säpo)"}
   ],
   "interest": {
     "Russia": 3,

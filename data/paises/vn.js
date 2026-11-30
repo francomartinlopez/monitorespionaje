@@ -1,7 +1,7 @@
-// Ficha de Vietnam · contenido real · revisada el 2026-11-15
+// Ficha de Vietnam · contenido real · revisada el 2026-11-30
 (window.FICHAS = window.FICHAS || {})["vn"] = {
   "id": "vn",
-  "updated": "2026-11-15",
+  "updated": "2026-11-30",
   "summary": [
     "En Vietnam la inteligencia y la seguridad interior dependen del Ministerio de Seguridad Pública, el organismo más poderoso del Estado de partido único. Su ex ministro To Lam se convirtió en 2024 en secretario general del Partido Comunista. El Ejército tiene su propia Dirección General de Inteligencia de Defensa (conocida como TC2) y desde 2017 un Comando del Ciberespacio.",
     "Los servicios vietnamitas persiguen a disidentes también fuera del país. En 2017 agentes vietnamitas secuestraron en un parque de Berlín a un ex funcionario que pedía asilo; un tribunal alemán condenó a dos cómplices y Alemania expulsó al jefe de inteligencia de la embajada. En 2023 el bloguero Duong Van Thai desapareció en Tailandia y reapareció preso en Hanoi; fue condenado a 12 años.",
@@ -66,7 +66,8 @@
   ],
   "events": [
     {"d":"2017-07-23","lat":52.51,"lon":13.35,"c":"Germany","t":"encubierta","ev":1,"h":"Secuestro de Trinh Xuan Thanh","x":"Agentes vietnamitas secuestran en el Tiergarten de Berlín a un ex ejecutivo petrolero que pedía asilo y lo llevan a Hanoi.","u":"https://www.rfa.org/english/news/vietnam/vietnam-kidnapping-trial-01312023223033.html","st":"Radio Free Asia","op":"secuestro"},
-    {"d":"2023-04","lat":14,"lon":100.6,"c":"Thailand","t":"encubierta","ev":2,"h":"Desaparece Duong Van Thai","x":"El bloguero refugiado desaparece cerca de Bangkok y reaparece preso en Vietnam; organizaciones de derechos humanos acusan a agentes vietnamitas.","u":"https://www.hrw.org/news/2024/10/30/vietnam-quash-verdict-against-democracy-campaigner","st":"Human Rights Watch"}
+    {"d":"2023-04","lat":14,"lon":100.6,"c":"Thailand","t":"encubierta","ev":2,"h":"Desaparece Duong Van Thai","x":"El bloguero refugiado desaparece cerca de Bangkok y reaparece preso en Vietnam; organizaciones de derechos humanos acusan a agentes vietnamitas.","u":"https://www.hrw.org/news/2024/10/30/vietnam-quash-verdict-against-democracy-campaigner","st":"Human Rights Watch"},
+    {"d":"2026-03-09","lat":12.67,"lon":108.04,"c":"Vietnam","t":"contra","ev":1,"h":"Detienen al periodista Le Anh Hung","x":"La policía detuvo en Dak Lak al periodista y bloguero Le Anh Hung por propaganda contra el Estado, un delito con hasta 20 años de prisión. Ya había estado preso entre 2018 y 2023.","u":"https://cpj.org/2026/03/vietnam-arrests-journalist-le-anh-hung-on-propaganda-charge/","st":"CPJ"}
   ],
   "interest": {
     "China": 3,

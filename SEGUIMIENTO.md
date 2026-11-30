@@ -5,7 +5,7 @@ La actualización semanal revisa cada una de estas causas. Si hubo novedades, la
 | Causa | Fichas | Qué esperar | Desde |
 |---|---|---|---|
 | Juicio por el sabotaje del Nord Stream (Serhii Kuznietsov, Hamburgo) | de, ua, pl | Sentencia, prevista hacia febrero de 2027; pedido de extradición de Volodímir Z. | 2026-10 |
-| Nvidia y Jensen Huang: supuesta operación del MSS a través de Alice Huang | cn, us | Huang renunció el 12 nov 2026; el 22 nov el DNI Jay Clayton confirmó que el gobierno investiga a Alice Huang; Huang declara a puerta cerrada ante comités de la Cámara el 1 dic; investigación aparte del fiscal de California; resultado de Wachtell Lipton; posibles cargos | 2026-10 |
+| Nvidia y Jensen Huang: supuesta operación del MSS a través de Alice Huang | cn, us | Huang renunció el 12 nov 2026; el 22 nov el DNI confirmó que se investiga a Alice Huang; el 24 nov la inteligencia dijo al Congreso que el MSS pudo haberla vigilado (CBS); Huang declara a puerta cerrada ante comités de la Cámara el 1 dic; causas penales contra Megaspeed y Super Micro; investigación del fiscal de California; posibles cargos | 2026-10 |
 | Ex agentes de la AISI detenidos por espiar para Rusia | it, ru | Juicio y expulsiones de diplomáticos rusos | 2026-07 |
 | Redes chinas en las Fuerzas Armadas de Taiwán (Ding Xiaohu, Lu Chi-hsien) | tw, cn | Nuevas condenas y retrials ordenados por la Corte Suprema | 2025-11 |
 | Pegasus contra independentistas catalanes (causa en Barcelona) | es | Declaración de la ex directora del CNI, imputaciones | 2022 |
@@ -15,14 +15,15 @@ La actualización semanal revisa cada una de estas causas. Si hubo novedades, la
 | Interferencia china contra la asociación budista de Canberra | au, cn | Juicio | 2025-08 |
 | Periodista japonés detenido en Sajalín | jp, ru | Juicio o canje | 2026-10 |
 | Militar de EE.UU. detenido en Gloucester por espiar para Rusia | uk, us, ru | Cargos en la justicia militar de EE.UU. (entregado el 17 nov) | 2026-11 |
+| Hombre ruso-ucraniano que admitió espiar para el FSB en Attendorn (juicio en Düsseldorf) | de, ru | Sentencia; audiencias hasta enero de 2027 | 2026-11 |
 | Igor D'iu, acusado de vigilar a empleados de Palantir para Moscú | us, ru | Juicio en San Francisco | 2026-11 |
 
 ## Argentina, en todas las actualizaciones
 
-Cada semana se revisa la ficha de Argentina aunque no le toque el turno: SIDE y demás organismos, causas judiciales de espionaje, leyes, fondos y casos con empresas o infraestructura argentina (energía, telecomunicaciones, puertos, espacio y datos). Temas abiertos: licitación de la hidrovía, estación espacial china de Neuquén, presión de EE.UU. sobre Huawei, juicio de las escuchas de Ciro James, concurso de ingreso a la SIDE.
+Cada semana se revisa la ficha de Argentina aunque no le toque el turno: SIDE y demás organismos, causas judiciales de espionaje, leyes, fondos y casos con empresas o infraestructura argentina (energía, telecomunicaciones, puertos, espacio y datos). Temas abiertos: concesión de la hidrovía (adjudicada a Jan De Nul en junio de 2026; seguir la disputa con Great Lakes), estación espacial china de Neuquén, presión de EE.UU. sobre Huawei, juicio de las escuchas de Ciro James (sin fecha de inicio encontrada), concurso de ingreso a la SIDE (inscripción cerrada el 30 nov 2026; el nuevo Cuerpo de Inteligencia arranca el 1 ene 2027), gastos reservados y presupuesto 2027 de la SIDE (181.472 millones de pesos en el proyecto), causa Zanchetta por espionaje a jueces de la Corte.
 
 ## Revisión a fondo por turnos
 
 Además de los hechos de la semana, cada actualización revisa a fondo las **cuatro fichas siguientes** de esta lista (las que llevan más tiempo sin hechos nuevos van primero): busca hechos de los últimos 12 meses que falten, cambios de jefes y de leyes, casos que cambiaron de nivel de evidencia y enlaces caídos. Después mueve el marcador `→` a la primera ficha que sigue sin revisar y anota en CHANGELOG.md qué se revisó. Cuando la lista termina, vuelve a empezar.
 
-Orden (2026-11-23): be, ae, jo, kz · → ro, eg, se, vn · az, rs, rw, ge · dz, br, qa, by · af, dk, md, nl · sg, sy, za, ve · cy, sa, gr, il · uk, in, pk, at · hu, fr, bd, ca · cu, lb, it, va · es, ma, kr, tw · mx, ru, au, ch · co, ua, tr, jp · kp, de, iq, pl · us, cn, ir
+Orden (2026-11-30): be, ae, jo, kz · ro, eg, se, vn · → az, rs, rw, ge · dz, br, qa, by · af, dk, md, nl · sg, sy, za, ve · cy, sa, gr, il · uk, in, pk, at · hu, fr, bd, ca · cu, lb, it, va · es, ma, kr, tw · mx, ru, au, ch · co, ua, tr, jp · kp, de, iq, pl · us, cn, ir

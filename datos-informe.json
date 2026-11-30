@@ -1,9 +1,31 @@
 {
   "web": "Monitor Espionaje",
   "version": "1.3",
-  "generado": "2026-11-25T14:07:03-03:00",
+  "generado": "2026-11-30T05:53:55-03:00",
   "indicadores": [],
   "novedades": [
+    {
+      "id": "2026-11-24-cn-el-mss-habria-vigilado-a-alice-huang",
+      "fecha_dato": "2026-11-24",
+      "titulo": "El MSS habría vigilado a Alice Huang",
+      "resumen": "Según CBS News, funcionarios de EE.UU. dijeron al Congreso que la inteligencia china pudo haber vigilado a una ex ejecutiva de Megaspeed cercana al ex CEO de Nvidia. Megaspeed está investigada en EE.UU. por posible desvío de chips a China, lo que niega.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "CBS News",
+      "url_fuente": "https://www.cbsnews.com/news/chinese-intel-may-have-surveilled-alice-huang-after-affair-nvidia-ceo/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-cn/mapa"
+    },
     {
       "id": "2026-11-18-ru-acusan-a-un-ruso-de-vigilar-a-empleados-de-palantir",
       "fecha_dato": "2026-11-18",
@@ -113,6 +135,29 @@
       "fuente_original": "The Hacker News",
       "url_fuente": "https://thehackernews.com/2026/10/us-shuts-down-over-40-laptop-farms.html",
       "url": "https://francomartinlopez.github.io/monitorespionaje/#p-kp/mapa"
+    },
+    {
+      "id": "2026-09-08-ro-el-sri-detiene-a-un-ruso-que-preparaba-sabotajes",
+      "fecha_dato": "2026-09-08",
+      "titulo": "El SRI detiene a un ruso que preparaba sabotajes",
+      "resumen": "El servicio de inteligencia de Rumania detuvo a un ciudadano ruso acusado de filmar bases de la OTAN, centros de comunicaciones e infraestructura crítica para preparar sabotajes. Muestra el riesgo para operadores de infraestructura en Europa del Este.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Rumania"
+      },
+      "rubros": [
+        "Energía",
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "UNN (con el SRI)",
+      "url_fuente": "https://unn.ua/en/news/a-russian-national-detained-in-romania-for-preparing-sabotage",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-ro/mapa"
     }
   ],
   "agenda": [],

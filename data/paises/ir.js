@@ -1,7 +1,7 @@
 // Ficha de Irán · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["ir"] = {
   "id": "ir",
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "summary": [
     "Irán tiene dos aparatos de inteligencia que compiten entre sí. El Ministerio de Inteligencia (MOIS) es civil y responde al gobierno. La Organización de Inteligencia de la Guardia Revolucionaria (CGRI) y la Fuerza Quds, a cargo de las operaciones en el exterior, responden al líder supremo. La policía, FARAJA, tiene su propia rama de inteligencia.",
     "El país vive su peor crisis desde 1979. Entre diciembre de 2025 y enero de 2026 las fuerzas de seguridad reprimieron protestas en todo el país, con miles de muertos según organizaciones de derechos humanos. El 28 de febrero de 2026 EE.UU. e Israel atacaron Irán y mataron al líder supremo Alí Jamenei. Su hijo Mojtaba lo sucedió.",
@@ -88,7 +88,8 @@
     {"d":"2026-01-08","lat":35.7,"lon":51.4,"c":"Iran","t":"contra","nomap":true,"ev":1,"h":"La masacre de enero","x":"Con internet cortado, las fuerzas de seguridad matan a miles de manifestantes entre el 8 y el 9 de enero.","u":"https://www.amnesty.org/en/latest/news/2026/01/what-happened-at-the-protests-in-iran/","st":"Amnistía Internacional"},
     {"d":"2026-03-06","lat":51.51,"lon":-0.12,"c":"United Kingdom","t":"humana","ev":2,"h":"Detenidos en Londres","x":"La policía detiene a cuatro hombres acusados de vigilar a la comunidad judía de Londres para la inteligencia iraní.","u":"https://www.fdd.org/analysis/2026/03/13/irans-war-across-europe-complacency-must-finally-end/","st":"FDD (The Jewish Chronicle)"},
     {"d":"2026-04-22","lat":35.7,"lon":51.38,"c":"Iran","t":"contra","ev":2,"h":"Ejecuciones por espionaje","x":"Irán ejecuta a la 14.ª persona acusada de espiar para el Mossad desde el inicio de la guerra; las ONG denuncian juicios sin garantías.","u":"https://www.al-monitor.com/originals/2026/04/iran-executes-14th-person-war-over-alleged-mossad-ties-what-know","st":"Al-Monitor"},
-    {"d":"2026-11-11","lat":35.69,"lon":51.39,"c":"Iran","t":"contra","ev":1,"h":"Represalia contra Argentina","x":"Irán declara organizaciones terroristas a la Armada y la Fuerza Aérea argentinas, en respuesta a la medida de Buenos Aires contra la Guardia Revolucionaria.","u":"https://www.emol.com/noticias/Internacional/2026/11/11/1216723/iran-argentina-terroristas.html","st":"Emol (AFP)"}
+    {"d":"2026-11-11","lat":35.69,"lon":51.39,"c":"Iran","t":"contra","ev":1,"h":"Represalia contra Argentina","x":"Irán declara organizaciones terroristas a la Armada y la Fuerza Aérea argentinas, en respuesta a la medida de Buenos Aires contra la Guardia Revolucionaria.","u":"https://www.emol.com/noticias/Internacional/2026/11/11/1216723/iran-argentina-terroristas.html","st":"Emol (AFP)"},
+    {"d":"2026-11-25","lat":43.86,"lon":18.41,"c":"Bosnia and Herz.","t":"humana","ev":2,"h":"Bosnia expulsa a cuatro iraníes por espionaje","x":"El canciller bosnio, Elmedin Konaković, declaró personas no gratas a cuatro iraníes, tres de ellos diplomáticos. Según el medio bosnio Istraga, uno respondía al Ministerio de Inteligencia y los demás a la Guardia Revolucionaria; Irán lo niega.","u":"https://en.apa.az/europe/bosnia-expels-three-iranian-diplomats-amid-spying-allegations-539180","st":"APA (con Istraga)"}
   ],
   "interest": {
     "Israel": 3,

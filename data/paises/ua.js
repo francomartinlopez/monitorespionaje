@@ -1,7 +1,7 @@
 // Ficha de Ucrania · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["ua"] = {
   "id": "ua",
-  "updated": "2026-11-20",
+  "updated": "2026-11-30",
   "summary": [
     "Ucrania tiene tres servicios principales, todos transformados por la guerra con Rusia. El Servicio de Seguridad (SBU) hace contrainteligencia, antiterrorismo y, desde 2022, ataques profundos en Rusia. La Dirección Principal de Inteligencia (GUR) del Ministerio de Defensa hace inteligencia militar y operaciones especiales. El Servicio de Inteligencia Exterior (SZRU) trabaja desde las embajadas.",
     "En enero de 2026 Volodímir Zelenski reorganizó la cúpula: Kirilo Budánov dejó la GUR para dirigir la Oficina del Presidente y lo reemplazó Oleh Ivashchenko. Vasyl Maliuk dejó el SBU, que pasó a conducir en forma interina Yevhen Khmara y, desde julio, Oleksandr Poklad. Rustem Umerov, negociador con Rusia y EE.UU., encabeza el SZRU desde agosto.",
@@ -76,7 +76,8 @@
     {"d":"2024-12-17","lat":55.71,"lon":37.75,"c":"Russia","t":"encubierta","ev":2,"h":"Asesinato del general Kirílov","x":"Un explosivo en un monopatín mata en Moscú al jefe de las tropas químicas rusas; fuentes del SBU se atribuyeron el ataque ante la prensa.","u":"https://en.wikipedia.org/wiki/Igor_Kirillov","st":"Wikipedia (síntesis de fuentes)","op":"asesinato"},
     {"d":"2025-06-01","lat":68.15,"lon":33.46,"c":"Russia","t":"sabotaje","ev":1,"h":"Operación Telaraña","x":"Drones ocultos en camiones salen dentro de Rusia y atacan bases de bombarderos estratégicos; el SBU calculó daños por 7.000 millones de dólares.","u":"https://www.kyivpost.com/post/77301","st":"Kyiv Post"},
     {"d":"2026-04-22","lat":48,"lon":37.8,"c":"Ukraine","t":"encubierta","ev":1,"h":"Ataque a un puesto del FSB","x":"Drones ucranianos destruyen un puesto del FSB en Donetsk ocupado, que coordinaba sabotajes y reclutamiento; mueren 12 oficiales, según Kiev.","u":"https://kyivindependent.com/ukraine-strikes-russian-fsb-command-post-in-occupied-donetsk-killing-12-officers-military-says/","st":"The Kyiv Independent"},
-    {"d":"2026-09-02","lat":50.45,"lon":30.6,"c":"Ukraine","t":"contra","ev":1,"h":"Tiroteo entre el SBU y la GUR","x":"Agentes del SBU disparan contra militares de la GUR durante un allanamiento en Kiev; hay tres heridos.","u":"https://www.osw.waw.pl/en/publikacje/analyses/2026-09-08/sbu-versus-hur-conflict-between-ukraines-security-services","st":"OSW"}
+    {"d":"2026-09-02","lat":50.45,"lon":30.6,"c":"Ukraine","t":"contra","ev":1,"h":"Tiroteo entre el SBU y la GUR","x":"Agentes del SBU disparan contra militares de la GUR durante un allanamiento en Kiev; hay tres heridos.","u":"https://www.osw.waw.pl/en/publikacje/analyses/2026-09-08/sbu-versus-hur-conflict-between-ukraines-security-services","st":"OSW"},
+    {"d":"2026-11-23","lat":44.68,"lon":34.41,"c":"Ukraine","disputed":true,"t":"humana","ev":3,"h":"El FSB detiene en Crimea a un supuesto agente de la GUR","x":"Según el FSB, un ruso nacido en 1990 pasó a la inteligencia militar ucraniana (GUR) el domicilio en Crimea de un ex agente de seguridad de Donetsk, para un futuro asesinato. Sólo existe la versión del FSB.","u":"https://tass.com/society/2223397","st":"TASS (versión del FSB)"}
   ],
   "interest": {
     "Russia": 3,

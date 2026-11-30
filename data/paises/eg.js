@@ -1,4 +1,4 @@
-// Ficha de Egipto · contenido real · revisada el 2026-11-20
+// Ficha de Egipto · contenido real · revisada el 2026-11-30
 (window.FICHAS = window.FICHAS || {})["eg"] = {
   "id": "eg",
   "updated": "2026-11-20",
