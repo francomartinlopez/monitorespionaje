@@ -1,7 +1,7 @@
 // Ficha de Pakistán · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["pk"] = {
   "id": "pk",
-  "updated": "2026-11-17",
+  "updated": "2026-12-07",
   "summary": [
     "La Inteligencia Interservicios (ISI) es el servicio más poderoso de Pakistán y uno de los más influyentes de Asia. Depende formalmente del primer ministro, pero la dirige un general de tres estrellas elegido por el jefe del Ejército. Desde septiembre de 2024 la conduce el teniente general Muhammad Asim Malik, que desde abril de 2025 es además asesor de seguridad nacional, algo inédito para un jefe de la ISI.",
     "La ISI creció en la década de 1980 como canal de armas y dinero de EE.UU. y Arabia Saudita para los muyahidines afganos. Después apoyó a los talibanes y a grupos armados en Cachemira, mientras cooperaba con la CIA contra Al Qaeda. India la acusa de estar detrás de atentados como el de Bombay de 2008 y el de Pahalgam de 2025; Pakistán lo niega.",
@@ -79,7 +79,8 @@
     {"d":"2025-04-22","lat":34.01,"lon":75.32,"c":"India","disputed":true,"t":"encubierta","ev":3,"h":"Atentado de Pahalgam","x":"Hombres armados matan a 26 turistas en Cachemira; India lo atribuye a grupos apoyados por Pakistán, que lo niega.","u":"https://en.wikipedia.org/wiki/2025_Pahalgam_attack","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2026-02-21","lat":34.3,"lon":70.4,"c":"Afghanistan","t":"encubierta","ev":1,"h":"Ataques en Afganistán","x":"Pakistán bombardea siete campamentos del TTP y del Estado Islámico en Nangarhar y Paktika, en lo que llama operaciones basadas en inteligencia.","u":"https://www.dawn.com/news/1975099","st":"Dawn"},
     {"d":"2026-04-10","lat":28.61,"lon":77.21,"c":"India","t":"humana","ev":2,"h":"Cámaras solares cerca de bases indias","x":"La policía de Delhi detiene a once personas acusadas de instalar cámaras con tarjeta SIM para que el ISI siguiera movimientos del Ejército indio, según la policía de Punjab.","u":"https://www.tribuneindia.com/news/top-headlines/457-spies-nabbed-since-operation-sindoor-punjab-police-flag-surge-in-isi-activities/","st":"The Tribune (India)"},
-    {"d":"2026-04-13","lat":33.69,"lon":73.06,"c":"Pakistan","t":"contra","ev":2,"h":"Condenan a tres espías del RAW","x":"Un tribunal paquistaní condena a tres hombres por espiar para India. Según fuentes de seguridad, fueron reclutados por mujeres en redes sociales.","u":"https://english.aaj.tv/news/330456863","st":"Aaj News"}
+    {"d":"2026-04-13","lat":33.69,"lon":73.06,"c":"Pakistan","t":"contra","ev":2,"h":"Condenan a tres espías del RAW","x":"Un tribunal paquistaní condena a tres hombres por espiar para India. Según fuentes de seguridad, fueron reclutados por mujeres en redes sociales.","u":"https://english.aaj.tv/news/330456863","st":"Aaj News"},
+    {"d":"2026-12-05","lat":29.12,"lon":62.08,"c":"Pakistan","t":"encubierta","ev":3,"h":"Ataque a la mina Reko Diq","x":"Una bomba en un vehículo y hombres armados atacaron la mina de cobre y oro Reko Diq, operada por Barrick. El ministro del Interior pakistaní, Mohsin Naqvi, acusó a la inteligencia india (R&AW) sin publicar pruebas; India lo niega. El grupo separatista BLF se adjudicó el ataque.","u":"https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india","st":"Al Jazeera","op":"atentado","por":"in","empresas":{"rubros":["Minería"],"resumen":"Un ataque con una bomba en un vehículo contra la mina de cobre y oro Reko Diq, en Baluchistán, llevó a Barrick a suspender las operaciones sin fecha de regreso. Un grupo separatista se lo adjudicó. Pakistán acusa a la inteligencia india, que lo niega."}}
   ],
   "interest": {
     "India": 3,

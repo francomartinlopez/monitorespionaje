@@ -1,7 +1,7 @@
-// Ficha de Georgia · contenido real · revisada el 2026-11-20
+// Ficha de Georgia · contenido real · revisada el 2026-12-07
 (window.FICHAS = window.FICHAS || {})["ge"] = {
   "id": "ge",
-  "updated": "2026-11-20",
+  "updated": "2026-12-07",
   "summary": [
     "El Servicio de Seguridad del Estado de Georgia (SSG) concentra contraespionaje, antiterrorismo y vigilancia interna, mientras que el Servicio de Inteligencia (GIS) se ocupa del exterior. Rusia ocupa desde la guerra de 2008 Abjasia y Osetia del Sur, alrededor del 20% del territorio.",
     "En septiembre de 2021 un ex empleado filtró miles de archivos del SSG que mostraban escuchas a sacerdotes de la Iglesia ortodoxa, periodistas, políticos de todos los partidos y diplomáticos, incluido el embajador de la UE. El gobierno de Sueño Georgiano dijo que los archivos no eran auténticos, aunque varios espiados confirmaron las conversaciones.",
@@ -47,7 +47,7 @@
     "CSN": {"since":1996,"how":"Consejo de Seguridad Nacional, con funciones de coordinación muy reducidas desde las reformas constitucionales.","staff":"No aplica.","budget":"No aplica.","tech":[],"where":["Tiflis"]},
     "GIS": {"since":1997,"how":"Servicio de Inteligencia de Georgia: inteligencia exterior, dependiente del primer ministro.","staff":"No se publica.","budget":"Secreto en parte.","tech":[],"where":["Tiflis"]},
     "Defensa": {"since":1991,"how":"Inteligencia militar del Ministerio de Defensa, centrada en las fuerzas rusas en los territorios ocupados.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Tiflis"]},
-    "SSG": {"since":2015,"how":"Servicio de Seguridad del Estado: contraespionaje, antiterrorismo y anticorrupción. La agencia operativo-técnica que hace las escuchas depende de él.","staff":"No se publica.","budget":"Público en lo general.","tech":["Escuchas"],"where":["Tiflis","Todo el país"]}
+    "SSG": {"since":2015,"how":"Servicio de Seguridad del Estado: contraespionaje, antiterrorismo y anticorrupción. La agencia operativo-técnica que hace las escuchas depende de él. Lo dirige Tamaz Borashvili desde septiembre de 2026.","staff":"No se publica.","budget":"Público en lo general.","tech":["Escuchas"],"where":["Tiflis","Todo el país"]}
   },
   "civil": [
     "El SSG responde al primer ministro y, según la oposición, al fundador de Sueño Georgiano, Bidzina Ivanishvili.",
@@ -67,7 +67,10 @@
   "events": [
     {"d":"2008-08","lat":42.23,"lon":43.97,"c":"Georgia","t":"ciber","ev":2,"h":"Guerra con Rusia","x":"La invasión rusa se combina con ciberataques a sitios del gobierno georgiano.","u":"https://en.wikipedia.org/wiki/Russo-Georgian_War","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2017-05-29","lat":41.72,"lon":44.79,"c":"Georgia","t":"encubierta","ev":2,"h":"Secuestro de Afgán Mukhtarli","x":"El periodista azerbaiyano exiliado es secuestrado en Tiflis y aparece detenido en Azerbaiyán; denunció la participación de agentes georgianos.","u":"https://oc-media.org/tag/ssg-files","st":"OC Media","op":"secuestro","por":"az"},
-    {"d":"2021-09-13","lat":41.7,"lon":44.8,"c":"Georgia","t":"contra","ev":2,"h":"Filtración de los archivos del SSG","x":"Se publican miles de archivos con escuchas a clérigos, periodistas, políticos y diplomáticos.","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics","st":"OCCRP"}
+    {"d":"2021-09-13","lat":41.7,"lon":44.8,"c":"Georgia","t":"contra","ev":2,"h":"Filtración de los archivos del SSG","x":"Se publican miles de archivos con escuchas a clérigos, periodistas, políticos y diplomáticos.","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics","st":"OCCRP"},
+    {"d":"2026-05-05","lat":41.7,"lon":44.8,"c":"Georgia","t":"contra","ev":2,"h":"Detenido un ex vocero de Ivanishvili","x":"El SSG detuvo a Giorgi Udzilauri, funcionario de Finanzas y ex vocero de la empresa de Bidzina Ivanishvili, por pasar información a un servicio extranjero. El jefe del SSG habló de un país europeo. Él dice que es un caso político.","u":"https://jam-news.net/former-press-secretary-to-bidzina-ivanishvili-detained-on-spying-charges/","st":"JAMnews"},
+    {"d":"2026-05-30","lat":41.72,"lon":44.78,"c":"Georgia","t":"contra","ev":2,"h":"Dos directivos de ONG, acusados de espionaje","x":"El SSG detuvo a Gulbaat Rtskhiladze, director del prorruso Instituto Eurasia, y a Irakli Chikhladze, fundador de un centro del Cáucaso. No nombró al país para el que habrían trabajado. Sus abogados niegan los cargos.","u":"https://oc-media.org/georgia-detains-two-citizens-on-espionage-charges/","st":"OC Media"},
+    {"d":"2026-09-16","lat":41.71,"lon":44.77,"c":"Georgia","t":"contra","ev":1,"h":"Cae un ex jefe del SSG y asume otro","x":"Un tribunal de Tiflis condenó a Grigol Liluashvili, jefe del SSG entre 2019 y 2025, a 13 años por sobornos, que él niega. El mismo día el Parlamento confirmó a Tamaz Borashvili, cuarto jefe del servicio desde abril de 2025.","u":"https://jamestown.org/tbilisis-revolving-security-door-reflects-deeper-purge/","st":"Jamestown Foundation"}
   ],
   "interest": {
     "Russia": 3,
@@ -86,7 +89,8 @@
   ],
   "cases": [
     {"ev":2,"ilegal":true,"d":"2013–2021","h":"Los archivos del SSG","x":"Los archivos filtrados mostraron escuchas sistemáticas a la jerarquía de la Iglesia ortodoxa, políticos de todos los partidos, periodistas y diplomáticos. Varios espiados confirmaron sus conversaciones; el gobierno negó la autenticidad. La fiscalía abrió una investigación sin resultados públicos.","who":"Defensoría del Pueblo, prensa y personas espiadas","missing":"Una investigación judicial independiente.","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics","st":"OCCRP"},
-    {"ev":2,"ilegal":true,"d":"2017","h":"El secuestro de Mukhtarli","x":"El periodista Afgán Mukhtarli dijo que hombres con uniforme georgiano lo secuestraron en Tiflis y lo entregaron en la frontera a Azerbaiyán, donde fue condenado. La investigación georgiana no identificó a los responsables.","who":"Afgán Mukhtarli y organizaciones de prensa","missing":"Identificación de los autores.","u":"https://oc-media.org/tag/ssg-files","st":"OC Media"}
+    {"ev":2,"ilegal":true,"d":"2017","h":"El secuestro de Mukhtarli","x":"El periodista Afgán Mukhtarli dijo que hombres con uniforme georgiano lo secuestraron en Tiflis y lo entregaron en la frontera a Azerbaiyán, donde fue condenado. La investigación georgiana no identificó a los responsables.","who":"Afgán Mukhtarli y organizaciones de prensa","missing":"Identificación de los autores.","u":"https://oc-media.org/tag/ssg-files","st":"OC Media"},
+    {"ev":1,"ilegal":true,"d":"2019–2026","h":"Los sobornos de Grigol Liluashvili","x":"El ex jefe del SSG fue detenido en diciembre de 2025 y condenado en septiembre de 2026 a 13 años de prisión por cuatro cargos de soborno. Niega los cargos. La causa no abarca las escuchas masivas que salieron a la luz durante su gestión.","who":"Tribunal de Tiflis","missing":"","u":"https://jamestown.org/tbilisis-revolving-security-door-reflects-deeper-purge/","st":"Jamestown Foundation"}
   ],
   "failures": [
     {"k":"falla","d":"2021","ev":2,"w":2,"h":"La fuga de archivos","x":"Un ex empleado sacó miles de archivos secretos del servicio sin ser detectado.","why":"La filtración es un hecho; la autenticidad la discute el gobierno.","wx":"Confirmaciones parciales de los espiados.","who":"Prensa georgiana","u":"https://georgiatoday.ge/former-security-officer-allegedly-leaks-surveillance-files-including-kompromats-against-clergy/","st":"Georgia Today"}
@@ -106,8 +110,8 @@
     {"k":"filtracion","rol":"autor","ev":2,"d":"2021-09","h":"Los archivos de vigilancia","x":"Se difunden escuchas del SSG a clérigos, políticos, periodistas y diplomáticos.","obj":"Exponer la vigilancia masiva, según el filtrador.","who":"Prensa georgiana","u":"https://www.intellinews.com/georgia-flooded-with-leaked-surveillance-recordings-of-clergy-221305","st":"Eurasianet, vía bne IntelliNews"}
   ],
   "practicas": {
-    "propios": {"ev":2,"x":"Los archivos muestran escuchas a políticos del propio partido de gobierno.","u":"https://grass.org.ge/en/inmedia/big-brother-is-listening-leaked-state-security-files-show-total-surveillance","st":"GRASS"},
-    "politicos": {"ev":2,"x":"Políticos opositores confirmaron conversaciones que figuran en los archivos filtrados.","u":"https://oldwp.civil.ge/?p=440008","st":"Civil.ge"},
+    "propios": {"ev":2,"x":"Los archivos muestran escuchas a políticos del propio partido de gobierno.","u":"https://globalvoices.org/2021/08/03/georgian-state-security-service-accused-of-mass-surveillance-of-public-figures/","st":"Global Voices (OC Media)"},
+    "politicos": {"ev":2,"x":"El dirigente opositor Mamuka Khazaradze confirmó conversaciones suyas que figuran en los archivos filtrados.","u":"https://oc-media.org/leaked-kompromat-against-the-clergy-rocks-georgia","st":"OC Media"},
     "periodistas": {"ev":2,"x":"Periodistas figuran entre los espiados.","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics","st":"OCCRP"},
     "activistas": {"ev":2,"x":"Activistas de la sociedad civil fueron vigilados, según los archivos.","u":"https://socialjustice.org.ge/en/products/mamkhileblis-mier-faruli-tvaltvalis-metodebis-taobaze-gavrtselebuli-informatsia-sazogadoebis-totaluri-kontrolis-shesakheb-sagangasho-tsnobebs-sheitsavs","st":"Social Justice Center"},
     "aliados": {"ev":2,"x":"El embajador de la UE y personal de embajadas aliadas fueron escuchados, según los archivos.","u":"https://georgiatoday.ge/?p=16225","st":"Georgia Today"},
@@ -133,7 +137,7 @@
     "partidos": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "diaspora": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "empresarios": {"ev":2,"x":"Los archivos incluían seguimiento de operaciones bancarias de personas vigiladas.","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics","st":"OCCRP"},
-    "religiosos": {"ev":2,"x":"Una unidad del SSG vigilaba a la jerarquía de la Iglesia ortodoxa, según los archivos.","u":"https://grass.org.ge/en/inmedia/big-brother-is-listening-leaked-state-security-files-show-total-surveillance","st":"GRASS"},
+    "religiosos": {"ev":2,"x":"Una unidad del SSG vigilaba a la jerarquía de la Iglesia ortodoxa, según los archivos.","u":"https://oc-media.org/leaked-kompromat-against-the-clergy-rocks-georgia","st":"OC Media"},
     "armas": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "inteligencia": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "tecnologia": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
@@ -162,7 +166,7 @@
   ],
   "cuentas": {
     "n": 1,
-    "x": "Las filtraciones de vigilancia masiva no tuvieron responsables."
+    "x": "Las filtraciones de vigilancia masiva no tuvieron responsables. Un ex jefe del SSG fue condenado en 2026, pero por sobornos."
   },
   "doctrina": [
     {"h":"Control interno","x":"Bajo Sueño Georgiano, el servicio vigila a opositores, iglesias y diplomáticos, según archivos filtrados."}
@@ -171,6 +175,7 @@
     {"t":"OCCRP: los archivos del SSG","u":"https://www.occrp.org/en/daily/15182-files-show-georgian-security-service-spied-on-diplomats-journalists-clerics"},
     {"t":"Georgia Today: la filtración que sacudió al país","u":"https://georgiatoday.ge/the-clergy-diplomat-surveillance-leak-that-shook-the-country/"},
     {"t":"Social Justice Center: la vigilancia del SSG","u":"https://socialjustice.org.ge/en/products/mamkhileblis-mier-faruli-tvaltvalis-metodebis-taobaze-gavrtselebuli-informatsia-sazogadoebis-totaluri-kontrolis-shesakheb-sagangasho-tsnobebs-sheitsavs"},
-    {"t":"Wikipedia: Russo-Georgian War","u":"https://en.wikipedia.org/wiki/Russo-Georgian_War"}
+    {"t":"Wikipedia: Russo-Georgian War","u":"https://en.wikipedia.org/wiki/Russo-Georgian_War"},
+    {"t":"Jamestown: los cambios en la conducción del SSG (noviembre de 2026)","u":"https://jamestown.org/tbilisis-revolving-security-door-reflects-deeper-purge/"}
   ]
 };

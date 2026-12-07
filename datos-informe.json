@@ -1,14 +1,150 @@
 {
   "web": "Monitor Espionaje",
   "version": "1.3",
-  "generado": "2026-11-30T05:53:55-03:00",
+  "generado": "2026-12-07T06:07:25-03:00",
   "indicadores": [],
   "novedades": [
+    {
+      "id": "2026-12-05-pk-ataque-a-la-mina-reko-diq",
+      "fecha_dato": "2026-12-05",
+      "titulo": "Ataque a la mina Reko Diq",
+      "resumen": "Un ataque con una bomba en un vehículo contra la mina de cobre y oro Reko Diq, en Baluchistán, llevó a Barrick a suspender las operaciones sin fecha de regreso. Un grupo separatista se lo adjudicó. Pakistán acusa a la inteligencia india, que lo niega.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Pakistán"
+      },
+      "rubros": [
+        "Minería"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Al Jazeera",
+      "url_fuente": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-pk/mapa"
+    },
+    {
+      "id": "2026-12-04-cn-sospechas-sobre-china-por-intrusiones-en-la-cia-y-el-fbi",
+      "fecha_dato": "2026-12-04",
+      "titulo": "Sospechas sobre China por intrusiones en la CIA y el FBI",
+      "resumen": "Funcionarios de EE.UU. sospechan de hackers vinculados a China por intrusiones en organismos públicos con Artex, una herramienta de inteligencia artificial. La firma SpyCloud incluye entre las víctimas a la empresa de telecomunicaciones Charter, que no hizo comentarios. China lo niega.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "The Next Web (con The New York Times)",
+      "url_fuente": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-cn/mapa"
+    },
+    {
+      "id": "2026-12-03-cn-el-ceo-de-nvidia-declara-ante-el-congreso",
+      "fecha_dato": "2026-12-03",
+      "titulo": "El CEO de Nvidia declara ante el Congreso",
+      "resumen": "El CEO de Nvidia, repuesto el 23 de noviembre, declaró en el Congreso de EE.UU. por su relación con una ex ejecutiva de Megaspeed sospechada de trabajar para China. Negó haber dado información sensible. El fiscal general dijo no tener pruebas de delito de la empresa; Megaspeed sigue investigada.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "CBS News",
+      "url_fuente": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-cn/mapa"
+    },
+    {
+      "id": "2026-12-01-de-acusan-a-dos-personas-de-preparar-un-asesinato-para-rusia",
+      "fecha_dato": "2026-12-01",
+      "titulo": "Acusan a dos personas de preparar un asesinato para Rusia",
+      "resumen": "La Fiscalía Federal alemana acusó a dos personas de vigilar, para un servicio de inteligencia ruso, a un empresario con sede en Alemania que envía drones a Ucrania. Según la fiscalía, la vigilancia preparaba su asesinato. Los acusados están detenidos y no hay fecha de juicio.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Alemania"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "Recht & Politik (JPD)",
+      "url_fuente": "https://www.rechtundpolitik.com/justiz/generalbundesanwalt/mutmasslich-geplante-toetungsoperation-bundesanwaltschaft-erhebt-anklage-wegen-spionage-fuer-russland/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-de/mapa"
+    },
+    {
+      "id": "2026-12-01-ca-roban-datos-de-las-redes-del-gobierno",
+      "fecha_dato": "2026-12-01",
+      "titulo": "Roban datos de las redes del gobierno",
+      "resumen": "Canadá confirmó un ciberataque con herramientas de inteligencia artificial que afectó unos 125.000 documentos del sistema de permisos de exportación. El gobierno avisó a unas 4.600 personas y organizaciones. No identificó a los atacantes.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Canadá"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [
+        "Exporta"
+      ],
+      "fuente_original": "AP, vía The Star",
+      "url_fuente": "https://www.thestar.com.my/tech/tech-news/2026/12/02/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-ca/mapa"
+    },
+    {
+      "id": "2026-11-26-tr-dos-detenidos-por-mapear-redes-wifi",
+      "fecha_dato": "2026-11-26",
+      "titulo": "Dos detenidos por mapear redes wifi",
+      "resumen": "Turquía detuvo a dos personas acusadas de registrar redes wifi en Ankara y Estambul para un servicio extranjero no identificado. Según fuentes de seguridad citadas por la agencia estatal, los blancos eran empresas de defensa e instituciones críticas. Los contactaban con avisos de empleo en redes sociales.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Turquía"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [
+        "Vende al Estado"
+      ],
+      "fuente_original": "Agencia Anadolu",
+      "url_fuente": "https://www.aa.com.tr/tr/gundem/mit-koordinesindeki-siber-casusluk-operasyonu-kapsaminda-2-supheli-tutuklandi/4138297",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-tr/mapa"
+    },
     {
       "id": "2026-11-24-cn-el-mss-habria-vigilado-a-alice-huang",
       "fecha_dato": "2026-11-24",
       "titulo": "El MSS habría vigilado a Alice Huang",
-      "resumen": "Según CBS News, funcionarios de EE.UU. dijeron al Congreso que la inteligencia china pudo haber vigilado a una ex ejecutiva de Megaspeed cercana al ex CEO de Nvidia. Megaspeed está investigada en EE.UU. por posible desvío de chips a China, lo que niega.",
+      "resumen": "Según CBS News, funcionarios de EE.UU. dijeron al Congreso que la inteligencia china pudo haber vigilado a una ex ejecutiva de Megaspeed cercana al CEO de Nvidia. Megaspeed está investigada en EE.UU. por posible desvío de chips a China, lo que niega.",
       "tipo": "otro",
       "eje": "Política nacional",
       "alcance": {
@@ -74,7 +210,7 @@
       "id": "2026-11-12-us-renuncia-el-ceo-de-nvidia",
       "fecha_dato": "2026-11-12",
       "titulo": "Renuncia el CEO de Nvidia",
-      "resumen": "Jensen Huang dejó la conducción de Nvidia tras la versión de que una ejecutiva cercana trabajaba para la inteligencia china. Tres comités de la Cámara de Representantes lo citaron a declarar en diciembre.",
+      "resumen": "Jensen Huang dejó la conducción de Nvidia tras la versión de que una ejecutiva cercana trabajaba para la inteligencia china. El directorio lo repuso el 23 de noviembre y en diciembre declaró ante el Congreso.",
       "tipo": "otro",
       "eje": "Política nacional",
       "alcance": {
@@ -93,9 +229,9 @@
       "url": "https://francomartinlopez.github.io/monitorespionaje/#p-us/mapa"
     },
     {
-      "id": "2026-11-08-cn-el-ex-ceo-de-nvidia-blanco-de-una-operacion",
+      "id": "2026-11-08-cn-el-ceo-de-nvidia-blanco-de-una-operacion",
       "fecha_dato": "2026-11-08",
-      "titulo": "El ex CEO de Nvidia, blanco de una operación",
+      "titulo": "El CEO de Nvidia, blanco de una operación",
       "resumen": "Según The New York Times, la inteligencia de EE.UU. cree que el servicio de inteligencia chino reclutó a una ejecutiva cercana al CEO de Nvidia. China lo niega. El caso muestra el riesgo de espionaje en la cadena de chips.",
       "tipo": "otro",
       "eje": "Política nacional",
@@ -113,6 +249,28 @@
       "fuente_original": "Perfil",
       "url_fuente": "https://noticias.perfil.com/noticias/internacionales/sexo-chips-y-espionaje-el-talon-de-aquiles-de-nvidia.phtml",
       "url": "https://francomartinlopez.github.io/monitorespionaje/#p-cn/mapa"
+    },
+    {
+      "id": "2026-11-06-ar-una-norma-deja-a-huawei-y-zte-fuera-de-redes-del-estado",
+      "fecha_dato": "2026-11-06",
+      "titulo": "Una norma deja a Huawei y ZTE fuera de redes del Estado",
+      "resumen": "El Centro Nacional de Ciberseguridad exigirá la certificación estadounidense SCS 9001 a los proveedores de redes sensibles del Estado, incluida Arsat. Huawei, ZTE, Hikvision, Dahua, Hytera y DJI no pueden obtenerla. La norma llegó tras meses de advertencias de la embajada de EE.UU. contra esas marcas.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "nacional",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Argentina"
+      },
+      "rubros": [
+        "Comercio y servicios"
+      ],
+      "subrubros": [],
+      "exposicion": [],
+      "fuente_original": "La Nación",
+      "url_fuente": "https://www.lanacion.com.ar/economia/el-gobierno-comienza-a-restringir-la-llegada-de-celulares-chinos-a-la-argentina-nid06112026/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-ar/infra/10"
     },
     {
       "id": "2026-10-13-kp-caen-granjas-de-laptops",

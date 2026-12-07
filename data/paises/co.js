@@ -1,7 +1,7 @@
 // Ficha de Colombia · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["co"] = {
   "id": "co",
-  "updated": "2026-11-20",
+  "updated": "2026-12-07",
   "summary": [
     "Colombia tiene una de las comunidades de inteligencia más activas de América Latina por su conflicto armado y el narcotráfico. La Dirección Nacional de Inteligencia (DNI) es el servicio civil desde 2011, cuando se disolvió el Departamento Administrativo de Seguridad (DAS) por un escándalo de escuchas ilegales a jueces, periodistas y opositores. Las Fuerzas Militares y la Dirección de Inteligencia Policial (DIPOL) tienen más recursos y peso operativo.",
     "Durante décadas la inteligencia colombiana trabajó estrechamente con EE.UU. y logró golpes como el rescate de Ingrid Betancourt en 2008. En noviembre de 2025 el presidente Gustavo Petro ordenó suspender el envío de inteligencia a EE.UU. por los bombardeos a lanchas en el Caribe, y luego aclaró su alcance.",
@@ -71,7 +71,8 @@
     {"d":"2008-07-02","lat":2,"lon":-72.6,"c":"Colombia","t":"humana","ev":1,"h":"Operación Jaque","x":"Inteligencia militar engaña a las FARC y rescata a Ingrid Betancourt y otros 14 rehenes sin disparos.","u":"https://en.wikipedia.org/wiki/Operation_Jaque","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2009-02","lat":4.65,"lon":-74.1,"c":"Colombia","t":"contra","ev":1,"h":"Escándalo de las chuzadas","x":"Se revela que el DAS escuchaba ilegalmente a jueces, periodistas y opositores.","u":"https://en.wikipedia.org/wiki/Departamento_Administrativo_de_Seguridad","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2026-01-15","lat":4.6,"lon":-74.08,"c":"Colombia","t":"contra","ev":1,"h":"Cuarto director de la DNI con Petro","x":"René Guarín, ex militante del M-19, reemplaza a Jorge Lemus como director encargado de la DNI.","u":"https://www.elespectador.com/judicial/rene-guarin-es-nombrado-oficialmente-director-de-la-direccion-nacional-de-inteligencia-dni/","st":"El Espectador"},
-    {"d":"2026-09","lat":4.6,"lon":-74.08,"c":"Colombia","t":"contra","ev":1,"h":"Un general retirado al frente de la DNI","x":"De la Espriella designa a Jorge Andrés Zuluaga López, ex jefe de inteligencia técnica del Ejército, pese a una investigación pedida por la JEP.","u":"https://colombiareports.com/colombia-appoints-controversial-new-spy-chief/","st":"Colombia Reports"}
+    {"d":"2026-09","lat":4.6,"lon":-74.08,"c":"Colombia","t":"contra","ev":1,"h":"Un general retirado al frente de la DNI","x":"De la Espriella designa a Jorge Andrés Zuluaga López, ex jefe de inteligencia técnica del Ejército, pese a una investigación pedida por la JEP.","u":"https://colombiareports.com/colombia-appoints-controversial-new-spy-chief/","st":"Colombia Reports"},
+    {"d":"2026-11-29","lat":4.6,"lon":-74.08,"c":"Colombia","t":"humana","ev":3,"h":"La Operación Grecia de la DNI","x":"El Tiempo reveló documentos sobre Grecia, una operación de la DNI durante el gobierno de Petro que habría apuntado al registrador nacional, Hernán Penagos. Dos ex directores admiten que existió, pero dan versiones distintas; uno niega que hubiera seguimientos. La autenticidad de parte de los papeles se evalúa.","u":"https://www.diariolasamericas.com/america-latina/documentos-apuntan-un-presunto-plan-prolongar-el-mandato-petro-n5406332","st":"Diario Las Américas (con El Tiempo)"}
   ],
   "interest": {
     "Venezuela": 3,

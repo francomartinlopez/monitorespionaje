@@ -1,7 +1,7 @@
 // Ficha de Israel · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["il"] = {
   "id": "il",
-  "updated": "2026-11-20",
+  "updated": "2026-12-07",
   "summary": [
     "Israel tiene tres pilares de inteligencia. El Mossad opera en el exterior y el Servicio de Seguridad General (Shin Bet) cuida la seguridad interna y los territorios palestinos. La Dirección de Inteligencia Militar (Aman), la más grande, incluye a la Unidad 8200 de interceptación de señales. Los tres responden al primer ministro o al ministro de Defensa.",
     "El 7 de octubre de 2023 fue la mayor falla de su historia. Los jefes de Aman y del Shin Bet de entonces asumieron responsabilidades y dejaron sus cargos, pero a tres años no hay una comisión estatal de investigación: Benjamin Netanyahu se opone y propone un formato distinto.",
@@ -90,7 +90,8 @@
     {"d":"2024-07-31","lat":35.74,"lon":51.45,"c":"Iran","t":"encubierta","ev":1,"h":"Haniyeh en Teherán","x":"El jefe político de Hamás muere en una residencia oficial de Teherán; Israel reconoció la autoría en diciembre de 2024.","u":"https://en.wikipedia.org/wiki/Assassination_of_Ismail_Haniyeh","st":"Wikipedia (síntesis de fuentes)","op":"asesinato"},
     {"d":"2024-09-17","lat":33.85,"lon":35.5,"c":"Lebanon","t":"sabotaje","ev":1,"h":"Los buscapersonas","x":"Miles de buscapersonas y radios de Hezbollah con explosivos ocultos estallan a la vez; Netanyahu reconoció la operación en noviembre de 2024.","u":"https://en.wikipedia.org/wiki/2024_Lebanon_electronic_device_attacks","st":"Wikipedia (síntesis de fuentes)","op":"atentado"},
     {"d":"2025-06-13","lat":34.3,"lon":50,"c":"Iran","t":"sabotaje","ev":2,"h":"Drones armados dentro de Irán","x":"Al iniciar la guerra de junio, agentes del Mossad usan drones montados dentro de Irán contra defensas antiaéreas, según Israel y las propias autoridades iraníes.","u":"https://www.newarab.com/news/how-mossads-network-agents-helped-israel-strike-inside-iran","st":"The New Arab"},
-    {"d":"2026-02-28","lat":35.69,"lon":51.42,"c":"Iran","t":"encubierta","ev":2,"h":"Guerra con Irán y muerte de Jamenei","x":"EE.UU. e Israel atacan Irán y matan al líder supremo; el jefe del Mossad atribuyó a su servicio inteligencia obtenida en el corazón del enemigo.","u":"https://www.arabnews.pk/node/2641548","st":"Arab News","op":"asesinato"}
+    {"d":"2026-02-28","lat":35.69,"lon":51.42,"c":"Iran","t":"encubierta","ev":2,"h":"Guerra con Irán y muerte de Jamenei","x":"EE.UU. e Israel atacan Irán y matan al líder supremo; el jefe del Mossad atribuyó a su servicio inteligencia obtenida en el corazón del enemigo.","u":"https://www.arabnews.pk/node/2641548","st":"Arab News","op":"asesinato"},
+    {"d":"2026-12-06","lat":31.95,"lon":34.89,"c":"Israel","t":"contra","ev":2,"h":"Seis detenidos por espiar para Irán, uno de ellos soldado","x":"El servicio de seguridad interior (Shin Bet) y la policía anunciaron la detención de seis israelíes de entre 20 y 30 años, uno de ellos soldado. Habrían vigilado lugares de Eilat, Ashdod y Netanya para agentes iraníes a cambio de criptomonedas. Cinco serían acusados en Lod.","u":"https://worldisraelnews.com/israeli-soldier-among-six-arrested-in-iranian-cryptocurrency-spy-plot/","st":"World Israel News"}
   ],
   "interest": {
     "Iran": 3,

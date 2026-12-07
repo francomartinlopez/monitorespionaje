@@ -1,7 +1,7 @@
 // Ficha de Cuba · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["cu"] = {
   "id": "cu",
-  "updated": "2026-11-17",
+  "updated": "2026-12-07",
   "summary": [
     "Los servicios cubanos dependen del Ministerio del Interior (MININT). La Dirección de Inteligencia (DI) trabaja en el exterior y la Dirección General de Contrainteligencia vigila a la población. Desde mayo de 2026 se sabe en público que la DI la dirige el general de brigada Ramón Romero Curbelo, que recibió en La Habana al director de la CIA, John Ratcliffe.",
     "Pese a su tamaño, la DI logró algunas de las penetraciones más profundas en el gobierno de EE.UU. Entre sus agentes estuvieron la analista Ana Belén Montes en la Agencia de Inteligencia de Defensa, el funcionario Kendall Myers en el Departamento de Estado y el ex embajador Víctor Manuel Rocha, que espió desde 1981 y fue condenado en 2024.",
@@ -74,7 +74,8 @@
     {"d":"2012-07-22","lat":20.38,"lon":-76.64,"c":"Cuba","t":"encubierta","ev":2,"h":"Muerte de Oswaldo Payá","x":"El opositor muere en un choque; la Comisión Interamericana concluyó en 2023 que agentes del Estado participaron.","u":"https://virginislandsnewsonline.com/en/news/human-rights-body-finds-cuban-govt-responsible-in-2012-deaths-of-dissidents","st":"Reuters","op":"asesinato"},
     {"d":"2023-12-01","lat":25.8,"lon":-80.35,"c":"United States of America","t":"contra","ev":1,"h":"Detienen a Víctor Manuel Rocha","x":"El ex embajador de EE.UU. en Bolivia es detenido en Miami tras confesar su lealtad a Cuba a un agente encubierto del FBI.","u":"https://www.justice.gov/usao-sdfl/pr/former-us-ambassador-and-national-security-council-official-admits-secretly-acting","st":"Departamento de Justicia de EE.UU."},
     {"d":"2026-01-03","lat":10.48,"lon":-66.9,"c":"Venezuela","t":"contra","ev":1,"h":"Mueren 32 cubanos en Caracas","x":"La custodia cubana de Maduro cae en la operación de EE.UU.; 21 de los muertos eran del MININT.","u":"https://www.dawn.com/news/1966185","st":"AFP, vía Dawn"},
-    {"d":"2026-07","lat":25.98,"lon":-80.18,"c":"United States of America","t":"contra","ev":2,"h":"Detienen a un ex oficial de la DGI en Florida","x":"Las autoridades de EE.UU. detienen a Tomás Emilio Hernández Cruz, ex oficial de inteligencia cubano, por ocultar su pasado al pedir la residencia.","u":"https://www.diariolasamericas.com/florida/el-largo-brazo-la-habana-la-amenaza-espionaje-eeuu-n5373217","st":"Diario Las Américas"}
+    {"d":"2026-07","lat":25.98,"lon":-80.18,"c":"United States of America","t":"contra","ev":2,"h":"Detienen a un ex oficial de la DGI en Florida","x":"Las autoridades de EE.UU. detienen a Tomás Emilio Hernández Cruz, ex oficial de inteligencia cubano, por ocultar su pasado al pedir la residencia.","u":"https://www.diariolasamericas.com/florida/el-largo-brazo-la-habana-la-amenaza-espionaje-eeuu-n5373217","st":"Diario Las Américas"},
+    {"d":"2026-12-05","lat":34.26,"lon":-118.75,"c":"United States of America","t":"encubierta","ev":1,"h":"La CIA cuenta su advertencia a Cuba","x":"John Ratcliffe, director de la CIA, contó en un foro en California que en mayo de 2026 viajó a La Habana y advirtió a las autoridades que podían terminar como Nicolás Maduro, capturado por EE.UU. en enero. Cuba dice que no es una amenaza para Washington.","u":"https://hispanicpost.com/2026/12/06/el-director-de-la-cia-advirtio-a-las-autoridades-de-cuba-que-podrian-enfrentarse-a-una-operacion-similar-a-la-de-venezuela/","st":"Hispanic Post (con Reuters)"}
   ],
   "interest": {
     "United States of America": 3,

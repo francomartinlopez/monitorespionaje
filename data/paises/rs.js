@@ -1,7 +1,7 @@
-// Ficha de Serbia · contenido real · revisada el 2026-11-16
+// Ficha de Serbia · contenido real · revisada el 2026-12-07
 (window.FICHAS = window.FICHAS || {})["rs"] = {
   "id": "rs",
-  "updated": "2026-11-16",
+  "updated": "2026-12-07",
   "summary": [
     "La Agencia de Información de Seguridad (BIA) es el servicio civil de Serbia, y la Agencia de Inteligencia Militar (VOA) y la Agencia de Seguridad Militar (VBA) cubren lo militar. Serbia equilibra su candidatura a la Unión Europea con lazos estrechos con Rusia y China, y sus servicios cooperan con los rusos.",
     "En diciembre de 2024 Amnistía Internacional reveló que la policía y la BIA usaron herramientas forenses de la empresa Cellebrite y un programa espía propio, NoviSpy, para infectar teléfonos de periodistas y activistas. Desde noviembre de 2024 el país vive protestas masivas tras la caída de un techo en la estación de Novi Sad, que mató a 16 personas.",
@@ -45,7 +45,7 @@
   ],
   "bodies": {
     "CSN": {"since":2007,"how":"Consejo de Seguridad Nacional presidido por el presidente.","staff":"No aplica.","budget":"No aplica.","tech":[],"where":["Belgrado"]},
-    "BIA": {"since":2002,"how":"Agencia de Información de Seguridad: inteligencia civil interior y exterior y contraespionaje.","staff":"No se publica.","budget":"Secreto en parte.","tech":["NoviSpy","Herramientas forenses"],"where":["Belgrado"]},
+    "BIA": {"since":2002,"how":"Agencia de Información de Seguridad: inteligencia civil interior y exterior y contraespionaje. La dirige Vladimir Orlić desde 2024.","staff":"No se publica.","budget":"Secreto en parte.","tech":["NoviSpy","Herramientas forenses"],"where":["Belgrado"]},
     "VOA": {"since":2010,"how":"Agencia de Inteligencia Militar: inteligencia exterior militar.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Belgrado"]},
     "VBA": {"since":2010,"how":"Agencia de Seguridad Militar: contrainteligencia en las Fuerzas Armadas.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Belgrado"]}
   },
@@ -68,7 +68,10 @@
     {"d":"2003-03-12","lat":44.81,"lon":20.47,"c":"Serbia","t":"encubierta","ev":1,"h":"Asesinato de Zoran Đinđić","x":"Un francotirador mata al primer ministro frente a la sede del gobierno.","u":"https://en.wikipedia.org/wiki/Assassination_of_Zoran_%C4%90in%C4%91i%C4%87","st":"Wikipedia: asesinato de Zoran Đinđić","op":"asesinato"},
     {"d":"2023-09-24","lat":42.97,"lon":20.78,"c":"Kosovo","t":"encubierta","ev":2,"h":"Ataque de Banjska","x":"Un grupo armado serbio mata a un policía kosovar; Kosovo acusa a Belgrado de apoyarlo.","u":"https://en.wikipedia.org/wiki/Banjska_attack","st":"Wikipedia: ataque de Banjska"},
     {"d":"2024-02","lat":44.8,"lon":20.46,"c":"Serbia","t":"ciber","ev":2,"h":"Infección de teléfonos de periodistas","x":"Policías y agentes de la BIA desbloquean teléfonos con Cellebrite e instalan NoviSpy, según Amnistía.","u":"https://www.amnesty.org/en/latest/news/2024/12/serbia-authorities-using-spyware-and-cellebrite-forensic-extraction-tools-to-hack-journalists-and-activists/","st":"Amnistía Internacional"},
-    {"d":"2024-11-01","lat":45.26,"lon":19.83,"c":"Serbia","t":"contra","ev":1,"h":"Derrumbe en Novi Sad","x":"El techo de la estación renovada mata a 16 personas y desata protestas masivas.","u":"https://en.wikipedia.org/wiki/Novi_Sad_railway_station_canopy_collapse","st":"Wikipedia (síntesis de fuentes)"}
+    {"d":"2024-11-01","lat":45.26,"lon":19.83,"c":"Serbia","t":"contra","ev":1,"h":"Derrumbe en Novi Sad","x":"El techo de la estación renovada mata a 16 personas y desata protestas masivas.","u":"https://en.wikipedia.org/wiki/Novi_Sad_railway_station_canopy_collapse","st":"Wikipedia (síntesis de fuentes)"},
+    {"d":"2025-12","lat":44.66,"lon":20.93,"c":"Serbia","t":"contra","ev":1,"h":"Condenan a tres reclutados por Rusia","x":"Un tribunal de Smederevo condenó por espionaje y discriminación racial a tres hombres que actuaron en París y Berlín por encargo de la inteligencia rusa. Entre los hechos figuran cabezas de cerdo frente a mezquitas. Recibieron arresto domiciliario.","u":"https://thegeopost.com/en/ballkan/si-rekrutoi-rusia-spiune-nga-serbia-per-trazira-ne-france-dhe-gjermani/","st":"The Geopost (con Radio Free Europe)"},
+    {"d":"2026-04-27","lat":42.66,"lon":21.16,"c":"Kosovo","t":"humana","ev":1,"h":"Seis años para una empleada de la OSCE en Kosovo","x":"Un tribunal de Pristina condenó a Jelena Đukanović, funcionaria de la OSCE en Mitrovica, por pasar datos a un agente de la BIA. La Cámara de Apelaciones confirmó la pena el 30 de septiembre. La defensa niega los cargos.","u":"https://albeu.com/english/six-year-prison-sentence-confirmed-for-jelena-gjukanovic-for-spying-in-favor-of-serbias-bia/1041302/","st":"Albeu"},
+    {"d":"2026-06-12","lat":44.81,"lon":20.46,"c":"Serbia","t":"senales","ev":2,"h":"La BIA vigila a la redacción de Radar","x":"Un tribunal de Belgrado autorizó a la BIA a vigilar a tres periodistas del semanario Radar por sospecha de espionaje, según documentos que publicó el medio. En octubre la BIA pidió cortar la medida porque no halló indicios.","u":"https://crta.plus/updates/radar-journalists-bia-surveillance-espionage-grounds/","st":"CRTA (con Radar)"}
   ],
   "interest": {
     "Kosovo": 3,
@@ -91,7 +94,8 @@
     {"ev":2,"ilegal":true,"d":"2022–2023","h":"Aleksandar Vulin","x":"El Tesoro de EE.UU. sancionó en 2023 al jefe de la BIA por facilitar actividades rusas en Serbia y por vínculos con una red de narcotráfico. Vulin lo negó y Serbia no lo investigó.","who":"Departamento del Tesoro de EE.UU.","missing":"Un proceso judicial.","u":"https://en.wikipedia.org/wiki/Aleksandar_Vulin","st":"Wikipedia (síntesis de fuentes)"},
     {"ev":1,"ilegal":true,"d":"1946–1990","h":"Los asesinatos de la UDBA","x":"Tribunales alemanes condenaron a ex agentes de la policía secreta yugoslava por el asesinato de emigrados croatas en Alemania.","who":"Tribunal Regional Superior de Múnich","missing":"","u":"https://en.wikipedia.org/wiki/UDBA","st":"Wikipedia (síntesis de fuentes)"},
     {"ev":1,"ilegal":true,"d":"2003","h":"El asesinato de Đinđić","x":"La justicia condenó a ex miembros de la Unidad de Operaciones Especiales de la Seguridad del Estado y del clan mafioso de Zemun. Nunca se aclaró quién dio la orden política.","who":"Tribunal Especial de Belgrado","missing":"","u":"https://en.wikipedia.org/wiki/Assassination_of_Zoran_%C4%90in%C4%91i%C4%87","st":"Wikipedia: asesinato de Zoran Đinđić"},
-    {"ev":2,"ilegal":true,"d":"1999–2024","h":"El asesinato de Ćuruvija","x":"Cuatro ex agentes de la Seguridad del Estado fueron condenados en dos juicios; un tribunal de apelación los absolvió en 2024.","who":"Fiscalía serbia","missing":"Una condena firme.","u":"https://en.wikipedia.org/wiki/Slavko_%C4%86uruvija","st":"Wikipedia: Slavko Ćuruvija"}
+    {"ev":2,"ilegal":true,"d":"1999–2024","h":"El asesinato de Ćuruvija","x":"Cuatro ex agentes de la Seguridad del Estado fueron condenados en dos juicios; un tribunal de apelación los absolvió en 2024.","who":"Fiscalía serbia","missing":"Una condena firme.","u":"https://en.wikipedia.org/wiki/Slavko_%C4%86uruvija","st":"Wikipedia: Slavko Ćuruvija"},
+    {"ev":2,"ilegal":false,"d":"2026","h":"La vigilancia a Radar","x":"El director de la BIA, Vladimir Orlić, pidió vigilar a la directora y a dos periodistas del semanario Radar por sospecha de espionaje. El tribunal lo autorizó en junio y lo extendió dos veces; en octubre la BIA reconoció que no había indicios. En noviembre dos ex agentes denunciaron a Orlić por proponer seguimientos a decenas de estudiantes, profesores y activistas.","who":"Radar, con una orden judicial; dos ex agentes de la BIA","missing":"Una investigación judicial sobre la medida; la BIA no había respondido al 4 de noviembre.","u":"https://crta.plus/updates/radar-journalists-bia-surveillance-espionage-grounds/","st":"CRTA (con Radar)"}
   ],
   "failures": [
     {"k":"falla","d":"2024-11","ev":1,"w":3,"h":"Novi Sad","x":"El derrumbe expuso corrupción en obras públicas y desató la mayor crisis del gobierno de Vučić.","why":"El derrumbe está probado; la responsabilidad penal se investiga.","wx":"Proceso judicial en curso.","who":"Fiscalía de Novi Sad","u":"https://en.wikipedia.org/wiki/Novi_Sad_railway_station_canopy_collapse","st":"Wikipedia (síntesis de fuentes)"}
@@ -105,7 +109,8 @@
     "enlaces": "Cooperación con servicios rusos y, en menor medida, con occidentales."
   },
   "insiders": [
-    {"k":"topo","dir":"sale","ev":2,"d":"2022–2023","n":"Aleksandar Vulin","h":"El jefe de la BIA cercano a Moscú","x":"Según EE.UU., usó su cargo para favorecer a Rusia.","cargo":"Director de la BIA","hacia":"Rusia, según el Tesoro de EE.UU.","fin":"Sancionado por EE.UU.; luego viceprimer ministro.","who":"Departamento del Tesoro de EE.UU.","u":"https://en.wikipedia.org/wiki/Aleksandar_Vulin","st":"Wikipedia (síntesis de fuentes)"}
+    {"k":"topo","dir":"sale","ev":2,"d":"2022–2023","n":"Aleksandar Vulin","h":"El jefe de la BIA cercano a Moscú","x":"Según EE.UU., usó su cargo para favorecer a Rusia.","cargo":"Director de la BIA","hacia":"Rusia, según el Tesoro de EE.UU.","fin":"Sancionado por EE.UU.; luego viceprimer ministro.","who":"Departamento del Tesoro de EE.UU.","u":"https://en.wikipedia.org/wiki/Aleksandar_Vulin","st":"Wikipedia (síntesis de fuentes)"},
+    {"k":"topo","dir":"entra","ev":1,"d":"2025–2026","n":"Jelena Đukanović","h":"La funcionaria de la OSCE","x":"Empleada de la OSCE en Mitrovica, condenada en Kosovo por pasar información a un agente de la BIA. La defensa niega los cargos.","cargo":"Oficial de programas de la OSCE en Kosovo","hacia":"BIA","fin":"Seis años de prisión, confirmados en septiembre de 2026.","who":"Tribunales de Kosovo","u":"https://albeu.com/english/six-year-prison-sentence-confirmed-for-jelena-gjukanovic-for-spying-in-favor-of-serbias-bia/1041302/","st":"Albeu"}
   ],
   "leaks": [
     {"k":"desinfo","rol":"autor","ev":2,"d":"2025","h":"La revolución de colores","x":"El gobierno y medios afines acusan a servicios occidentales de financiar las protestas estudiantiles.","obj":"Desacreditar a los manifestantes.","who":"Organizaciones de medios y observadores","u":"https://en.wikipedia.org/wiki/2024%E2%80%932025_Serbian_anti-corruption_protests","st":"Wikipedia (síntesis de fuentes)"}
@@ -113,7 +118,7 @@
   "practicas": {
     "propios": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "politicos": {"ev":2,"x":"Opositores denunciaron vigilancia durante las protestas.","u":"https://en.wikipedia.org/wiki/2024%E2%80%932025_Serbian_anti-corruption_protests","st":"Wikipedia (síntesis de fuentes)"},
-    "periodistas": {"ev":2,"x":"Periodistas fueron infectados con NoviSpy, según Amnistía.","u":"https://www.amnesty.org/en/latest/news/2024/12/serbia-authorities-using-spyware-and-cellebrite-forensic-extraction-tools-to-hack-journalists-and-activists/","st":"Amnistía Internacional"},
+    "periodistas": {"ev":2,"x":"Periodistas fueron infectados con NoviSpy, según Amnistía. En 2026 la BIA vigiló a tres periodistas del semanario Radar.","u":"https://www.amnesty.org/en/latest/news/2024/12/serbia-authorities-using-spyware-and-cellebrite-forensic-extraction-tools-to-hack-journalists-and-activists/","st":"Amnistía Internacional"},
     "activistas": {"ev":2,"x":"Activistas ambientales y de derechos humanos fueron espiados, según Amnistía.","u":"https://www.amnesty.org/en/latest/news/2024/12/serbia-authorities-using-spyware-and-cellebrite-forensic-extraction-tools-to-hack-journalists-and-activists/","st":"Amnistía Internacional"},
     "aliados": {"ev":0,"x":"Esta ficha no encontró casos documentados."},
     "rivales": {"ev":1,"x":"Kosovo es el blanco central de los servicios.","u":"https://en.wikipedia.org/wiki/Security_Intelligence_Agency","st":"Wikipedia (síntesis de fuentes)"},
@@ -175,6 +180,8 @@
   "sources": [
     {"t":"Amnistía: NoviSpy y Cellebrite en Serbia (2024)","u":"https://www.amnesty.org/en/latest/news/2024/12/serbia-authorities-using-spyware-and-cellebrite-forensic-extraction-tools-to-hack-journalists-and-activists/"},
     {"t":"Wikipedia: Aleksandar Vulin","u":"https://en.wikipedia.org/wiki/Aleksandar_Vulin"},
-    {"t":"Wikipedia: Security Intelligence Agency","u":"https://en.wikipedia.org/wiki/Security_Intelligence_Agency"}
+    {"t":"Wikipedia: Security Intelligence Agency","u":"https://en.wikipedia.org/wiki/Security_Intelligence_Agency"},
+    {"t":"CRTA: la vigilancia de la BIA a Radar (noviembre de 2026)","u":"https://crta.plus/updates/radar-journalists-bia-surveillance-espionage-grounds/"},
+    {"t":"The Geopost: ex agentes denuncian al director de la BIA (noviembre de 2026)","u":"https://thegeopost.com/en/ballkan/skandal-ne-sherbimin-sekret-serb-ish-zyrtaret-padisin-bia-n-per-pergjim-te-studenteve-dhe-aktivisteve/"}
   ]
 };

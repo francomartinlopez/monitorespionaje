@@ -1,7 +1,7 @@
 // Ficha de Turquía · contenido real · revisada el 2026-11-20
 (window.FICHAS = window.FICHAS || {})["tr"] = {
   "id": "tr",
-  "updated": "2026-11-20",
+  "updated": "2026-12-07",
   "summary": [
     "La Organización Nacional de Inteligencia (MİT) concentra la inteligencia exterior, la interior y buena parte de la contrainteligencia de Turquía. Desde 2017 depende directamente del presidente Recep Tayyip Erdoğan. La dirigió Hakan Fidan de 2010 a 2023, hoy canciller, y desde junio de 2023 la dirige İbrahim Kalın, ex vocero presidencial.",
     "En la última década el MİT pasó de recolectar información a actuar: mata con drones a cuadros del PKK en Irak y Siria, trae de vuelta a opositores desde el exterior y maneja a grupos armados sirios. También es el principal negociador del Estado: supervisa el desarme del PKK, que el Parlamento convirtió en ley en 2026, y llevó buena parte de la política hacia Siria.",
@@ -82,7 +82,8 @@
     {"d":"2025-11-25","lat":41.02,"lon":28.6,"c":"Turkey","t":"contra","ev":2,"h":"Red atribuida a los Emiratos","x":"El MİT y la policía detienen a tres personas acusadas de reunir datos de ejecutivos de defensa para la inteligencia emiratí.","u":"https://www.turkiyetoday.com/nation/turkiye-arrests-3-in-defense-industry-espionage-probe-3210397","st":"Türkiye Today"},
     {"d":"2026-01-28","lat":37,"lon":35.43,"c":"Turkey","t":"contra","ev":2,"h":"Red iraní cerca de Incirlik","x":"Detienen a seis personas acusadas de espiar para la Guardia Revolucionaria iraní, con interés en la base de la OTAN.","u":"https://en.yenisafak.com/turkiye/turkiye-arrests-six-for-alleged-spying-for-iran-targeting-key-air-base-3713848","st":"Yeni Şafak"},
     {"d":"2026-02-06","lat":41.05,"lon":28.9,"c":"Turkey","t":"contra","ev":2,"h":"Detenidos por espiar para Israel","x":"El MİT detiene en Estambul a dos hombres acusados de trabajar casi veinte años para el Mossad.","u":"https://www.newarab.com/news/turkey-arrests-two-charges-spying-israel","st":"The New Arab"},
-    {"d":"2026-09-15","lat":39.93,"lon":32.85,"c":"Turkey","t":"ciber","ev":2,"h":"Operación contra ciberespionaje en Ankara","x":"Una operación dirigida por el MİT detiene a cinco personas en una causa por ciberespionaje, según la agencia estatal Anadolu.","u":"https://www.dailysabah.com/turkiye/investigations/mit-led-operation-detains-5-in-ankara-cyber-espionage-probe","st":"Daily Sabah"}
+    {"d":"2026-09-15","lat":39.93,"lon":32.85,"c":"Turkey","t":"ciber","ev":2,"h":"Operación contra ciberespionaje en Ankara","x":"Una operación dirigida por el MİT detiene a cinco personas en una causa por ciberespionaje, según la agencia estatal Anadolu.","u":"https://www.dailysabah.com/turkiye/investigations/mit-led-operation-detains-5-in-ankara-cyber-espionage-probe","st":"Daily Sabah"},
+    {"d":"2026-11-26","lat":41.01,"lon":28.95,"c":"Turkey","t":"contra","ev":2,"h":"Dos detenidos por mapear redes wifi","x":"Una operación coordinada por el MİT llevó a prisión a dos personas acusadas de registrar redes wifi en Ankara y Estambul para un servicio extranjero que no se nombró. Según fuentes de seguridad, buscaban empresas de defensa y edificios del Estado, y cobraban en criptomonedas.","u":"https://www.aa.com.tr/tr/gundem/mit-koordinesindeki-siber-casusluk-operasyonu-kapsaminda-2-supheli-tutuklandi/4138297","st":"Agencia Anadolu","empresas":{"rubros":["Industria"],"exposicion":["Vende al Estado"],"resumen":"Turquía detuvo a dos personas acusadas de registrar redes wifi en Ankara y Estambul para un servicio extranjero no identificado. Según fuentes de seguridad citadas por la agencia estatal, los blancos eran empresas de defensa e instituciones críticas. Los contactaban con avisos de empleo en redes sociales."}}
   ],
   "interest": {
     "Syria": 3,
