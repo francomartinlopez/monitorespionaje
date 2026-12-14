@@ -1,7 +1,7 @@
-// Ficha de Argelia · contenido real · revisada el 2026-11-16
+// Ficha de Argelia · contenido real · revisada el 2026-12-14
 (window.FICHAS = window.FICHAS || {})["dz"] = {
   "id": "dz",
-  "updated": "2026-11-16",
+  "updated": "2026-12-14",
   "summary": [
     "Durante 25 años el Departamento de Inteligencia y Seguridad (DRS) del general Mohamed \"Toufik\" Mediène fue el verdadero centro del poder en Argelia. En 2016 el presidente Abdelaziz Buteflika lo disolvió y repartió sus funciones. Hoy los servicios principales son la Dirección General de Seguridad Interior (DGSI), la Dirección General de Documentación y Seguridad Exterior (DGDSE) y la Dirección Central de Seguridad del Ejército (DCSA).",
     "En la guerra civil de la década de 1990, desertores y periodistas acusaron al DRS de infiltrar y manipular a grupos islamistas armados, incluso en matanzas atribuidas a ellos. El Ejército y los servicios siguen siendo el pilar del poder bajo el presidente Abdelmadjid Tebboune.",
@@ -46,8 +46,8 @@
   "bodies": {
     "HCS": {"since":1989,"how":"Alto Consejo de Seguridad presidido por el presidente.","staff":"No aplica.","budget":"No aplica.","tech":[],"where":["Argel"]},
     "DGDSE": {"since":2016,"how":"Dirección General de Documentación y Seguridad Exterior: inteligencia en el exterior.","staff":"No se publica.","budget":"Secreto.","tech":[],"where":["Argel","Embajadas y consulados"]},
-    "DCSA": {"since":2016,"how":"Dirección Central de Seguridad del Ejército: contrainteligencia militar, con fuerte peso político.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Argel"]},
-    "DGSI": {"since":2016,"how":"Dirección General de Seguridad Interior: contraespionaje, antiterrorismo y vigilancia de la oposición.","staff":"No se publica.","budget":"Secreto.","tech":[],"where":["Argel","Todo el país"]}
+    "DCSA": {"since":2016,"how":"Dirección Central de Seguridad del Ejército: contrainteligencia militar, con fuerte peso político. Cambió de jefe en diciembre de 2025 y otra vez en septiembre de 2026, cuando asumió el general Noureddine Maâche (APS).","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Argel"]},
+    "DGSI": {"since":2016,"how":"Dirección General de Seguridad Interior: contraespionaje, antiterrorismo y vigilancia de la oposición. Desde mayo de 2026 la dirige el general mayor Zahi Mounir, su tercer jefe en un año (APS).","staff":"No se publica.","budget":"Secreto.","tech":[],"where":["Argel","Todo el país"]}
   },
   "civil": [
     "Los servicios responden al presidente y al Estado Mayor del Ejército.",
@@ -69,7 +69,9 @@
     {"d":"1996-03-27","lat":36.27,"lon":2.75,"c":"Algeria","t":"encubierta","ev":3,"h":"Secuestro de los monjes de Tibhirine","x":"Siete monjes franceses son secuestrados y asesinados; el GIA lo reivindicó, pero desertores acusaron al DRS de manipulación.","u":"https://en.wikipedia.org/wiki/Assassination_of_the_monks_of_Tibhirine","st":"Wikipedia (síntesis de fuentes)","op":"secuestro"},
     {"d":"2013-01-16","lat":28.05,"lon":9.56,"c":"Algeria","t":"contra","ev":1,"h":"Toma de In Amenas","x":"Un comando yihadista toma una planta de gas; el asalto del Ejército deja decenas de rehenes muertos.","u":"https://en.wikipedia.org/wiki/In_Amenas_hostage_crisis","st":"Wikipedia: crisis de In Amenas"},
     {"d":"2024-04-29","lat":48.8,"lon":2.35,"c":"France","t":"encubierta","ev":2,"h":"Secuestro de Amir DZ","x":"Un influencer opositor argelino es secuestrado cerca de París; la justicia francesa acusó en 2025 a un agente consular argelino.","u":"https://en.wikipedia.org/wiki/Algeria%E2%80%93France_relations","st":"Wikipedia (síntesis de fuentes)","op":"secuestro"},
-    {"d":"2025-04-14","lat":36.75,"lon":3.06,"c":"Algeria","t":"contra","ev":1,"h":"Expulsión de funcionarios franceses","x":"Argelia expulsa a doce funcionarios franceses tras la detención en Francia de un agente consular por el secuestro de un opositor.","u":"https://en.wikipedia.org/wiki/Algeria%E2%80%93France_relations","st":"Wikipedia: relaciones Argelia–Francia"}
+    {"d":"2025-04-14","lat":36.75,"lon":3.06,"c":"Algeria","t":"contra","ev":1,"h":"Expulsión de funcionarios franceses","x":"Argelia expulsa a doce funcionarios franceses tras la detención en Francia de un agente consular por el secuestro de un opositor.","u":"https://en.wikipedia.org/wiki/Algeria%E2%80%93France_relations","st":"Wikipedia: relaciones Argelia–Francia"},
+    {"d":"2026-07-10","lat":48.86,"lon":2.35,"c":"France","t":"contra","ev":1,"h":"París mantiene preso al agente consular argelino","x":"La cámara de instrucción de París mantuvo en prisión preventiva al agente consular argelino investigado por el intento de secuestro de Amir Boukhors. La fiscalía antiterrorista había pedido liberarlo con control judicial.","u":"https://fr.hespress.com/480827-480827.html","st":"Hespress"},
+    {"d":"2026-11-11","lat":36.59,"lon":2.45,"c":"Algeria","t":"contra","ev":3,"h":"Argelia dice haber desarmado una red de espionaje con un marroquí","x":"Según el Ministerio de Defensa, la Gendarmería desarmó en Tipaza una red que incluía a un marroquí y operaba un sistema ilegal de telecomunicaciones para espiar a favor de terceros. No informó cuántos detenidos hubo.","u":"https://www.aps.dz/fr/algerie/actualite-nationale/mwc8pd6u-demantelement-d-un-reseau-criminel-organise-comptant-un-marocain-activant-dans-la-creation-et-l-exploitation-d-un-systeme-de-telecommunications-illegal-a-des-fins-d-espionnage","st":"APS"}
   ],
   "interest": {
     "Morocco": 3,
@@ -176,6 +178,8 @@
   "sources": [
     {"t":"Wikipedia: Mohamed Mediène","u":"https://en.wikipedia.org/wiki/Mohamed_Medi%C3%A8ne"},
     {"t":"Wikipedia: Algeria–France relations","u":"https://en.wikipedia.org/wiki/Algeria%E2%80%93France_relations"},
-    {"t":"Wikipedia: Algerian Civil War","u":"https://en.wikipedia.org/wiki/Algerian_Civil_War"}
+    {"t":"Wikipedia: Algerian Civil War","u":"https://en.wikipedia.org/wiki/Algerian_Civil_War"},
+    {"t":"APS: asume el nuevo director de la DGSI (mayo de 2026)","u":"https://www.aps.dz/fr/algerie/actualite-nationale/mpfx5nih-au-nom-du-president-de-la-republique-le-general-d-armee-chanegriha-preside-la-ceremonie-d-installation-du-directeur-general-de-la-securite-interieure-le-general-major-zahi-mounir"},
+    {"t":"APS: asume el nuevo director de la DCSA (septiembre de 2026)","u":"https://www.aps.dz/fr/algerie/actualite-nationale/mul4vai0-le-general-d-armee-said-chanegriha-installe-le-directeur-central-de-la-securite-de-l-armee"}
   ]
 };

@@ -1,7 +1,7 @@
 // Ficha del Reino Unido · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["uk"] = {
   "id": "uk",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "summary": [
     "El Reino Unido tiene tres agencias civiles. El Servicio Secreto de Inteligencia (MI6) espía en el exterior y el Servicio de Seguridad (MI5) se ocupa de la contrainteligencia y el antiterrorismo dentro del país. El Cuartel General de Comunicaciones del Gobierno (GCHQ) intercepta comunicaciones y protege las redes. Las tres comparten un presupuesto único y responden a ministros civiles.",
     "Blaise Metreweli dirige el MI6 desde el 1 de octubre de 2025 y es la primera mujer en el cargo. Ken McCallum encabeza el MI5 desde 2020 y Anne Keast-Butler el GCHQ desde 2023. Los tres describen una amenaza simultánea de Rusia, Irán y China.",
@@ -90,7 +90,8 @@
     {"d":"2010-01-01","lat":50.85,"lon":4.35,"c":"Belgium","t":"ciber","ev":1,"h":"Operación Socialist contra Belgacom","x":"El GCHQ hackea a la principal operadora belga para espiar comunicaciones internacionales; la fiscalía belga lo atribuyó al Reino Unido en 2018.","u":"https://en.wikipedia.org/wiki/Operation_Socialist","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2026-03-01","lat":51.68,"lon":-1.78,"c":"United Kingdom","t":"contra","ev":2,"h":"Plan contra la base de Fairford","x":"El MI5 investiga un plan atribuido a Irán contra la base aérea de Fairford, usada por bombarderos de EE.UU.; McCallum dijo que no es el único.","u":"https://english.ahram.org.eg/News/578884.aspx","st":"Ahram Online (AP)"},
     {"d":"2026-11-10","lat":51.86,"lon":-2.24,"c":"United Kingdom","t":"contra","ev":2,"h":"Detienen a un militar de EE.UU. por espiar para Rusia","x":"La policía antiterrorista británica detuvo cerca de Gloucester a un militar estadounidense de 41 años destinado en la OTAN, sospechado de ayudar a la inteligencia rusa. El 17 de noviembre lo entregó a las autoridades militares de EE.UU.","u":"https://www.aljazeera.com/news/2026/11/17/uk-hands-nato-assigned-us-soldier-accused-of-russia-spying-to-us-military","st":"Al Jazeera"},
-    {"d":"2026-12-04","lat":51.515,"lon":-0.1,"c":"United Kingdom","t":"contra","ev":3,"h":"Se declara inocente un acusado de ayudar a Irán","x":"Un británico-iraní de 39 años, de Liverpool, se declaró inocente en Londres del cargo de ofrecer ayuda a la inteligencia iraní. Según la fiscalía, escribió al consulado de Irán y trató con una persona encubierta. El juicio será en 2027.","u":"https://whtc.com/2026/12/04/british-iranian-national-pleads-not-guilty-to-assisting-iranian-intelligence/","st":"Reuters, vía WHTC"}
+    {"d":"2026-12-04","lat":51.515,"lon":-0.1,"c":"United Kingdom","t":"contra","ev":3,"h":"Se declara inocente un acusado de ayudar a Irán","x":"Un británico-iraní de 39 años, de Liverpool, se declaró inocente en Londres del cargo de ofrecer ayuda a la inteligencia iraní. Según la fiscalía, escribió al consulado de Irán y trató con una persona encubierta. El juicio será en 2027.","u":"https://whtc.com/2026/12/04/british-iranian-national-pleads-not-guilty-to-assisting-iranian-intelligence/","st":"Reuters, vía WHTC"},
+    {"d":"2026-12-09","lat":51.5,"lon":-0.13,"c":"United Kingdom","t":"contra","ev":3,"h":"Acusan a un hombre de vigilar a diplomáticos británicos para Irán","x":"Siavash Rastinifard, británico-iraní de 45 años, fue acusado de ayudar a la inteligencia iraní vigilando a personal de la Cancillería que trabaja sobre Irán. Londres convocó al embajador iraní; la embajada niega la acusación.","u":"https://www.itv.com/news/2026-12-09/suspect-charged-with-spying-on-uk-foreign-office-staff-for-iran","st":"ITV News"}
   ],
   "interest": {
     "Russia": 3,

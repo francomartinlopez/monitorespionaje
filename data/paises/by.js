@@ -1,7 +1,7 @@
-// Ficha de Bielorrusia · contenido real · revisada el 2026-11-17
+// Ficha de Bielorrusia · contenido real · revisada el 2026-12-14
 (window.FICHAS = window.FICHAS || {})["by"] = {
   "id": "by",
-  "updated": "2026-11-17",
+  "updated": "2026-12-14",
   "summary": [
     "Bielorrusia es el único país europeo cuyo servicio de seguridad conserva el nombre de Comité de Seguridad del Estado (KGB). Lo dirige Iván Tertel, uno de los hombres más cercanos a Alexandr Lukashenko. El KGB, la Dirección contra el Crimen Organizado (GUBOPiK) y el Centro Operativo y Analítico, que controla las comunicaciones, son la base del aparato represivo.",
     "Tras las protestas por el fraude electoral de 2020, los servicios detuvieron a decenas de miles de personas; organizaciones de derechos humanos documentaron torturas. En mayo de 2021 las autoridades obligaron a aterrizar en Minsk un vuelo de Ryanair con una falsa amenaza de bomba para detener al periodista Román Protasévich. Desde 2024 el KGB negocia con EE.UU. la liberación de presos políticos a cambio del alivio de sanciones.",
@@ -46,7 +46,7 @@
   "bodies": {
     "CS": {"since":1991,"how":"Consejo de Seguridad presidido por Lukashenko, que coordina a las fuerzas de seguridad.","staff":"No se publica.","budget":"Dentro de la Presidencia.","tech":[],"where":["Minsk"]},
     "OAC": {"since":2008,"how":"Centro Operativo y Analítico de la Presidencia: controla la infraestructura de comunicaciones, la seguridad de la información y las escuchas técnicas.","staff":"No se publica.","budget":"Secreto.","tech":["Interceptación","Control de internet"],"where":["Minsk"]},
-    "GRU": {"since":1992,"how":"Dirección Principal de Inteligencia del Estado Mayor: inteligencia militar, estrechamente ligada a la rusa.","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Minsk"]},
+    "GRU": {"since":1992,"how":"Dirección Principal de Inteligencia del Estado Mayor: inteligencia militar, estrechamente ligada a la rusa. Desde octubre de 2026 la dirige el coronel Aliaksei Khuziakhmetau (Charter97).","staff":"No se publica.","budget":"Dentro de Defensa.","tech":[],"where":["Minsk"]},
     "KGB": {"since":1991,"how":"Comité de Seguridad del Estado: contraespionaje, inteligencia exterior y persecución de la oposición. Mantiene una lista de \"terroristas\" con opositores.","staff":"No se publica.","budget":"Secreto.","tech":[],"where":["Minsk","Todo el país","Embajadas"]},
     "GUBOPiK": {"since":1991,"how":"Dirección contra el Crimen Organizado y la Corrupción del Ministerio del Interior: desde 2020 se dedica a perseguir a manifestantes y opositores en internet.","staff":"No se publica.","budget":"Dentro del Interior.","tech":["Vigilancia de redes"],"where":["Minsk"]}
   },
@@ -68,7 +68,12 @@
   "events": [
     {"d":"1999-09-16","lat":53.9,"lon":27.56,"c":"Belarus","t":"encubierta","ev":2,"h":"Desaparición de Gonchar y Krasovski","x":"Desaparecen el opositor Víktor Gonchar y el empresario Anatoli Krasovski; un ex miembro de una unidad especial confesó en 2019 haber participado en los asesinatos.","u":"https://en.wikipedia.org/wiki/Viktar_Hanchar","st":"Wikipedia (síntesis de fuentes)","op":"secuestro"},
     {"d":"2021-05-23","lat":53.88,"lon":28.03,"c":"Belarus","t":"contra","ev":1,"h":"Desvío del vuelo de Ryanair","x":"Un caza escolta a Minsk un vuelo de Atenas a Vilna tras una falsa amenaza de bomba; detienen al periodista Román Protasévich.","u":"https://en.wikipedia.org/wiki/Ryanair_Flight_4978","st":"Wikipedia (síntesis de fuentes)"},
-    {"d":"2025-12","lat":54.69,"lon":25.28,"c":"Lithuania","t":"sabotaje","ev":2,"h":"Globos sobre Lituania","x":"Lituania declara la emergencia nacional por globos de contrabando lanzados desde Bielorrusia, que cerraron el aeropuerto de Vilna varias veces.","u":"https://isans.org/analysis/belarus-review/belarus-review-by-isans-december-15-2025.html","st":"iSANS"}
+    {"d":"2025-12","lat":54.69,"lon":25.28,"c":"Lithuania","t":"sabotaje","ev":2,"h":"Globos sobre Lituania","x":"Lituania declara la emergencia nacional por globos de contrabando lanzados desde Bielorrusia, que cerraron el aeropuerto de Vilna varias veces.","u":"https://isans.org/analysis/belarus-review/belarus-review-by-isans-december-15-2025.html","st":"iSANS"},
+    {"d":"2025-12-24","lat":53.9,"lon":27.56,"c":"Belarus","t":"contra","ev":3,"h":"El KGB dice haber descubierto a más de 70 agentes extranjeros","x":"El jefe del KGB, Ivan Tertel, informó a Lukashenko que en 2025 expuso a más de 70 agentes de servicios extranjeros. No presentó pruebas independientes.","u":"https://www.belarus.by/en/government/events/over-70-foreign-spies-stopped-by-belarus-kgb-in-2025_i_205161.html","st":"Portal oficial de Bielorrusia"},
+    {"d":"2026-02-09","lat":52.23,"lon":21.01,"c":"Poland","t":"humana","ev":2,"h":"Polonia detiene a un bielorruso que espiaba para Minsk","x":"La Agencia de Seguridad Interna (ABW), con servicios de Alemania y Lituania, detuvo a un bielorruso. La fiscalía dice que desde 2024 relevó instalaciones de defensa en los tres países para la inteligencia militar bielorrusa.","u":"https://www.lrt.lt/en/news-in-english/19/2848203/poland-detains-belarusian-man-on-suspicion-of-spying-for-minsk-including-in-lithuania","st":"LRT"},
+    {"d":"2026-04-02","lat":53.9,"lon":27.56,"c":"Belarus","t":"contra","ev":3,"h":"Quince años de prisión para un lituano en Bielorrusia","x":"Un tribunal bielorruso condenó por espionaje a un ciudadano lituano detenido en 2024. Funcionarios de Lituania lo ven como una forma de presión de Minsk.","u":"https://lrt.lt/en/news-in-english/19/2886121/lithuanian-sentenced-to-15-years-in-belarus-prison-officials-perceive-pressure-tactics","st":"LRT"},
+    {"d":"2026-04-15","lat":55.71,"lon":21.13,"c":"Lithuania","t":"humana","ev":1,"h":"Condenan en Klaipėda a una pareja que espiaba para Bielorrusia","x":"Un tribunal lituano condenó a siete y seis años y medio de prisión a dos personas. Pasaron a la inteligencia militar bielorrusa datos de las fuerzas armadas, equipos de la OTAN y la oposición.","u":"https://www.lrt.lt/en/news-in-english/19/2899293/lithuanian-court-sentences-couple-for-spying-for-belarus","st":"LRT"},
+    {"d":"2026-05-14","lat":50.45,"lon":30.52,"c":"Ukraine","t":"ciber","ev":2,"h":"Ghostwriter vuelve contra Ucrania","x":"La empresa ESET atribuyó a Ghostwriter, grupo alineado con Bielorrusia, una nueva ola de correos falsos contra el gobierno y el ejército de Ucrania. Hubo víctimas también en Polonia y Lituania.","u":"https://thehackernews.com/2026/05/ghostwriter-targets-ukrainian.html","st":"The Hacker News"}
   ],
   "interest": {
     "Poland": 3,
@@ -176,6 +181,8 @@
     {"t":"Defence24: el papel del KGB en Bielorrusia","u":"https://defence24.com/geopolitics/the-role-of-the-kgb-in-the-belarusian-power-architecture"},
     {"t":"Anuario 2026: el KGB y los presos políticos","u":"https://nmn.media/yearbook/2026/en/page4.html"},
     {"t":"AP: liberación de Bialiatski y Kolesnikova","u":"https://kutv.com/news/nation-world/belarus-frees-dozens-of-prisoners-including-nobel-prize-laureate-as-us-lifts-sanctions"},
-    {"t":"Wikipedia: Ryanair Flight 4978","u":"https://en.wikipedia.org/wiki/Ryanair_Flight_4978"}
+    {"t":"Wikipedia: Ryanair Flight 4978","u":"https://en.wikipedia.org/wiki/Ryanair_Flight_4978"},
+    {"t":"Charter97: nuevo jefe de la inteligencia militar (oct 2026)","u":"https://charter97.org/en/news/2026/10/14/701894/"},
+    {"t":"LRT: condena en Klaipėda por espiar para Bielorrusia (abr 2026)","u":"https://www.lrt.lt/en/news-in-english/19/2899293/lithuanian-court-sentences-couple-for-spying-for-belarus"}
   ]
 };

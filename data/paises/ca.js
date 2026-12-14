@@ -1,7 +1,7 @@
 // Ficha de Canadá · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["ca"] = {
   "id": "ca",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "summary": [
     "Canadá integra la alianza Cinco Ojos y no tiene un servicio de inteligencia humana en el exterior como la CIA o el MI6. Su peso está en el Establecimiento de Seguridad de las Comunicaciones (CSE), que intercepta señales y hace ciberoperaciones, y en el Servicio Canadiense de Inteligencia de Seguridad (CSIS), dirigido desde octubre de 2024 por Daniel Rogers. La Policía Montada (RCMP) investiga los delitos de seguridad nacional.",
     "La injerencia extranjera dominó el debate desde 2023. Una comisión pública presidida por la jueza Marie-Josée Hogue concluyó en 2025 que China es el principal autor de injerencia en Canadá. En 2023 Canadá expulsó a un diplomático chino que buscaba información sobre un diputado opositor, y en agosto de 2026 empezó a funcionar el registro de agentes de influencia extranjera.",
@@ -65,7 +65,8 @@
     {"d":"1981-08","dir":"recorta","area":"Debido proceso","h":"Comisión McDonald","x":"Revela delitos de la policía de seguridad de la RCMP y propone separar la inteligencia de la policía."},
     {"d":"2015-06","dir":"amplia","area":"Privacidad","h":"Ley antiterrorista C-51","x":"Permite al CSIS actuar para reducir amenazas y amplía el intercambio de datos."},
     {"d":"2019-06","dir":"recorta","area":"Debido proceso","h":"Ley C-59","x":"Crea órganos de revisión y limita los poderes de 2015."},
-    {"d":"2024-06","dir":"amplia","area":"Privacidad","h":"Ley C-70","x":"Amplía las herramientas contra la injerencia y crea el registro de agentes extranjeros."}
+    {"d":"2024-06","dir":"amplia","area":"Privacidad","h":"Ley C-70","x":"Amplía las herramientas contra la injerencia y crea el registro de agentes extranjeros."},
+    {"d":"2026-12-10","dir":"amplia","area":"Inteligencia exterior","h":"Canadá tendrá un servicio de espionaje en el exterior","x":"El primer ministro Mark Carney anunció el primer servicio canadiense de inteligencia humana en el exterior, que nacerá dentro del CSIS. El proyecto irá al Parlamento a comienzos de 2027."}
   ],
   "events": [
     {"d":"1945-09-05","lat":45.42,"lon":-75.7,"c":"Canada","t":"contra","ev":1,"h":"Deserción de Gouzenko","x":"Un cifrador soviético deserta en Ottawa con documentos sobre redes de espionaje en Occidente.","u":"https://en.wikipedia.org/wiki/Igor_Gouzenko","st":"Wikipedia (síntesis de fuentes)"},
@@ -77,7 +78,8 @@
     {"d":"2024-10-14","lat":45.42,"lon":-75.7,"c":"Canada","t":"contra","ev":1,"h":"Expulsión de seis diplomáticos indios","x":"Canadá los vincula con la campaña de violencia contra separatistas sijs.","u":"https://en.wikipedia.org/wiki/2023–25_Canada–India_diplomatic_row","st":"Wikipedia: 2023–25 Canada–India diplomatic row"},
     {"d":"2026-07","lat":50.45,"lon":3.95,"c":"Belgium","t":"contra","ev":2,"h":"Una pasante canadiense en la OTAN, detenida","x":"Bélgica detiene a Biwei Zhang, pasante canadiense de origen chino en el cuartel militar de la OTAN en Mons, por sospecha de espionaje.","u":"https://thehub.ca/2026/08/16/its-going-to-happen-again-former-csis-head-on-how-china-snuck-a-spy-into-canadas-nato-mission/","st":"The Hub"},
     {"d":"2026-11-25","lat":50.45,"lon":3.95,"c":"Belgium","t":"contra","ev":2,"h":"La pasante de la OTAN, con control electrónico","x":"Un tribunal de Mons resolvió que Biwei Zhang espere el juicio fuera de la cárcel, con control electrónico. La fiscalía apeló, según CBC. Bélgica no nombró al país para el que habría espiado.","u":"https://www.thebrief.news/en/standard/article/47452/belgian-court-rules-alleged-nato-spy-should-leave-prison-before-trial","st":"The Brief (con The Globe and Mail)"},
-    {"d":"2026-12-01","lat":45.42,"lon":-75.7,"c":"Canada","t":"ciber","ev":1,"h":"Roban datos de las redes del gobierno","x":"El ministro de Defensa, David McGuinty, confirmó el robo de datos en un ciberataque hecho con herramientas de inteligencia artificial. Afectó unos 125.000 documentos del sistema de permisos de exportación. Canadá no identificó a los atacantes.","u":"https://www.thestar.com.my/tech/tech-news/2026/12/02/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat","st":"AP, vía The Star","empresas":{"rubros":["Industria"],"exposicion":["Exporta"],"resumen":"Canadá confirmó un ciberataque con herramientas de inteligencia artificial que afectó unos 125.000 documentos del sistema de permisos de exportación. El gobierno avisó a unas 4.600 personas y organizaciones. No identificó a los atacantes."}}
+    {"d":"2026-12-01","lat":45.42,"lon":-75.7,"c":"Canada","t":"ciber","ev":1,"h":"Roban datos de las redes del gobierno","x":"El ministro de Defensa, David McGuinty, confirmó el robo de datos en un ciberataque hecho con herramientas de inteligencia artificial. Afectó unos 125.000 documentos del sistema de permisos de exportación. Canadá no identificó a los atacantes.","u":"https://www.thestar.com.my/tech/tech-news/2026/12/02/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat","st":"AP, vía The Star","empresas":{"rubros":["Industria"],"exposicion":["Exporta"],"resumen":"Canadá confirmó un ciberataque con herramientas de inteligencia artificial que afectó unos 125.000 documentos del sistema de permisos de exportación. El gobierno avisó a unas 4.600 personas y organizaciones. No identificó a los atacantes."}},
+    {"d":"2026-12-08","lat":50.85,"lon":4.35,"c":"Belgium","t":"contra","ev":3,"h":"La pasante de la OTAN sigue presa","x":"Tras la apelación de la fiscalía belga, la pasante canadiense detenida por espionaje no pasará a control electrónico y seguirá en prisión. Según fuentes de Reuters, los investigadores sospechan vínculos con China.","u":"https://wtvbam.com/2026/12/08/nato-intern-suspected-of-espionage-to-remain-in-prison-in-belgium","st":"Reuters, vía WTVB"}
   ],
   "interest": {
     "China": 3,
@@ -194,6 +196,7 @@
     {"t":"Comité de la Cámara de los Comunes: injerencia extranjera (2026)","u":"https://openparliament.ca/committees/house-affairs/45-1/20/"},
     {"t":"CBC: Daniel Rogers, nuevo director del CSIS","u":"https://www.cbc.ca/lite/story/1.7353008"},
     {"t":"ThePrint: la RCMP y el caso Nijjar (2026)","u":"https://theprint.in/diplomacy/no-evidence-linking-indian-govt-to-killing-of-nijjar-says-rcmp-3-years-after-trudeau-accusations/2980674/"},
-    {"t":"Wikipedia: Canadian Security Intelligence Service","u":"https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service"}
+    {"t":"Wikipedia: Canadian Security Intelligence Service","u":"https://en.wikipedia.org/wiki/Canadian_Security_Intelligence_Service"},
+    {"t":"Al Jazeera: Canadá crea un servicio de inteligencia exterior (dic 2026)","u":"https://aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service"}
   ]
 };

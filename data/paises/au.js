@@ -1,7 +1,7 @@
 // Ficha de Australia · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["au"] = {
   "id": "au",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "summary": [
     "Australia integra la alianza Cinco Ojos y aloja Pine Gap, una de las principales bases de inteligencia de señales de EE.UU. Sus servicios son el Servicio Secreto de Inteligencia (ASIS), la Dirección de Señales (ASD), la Organización de Inteligencia de Defensa (DIO) y la Organización de Inteligencia de Seguridad (ASIO), coordinados por la Oficina de Inteligencia Nacional (ONI).",
     "El director de la ASIO, Mike Burgess, advirtió que el espionaje y la injerencia extranjera superaron al terrorismo como principal amenaza, con China a la cabeza. En agosto de 2025 Australia expulsó al embajador de Irán después de que la ASIO concluyera que la Guardia Revolucionaria ordenó incendios contra blancos judíos en Sídney y Melbourne.",
@@ -77,7 +77,8 @@
     {"d":"2025-12-14","lat":-33.89,"lon":151.2,"c":"Australia","t":"contra","ev":1,"h":"Ataque de Bondi","x":"Un ataque terrorista durante una celebración de Janucá mata a 15 personas; una comisión real examina a las agencias.","u":"https://www.australianjewishnews.com/chief-defends-asios-resourcing-after-bondi/amp/","st":"Australian Jewish News"},
     {"d":"2026-02-11","lat":-35.28,"lon":149.13,"c":"Australia","t":"contra","ev":2,"h":"Acusados por espiar a budistas","x":"La policía federal acusa a dos ciudadanos chinos de reunir información sobre una asociación budista de Canberra para un servicio extranjero.","u":"https://afp.gov.au/news-centre/media-release/two-further-chinese-nationals-charged-foreign-interference-canberra","st":"Policía Federal Australiana"},
     {"d":"2026-08-21","lat":-27.47,"lon":153.03,"c":"Australia","t":"contra","ev":2,"h":"Acusado de pasar datos de Ucrania a Rusia","x":"Un ruso-australiano habría entrado al ejército ucraniano para obtener información para la inteligencia rusa, según la policía.","u":"https://www.aljazeera.com/news/2026/8/21/australia-charges-man-for-passing-ukrainian-military-intel-to-russia","st":"Al Jazeera"},
-    {"d":"2026-09-30","lat":-35.28,"lon":149.13,"c":"Australia","t":"contra","ev":2,"h":"Retiran un cargo en la causa de los budistas","x":"La Justicia de Canberra dejó sin efecto el cargo contra un ciudadano chino de 26 años acusado de vigilar a una asociación budista. Dos mujeres siguen acusadas y vuelven al tribunal en diciembre.","u":"https://www.abc.net.au/news/2026-09-30/charges-against-alleged-chinese-spy-dropped/107211166","st":"ABC News (Australia)"}
+    {"d":"2026-09-30","lat":-35.28,"lon":149.13,"c":"Australia","t":"contra","ev":2,"h":"Retiran un cargo en la causa de los budistas","x":"La Justicia de Canberra dejó sin efecto el cargo contra un ciudadano chino de 26 años acusado de vigilar a una asociación budista. Dos mujeres siguen acusadas y vuelven al tribunal en diciembre.","u":"https://www.abc.net.au/news/2026-09-30/charges-against-alleged-chinese-spy-dropped/107211166","st":"ABC News (Australia)"},
+    {"d":"2026-12-08","lat":-33.87,"lon":151.21,"c":"Australia","t":"contra","ev":3,"h":"Detienen en Sídney a un acusado de colaborar con el MSS","x":"La Policía Federal acusó a Shen Yixin, australiano de 40 años, de injerencia extranjera y de apoyar al Ministerio de Seguridad del Estado (MSS) chino. Según la policía, contrató a un detective para reunir datos de un activista de Hong Kong.","u":"https://www.abc.net.au/news/2026-12-09/china-spy-agency-ministry-of-state-security/107475034","st":"ABC News (Australia)"}
   ],
   "interest": {
     "China": 3,

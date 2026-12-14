@@ -1,7 +1,7 @@
-// Ficha de Brasil · contenido real · revisada el 2026-11-20
+// Ficha de Brasil · contenido real · revisada el 2026-12-14
 (window.FICHAS = window.FICHAS || {})["br"] = {
   "id": "br",
-  "updated": "2026-11-20",
+  "updated": "2026-12-14",
   "summary": [
     "La Agencia Brasileña de Inteligencia (ABIN) es el órgano central del sistema de inteligencia de Brasil. Desde 2023 depende de la Casa Civil y no del Gabinete de Seguridad Institucional (GSI), que la controlaba desde su creación. La dirige Luiz Fernando Corrêa, ex jefe de la Policía Federal.",
     "El caso que marcó a la ABIN es la llamada \"Abin paralela\". Durante el gobierno de Jair Bolsonaro, un grupo dentro de la agencia espió sin orden judicial a jueces, legisladores, periodistas y adversarios, y produjo noticias falsas contra el sistema electoral. El ex director Alexandre Ramagem fue condenado en 2025 por la trama golpista y huyó a EE.UU.",
@@ -73,7 +73,9 @@
     {"d":"2019","lat":-15.85,"lon":-47.95,"c":"Brazil","t":"senales","ev":1,"h":"Rastreos ilegales con FirstMile","x":"Funcionarios de la ABIN usan un programa israelí para ubicar celulares de jueces, legisladores y periodistas sin orden judicial.","u":"https://www.cartacapital.com.br/?p=379720","st":"CartaCapital"},
     {"d":"2022","lat":-25.3,"lon":-57.6,"c":"Paraguay","t":"ciber","ev":1,"h":"Hackeo a autoridades paraguayas","x":"La ABIN invade computadoras del gobierno de Paraguay para conocer su posición sobre las tarifas de Itaipú; el gobierno de Lula dice que la canceló en marzo de 2023.","u":"https://congressoemfoco.com.br/noticia/107417/brasil-e-paraguai-em-tensao-diplomatica-155-anos-apos-guerra-sangrenta","st":"Congresso em Foco"},
     {"d":"2022-04","lat":-22.8,"lon":-43.4,"c":"Brazil","t":"contra","ev":1,"h":"Operación Leste","x":"La Policía Federal empieza a desmontar una red de espías rusos que se hacían pasar por brasileños.","u":"https://www.intellinews.com/brazil-dismantles-russian-spy-factory-in-major-counterintelligence-operation-nyt-reports-382597/","st":"bne IntelliNews"},
-    {"d":"2022-07","lat":-15.79,"lon":-47.88,"c":"Brazil","t":"contra","ev":1,"h":"Condena a un ilegal ruso con documentos brasileños","x":"Brasil condena a Sergei Cherkasov, del GRU, por usar la identidad falsa de Victor Muller Ferreira. Otros agentes rusos usaron documentos brasileños, según la prensa de Brasil y de EE.UU.","u":"https://rferl.org/a/russia-brazil-intelligence-agent-deported-us-indictment-/33801082.html","st":"Radio Free Europe/Radio Liberty"}
+    {"d":"2022-07","lat":-15.79,"lon":-47.88,"c":"Brazil","t":"contra","ev":1,"h":"Condena a un ilegal ruso con documentos brasileños","x":"Brasil condena a Sergei Cherkasov, del GRU, por usar la identidad falsa de Victor Muller Ferreira. Otros agentes rusos usaron documentos brasileños, según la prensa de Brasil y de EE.UU.","u":"https://rferl.org/a/russia-brazil-intelligence-agent-deported-us-indictment-/33801082.html","st":"Radio Free Europe/Radio Liberty"},
+    {"d":"2026-04-13","lat":28.54,"lon":-81.38,"c":"United States of America","t":"contra","ev":1,"h":"Detienen en Florida al ex director de la ABIN","x":"Agentes de inmigración de EE.UU. detuvieron en Orlando a Alexandre Ramagem, condenado en Brasil por la trama golpista. Lo liberaron dos días después sin dar motivos.","u":"https://agenciabrasil.ebc.com.br/en/justica/noticia/2026-04/brazilian-ex-congressman-ramagem-released-after-2-days-us-custody","st":"Agência Brasil"},
+    {"d":"2026-07-06","lat":-15.79,"lon":-47.88,"c":"Brazil","t":"contra","ev":1,"h":"Brasil expulsa al ilegal ruso Sergei Cherkasov","x":"El Ministerio de Justicia ordenó expulsar a Cherkasov, preso desde 2022, y le prohibió volver por 30 años. En diciembre la prensa habló de un posible canje por una brasileña presa en Rusia.","u":"https://www.band.com.br/noticias/bora-brasil/ultimas/brasil-decide-expulsar-espiao-russo-e-proibe-retorno-ao-pais-por-30-anos-202607091152","st":"Band (con Estadão)"}
   ],
   "interest": {
     "Paraguay": 2,
@@ -176,7 +178,8 @@
   "struggles": [
     {"a":"ABIN","b":"Policía Federal","k":"Entre agencias","stake":"Control de la inteligencia y las investigaciones","state":"Abierta","x":"La PF investiga a la ABIN y las cúpulas chocan dentro del gobierno."},
     {"a":"Bolsonarismo","b":"Supremo Tribunal Federal","k":"Con otros poderes","stake":"La Abin paralela y la trama golpista","state":"Abierta","x":"Condenas en 2025 y causas abiertas contra Carlos Bolsonaro."},
-    {"a":"Brasil","b":"Paraguay","k":"Con otros Estados","stake":"Itaipú","state":"Latente","x":"El hackeo frenó la negociación del anexo C en 2025."}
+    {"a":"Brasil","b":"Paraguay","k":"Con otros Estados","stake":"Itaipú","state":"Latente","x":"El hackeo frenó la negociación del anexo C en 2025."},
+    {"a":"Policía Federal","b":"Supremo Tribunal Federal","k":"Con otros poderes","stake":"Informes de inteligencia sobre el caso Banco Master","state":"Abierta","x":"En septiembre de 2026 el juez André Mendonça apartó al director de la PF por informes sobre su papel y habló de espionaje institucional. Flávio Dino lo repuso al día siguiente."}
   ],
   "proxies": [
   ],
@@ -194,6 +197,8 @@
     {"t":"Congresso em Foco: el hackeo a Paraguay","u":"https://congressoemfoco.com.br/noticia/107417/brasil-e-paraguai-em-tensao-diplomatica-155-anos-apos-guerra-sangrenta"},
     {"t":"bne IntelliNews: la fábrica de espías rusos","u":"https://www.intellinews.com/brazil-dismantles-russian-spy-factory-in-major-counterintelligence-operation-nyt-reports-382597/"},
     {"t":"CartaCapital: operación Última Milha","u":"https://www.cartacapital.com.br/?p=379720"},
-    {"t":"Resultado del balotaje de 2026","u":"https://euqueroinvestir.com/economia/lula-reeleito-presidente-2026"}
+    {"t":"Resultado del balotaje de 2026","u":"https://euqueroinvestir.com/economia/lula-reeleito-presidente-2026"},
+    {"t":"Jornal Opção: Dino repone al director de la PF (sep 2026)","u":"https://www.jornalopcao.com.br/justica/flavio-dino-reconduz-andrei-rodrigues-a-direcao-geral-da-policia-federal-866220/"},
+    {"t":"Gazeta do Povo: Moraes archiva la causa de la Abin paralela contra Bolsonaro (jul 2026)","u":"https://gazetadopovo.com.br/republica/moraes-arquiva-investigacao-da-abin-paralela-contra-bolsonaro/"}
   ]
 };

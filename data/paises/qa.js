@@ -1,7 +1,7 @@
-// Ficha de Catar · contenido real · revisada el 2026-11-16
+// Ficha de Catar · contenido real · revisada el 2026-12-14
 (window.FICHAS = window.FICHAS || {})["qa"] = {
   "id": "qa",
-  "updated": "2026-11-16",
+  "updated": "2026-12-14",
   "summary": [
     "Catar tiene servicios chicos pero una influencia desproporcionada gracias a su dinero y a su papel de mediador. El Servicio de Seguridad del Estado (QSS) concentra la inteligencia interior y exterior; depende del emir Tamim bin Hamad Al Thani. El país aloja la mayor base militar de EE.UU. en Medio Oriente y, al mismo tiempo, mantiene canales con Hamás, los talibanes e Irán.",
     "Doha fue sede de la oficina política de Hamás por pedido de EE.UU. y mediador en las negociaciones de alto el fuego en Gaza. En septiembre de 2025 Israel bombardeó en Doha una reunión de dirigentes de Hamás, el primer ataque israelí en territorio catarí.",
@@ -66,7 +66,9 @@
     {"d":"2017-05","lat":25.2,"lon":51.2,"c":"Qatar","t":"ciber","ev":2,"h":"Hackeo de la agencia de noticias catarí","x":"Publican declaraciones falsas del emir en la agencia oficial; EE.UU. atribuyó el hackeo a Emiratos y siguió el bloqueo regional.","u":"https://en.wikipedia.org/wiki/Qatar_diplomatic_crisis","st":"Wikipedia (síntesis de fuentes)"},
     {"d":"2020-02-29","lat":25.29,"lon":51.53,"c":"Qatar","t":"humana","ev":1,"h":"Acuerdo de Doha","x":"EE.UU. y los talibanes firman en Doha el acuerdo de retirada, tras años de mediación catarí.","u":"https://en.wikipedia.org/wiki/United_States%E2%80%93Taliban_deal","st":"Wikipedia: acuerdo EE.UU.–talibanes"},
     {"d":"2022-08-30","lat":25.28,"lon":51.52,"c":"Qatar","t":"contra","ev":2,"h":"Detención de ocho ex marinos indios","x":"La seguridad catarí detiene a ocho ex oficiales de la Marina india que trabajaban para una empresa de defensa.","u":"https://en.wikipedia.org/wiki/2023_Qatar_espionage_case","st":"Wikipedia: caso de espionaje de 2023 en Catar"},
-    {"d":"2025-09-09","lat":25.25,"lon":51.4,"c":"Qatar","t":"encubierta","ev":1,"h":"Ataque israelí en Doha","x":"Israel bombardea una reunión de dirigentes de Hamás en la capital catarí.","u":"https://en.wikipedia.org/wiki/2025_Israeli_strike_on_Doha","st":"Wikipedia (síntesis de fuentes)","op":"intento","por":"il"}
+    {"d":"2025-09-09","lat":25.25,"lon":51.4,"c":"Qatar","t":"encubierta","ev":1,"h":"Ataque israelí en Doha","x":"Israel bombardea una reunión de dirigentes de Hamás en la capital catarí.","u":"https://en.wikipedia.org/wiki/2025_Israeli_strike_on_Doha","st":"Wikipedia (síntesis de fuentes)","op":"intento","por":"il"},
+    {"d":"2026-03-03","lat":25.29,"lon":51.53,"c":"Qatar","t":"contra","ev":2,"h":"Detienen a dos células de la Guardia Revolucionaria iraní","x":"La Seguridad del Estado detuvo a diez personas: siete espiaban instalaciones militares y tres se preparaban para sabotajes con drones. Ocurrió durante los ataques iraníes contra Catar.","u":"https://thepeninsulaqatar.com/article/04/03/2026/qatar-state-security-announces-the-arrest-of-two-cells-affiliated-with-the-iranian-revolutionary-guard","st":"The Peninsula"},
+    {"d":"2026-03-09","lat":25.3,"lon":51.5,"c":"Qatar","t":"ciber","ev":2,"h":"Correos con malware de un grupo chino contra Catar","x":"Check Point atribuyó al grupo chino Camaro Dragon una campaña de correos con el programa PlugX que usaba noticias de la guerra como anzuelo. Es la atribución de una empresa privada.","u":"https://blog.checkpoint.com/research/china-nexus-activity-against-qatar-observed-amid-expanding-regional-tensions/","st":"Check Point"}
   ],
   "interest": {
     "Saudi Arabia": 2,

@@ -1,7 +1,7 @@
 // Ficha de Taiwán · contenido real · revisada el 2026-11-17
 (window.FICHAS = window.FICHAS || {})["tw"] = {
   "id": "tw",
-  "updated": "2026-11-30",
+  "updated": "2026-12-14",
   "summary": [
     "La Oficina de Seguridad Nacional (NSB) es el principal servicio de inteligencia de Taiwán y depende del Consejo de Seguridad Nacional de la Presidencia. La acompañan la Oficina de Inteligencia Militar (MIB), heredera de los servicios del Kuomintang en China continental, y la Oficina de Investigación del Ministerio de Justicia (MJIB), que hace contrainteligencia. Desde 2024 dirige la NSB Tsai Ming-yen.",
     "Durante la ley marcial (1949-1987) los servicios persiguieron a opositores y en 1984 la MIB ordenó matar en California al periodista Henry Liu. Desde la democratización, su tarea central es China, que considera a Taiwán parte de su territorio y presiona con espionaje, ciberataques y desinformación.",
@@ -78,7 +78,8 @@
     {"d":"2026-04-15","lat":25.04,"lon":121.51,"c":"Taiwan","t":"contra","ev":1,"h":"Condenas por la red de Ding Xiaohu","x":"El Tribunal Superior condena a seis militares activos y retirados a penas de hasta ocho años y medio por espiar para China.","u":"https://focustaiwan.tw/society/202604150009","st":"Focus Taiwan"},
     {"d":"2026-06-17","lat":25.05,"lon":121.53,"c":"Taiwan","t":"contra","ev":1,"h":"Más de 12 años para Lu Chi-hsien","x":"Un espía que montó una red financiada por China entre militares recibe una nueva condena por filtrar datos sensibles.","u":"https://focustaiwan.tw/society/202606170013","st":"Focus Taiwan"},
     {"d":"2026-08","lat":25.03,"lon":121.5,"c":"Taiwan","t":"contra","ev":2,"h":"Un ex oficial de la NSB, acusado","x":"La fiscalía acusa a un oficial retirado de la NSB de apellido Shih de pasar información a China.","u":"https://www.taiwanplus.com/news/taiwan-news/crime/260820006/retired-intelligence-officer-indicted-for-spying-for-china","st":"TaiwanPlus"},
-    {"d":"2026-11-26","lat":22.99,"lon":120.21,"c":"Taiwan","t":"contra","ev":1,"h":"Seis años para un ex suboficial de la Armada","x":"La sede de Tainan del Tribunal Superior condenó a seis años a un suboficial retirado de la Armada de apellido Ma, reclutado por China en 2008. Intentó sobornar a un general retirado y a un funcionario de la Guardia Costera para conseguir documentos.","u":"https://focustaiwan.tw/society/202611260016","st":"Focus Taiwan (CNA)"}
+    {"d":"2026-11-26","lat":22.99,"lon":120.21,"c":"Taiwan","t":"contra","ev":1,"h":"Seis años para un ex suboficial de la Armada","x":"La sede de Tainan del Tribunal Superior condenó a seis años a un suboficial retirado de la Armada de apellido Ma, reclutado por China en 2008. Intentó sobornar a un general retirado y a un funcionario de la Guardia Costera para conseguir documentos.","u":"https://focustaiwan.tw/society/202611260016","st":"Focus Taiwan (CNA)"},
+    {"d":"2026-12-10","lat":25.04,"lon":121.51,"c":"Taiwan","t":"contra","ev":1,"h":"Queda firme la condena de un contraalmirante retirado","x":"La Corte Suprema confirmó cinco meses de prisión para Hsia Fu-hsiang, que intentó reclutar a militares retirados para una asociación que la prensa vincula con el Partido Comunista chino. El ex legislador Lo Chih-ming quedó absuelto.","u":"https://focustaiwan.tw/society/202612100020","st":"Focus Taiwan (CNA)"}
   ],
   "interest": {
     "China": 3,

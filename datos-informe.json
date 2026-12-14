@@ -1,9 +1,57 @@
 {
   "web": "Monitor Espionaje",
   "version": "1.3",
-  "generado": "2026-12-07T06:07:25-03:00",
+  "generado": "2026-12-14T05:58:41-03:00",
   "indicadores": [],
   "novedades": [
+    {
+      "id": "2026-12-11-us-nvidia-anuncia-controles-para-frenar-el-desvio-de-chips",
+      "fecha_dato": "2026-12-11",
+      "titulo": "Nvidia anuncia controles para frenar el desvío de chips",
+      "resumen": "El CEO de Nvidia anunció ante el Congreso de EE.UU. controles nuevos para evitar que sus chips lleguen a China por terceros, tras la investigación sobre una supuesta operación de la inteligencia china. China niega la acusación.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Estados Unidos"
+      },
+      "rubros": [
+        "Industria"
+      ],
+      "subrubros": [],
+      "exposicion": [
+        "Exporta"
+      ],
+      "fuente_original": "Al Jazeera",
+      "url_fuente": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-us/mapa"
+    },
+    {
+      "id": "2026-12-10-de-identifican-a-tres-buzos-mas-por-el-sabotaje-del-nord-stream",
+      "fecha_dato": "2026-12-10",
+      "titulo": "Identifican a tres buzos más por el sabotaje del Nord Stream",
+      "resumen": "Investigadores alemanes identificaron a tres sospechosos más del sabotaje de 2022 contra los gasoductos Nord Stream, durante el juicio en Hamburgo. El caso muestra el riesgo para la infraestructura energética submarina de Europa.",
+      "tipo": "otro",
+      "eje": "Política nacional",
+      "alcance": {
+        "nivel": "país",
+        "provincia": "",
+        "localidad": "",
+        "pais": "Alemania"
+      },
+      "rubros": [
+        "Energía"
+      ],
+      "subrubros": [],
+      "exposicion": [
+        "Energía intensiva"
+      ],
+      "fuente_original": "The Brussels Times",
+      "url_fuente": "https://www.brusselstimes.com/justice-world/2443329/three-more-suspects-shortlisted-in-the-nord-stream-sabotage-case/",
+      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-de/mapa"
+    },
     {
       "id": "2026-12-05-pk-ataque-a-la-mina-reko-diq",
       "fecha_dato": "2026-12-05",
@@ -293,29 +341,6 @@
       "fuente_original": "The Hacker News",
       "url_fuente": "https://thehackernews.com/2026/10/us-shuts-down-over-40-laptop-farms.html",
       "url": "https://francomartinlopez.github.io/monitorespionaje/#p-kp/mapa"
-    },
-    {
-      "id": "2026-09-08-ro-el-sri-detiene-a-un-ruso-que-preparaba-sabotajes",
-      "fecha_dato": "2026-09-08",
-      "titulo": "El SRI detiene a un ruso que preparaba sabotajes",
-      "resumen": "El servicio de inteligencia de Rumania detuvo a un ciudadano ruso acusado de filmar bases de la OTAN, centros de comunicaciones e infraestructura crítica para preparar sabotajes. Muestra el riesgo para operadores de infraestructura en Europa del Este.",
-      "tipo": "otro",
-      "eje": "Política nacional",
-      "alcance": {
-        "nivel": "país",
-        "provincia": "",
-        "localidad": "",
-        "pais": "Rumania"
-      },
-      "rubros": [
-        "Energía",
-        "Comercio y servicios"
-      ],
-      "subrubros": [],
-      "exposicion": [],
-      "fuente_original": "UNN (con el SRI)",
-      "url_fuente": "https://unn.ua/en/news/a-russian-national-detained-in-romania-for-preparing-sabotage",
-      "url": "https://francomartinlopez.github.io/monitorespionaje/#p-ro/mapa"
     }
   ],
   "agenda": [],
